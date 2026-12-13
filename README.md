@@ -8,12 +8,13 @@ GFN2-xTB and refined with DFT, for activity and for survival in synthesis.
 
 - **Explore the results in your browser:** https://freeedericschubert.github.io/SACred/ (a marimo notebook running in
   WebAssembly; the first visit takes about a minute while Python loads)
-- **Dataset:** Zenodo, DOI `10.5281/zenodo.23580900` (database, tables, ~11,000 DFT and ~5,000 xTB structures with energies and forces)
+- **Dataset:** Zenodo, [10.5281/zenodo.23580899](https://doi.org/10.5281/zenodo.23580899) (always the latest version; December 2026: [10.5281/zenodo.25160405](https://doi.org/10.5281/zenodo.25160405)): database, tables, ~18,000 DFT and ~5,000 xTB structures with energies and forces, stability results
 
 > Hackathon release, October 2026; updated December 2026 with the pyrolysis-stability work and benchmarks. All results are preliminary drafts that need expert checking.
 
 ## Latest updates
 
+- **2026-12-13** New Zenodo version with the stability results and all new DFT structures ([10.5281/zenodo.25160405](https://doi.org/10.5281/zenodo.25160405)).
 - **2026-12-13** The results notebook has two new tabs: a **3D viewer** of all DFT structures (relaxation steps,
   magnetic moments, PDOS, metal-escape paths, vibrational modes) and **Benchmarks** (DFT against experiment and the
   survival test, read live from `data/`).
