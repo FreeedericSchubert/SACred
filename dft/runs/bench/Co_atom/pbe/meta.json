@@ -1,0 +1,6 @@
+{
+ "system": "Co_atom",
+ "rung": "pbe",
+ "start": "isolated atom, tot_magnetization 3",
+ "stage": "R0 stage 1"
+}

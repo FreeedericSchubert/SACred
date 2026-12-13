@@ -6,7 +6,7 @@
   forc_conv_thr = 1.0d-3
   etot_conv_thr = 1.0d-4
   nstep = 200
-  max_seconds = 41999
+  max_seconds = 42000
   tefield = .true.
   dipfield = .true.
 /
@@ -27,6 +27,7 @@
   eopreg = 0.05
   eamp = 0.0
   nspin = 2
+  tot_magnetization = 4.21
   starting_magnetization(4) = 0.188
 /
 &ELECTRONS

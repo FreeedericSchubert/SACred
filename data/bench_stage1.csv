@@ -1,0 +1,88 @@
+quantity,system,rung,dft,exp,diff,unit,exp_row,note
+a,Co_hcp,pbe_d3,2.4721,2.5074,-0.035301,A,0,exp at 293 K
+c,Co_hcp,pbe_d3,3.9986,4.0699,-0.071289,A,1,exp at 293 K
+c/a,Co_hcp,pbe_d3,1.6175,1.6232,-0.0056638,-,2,exp at 293 K
+moment per Co,Co_hcp,pbe_d3,1.595,1.72,-0.125,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,pbe_d3,3.4908,3.5442,-0.053397,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,pbe_d3,19.349,4.6846,14.665,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,pbe_d3,5.8574,4.4059,1.4515,eV/Co,,exp is DeltasubH(0 K) = E_coh - ZPE(solid): exp E_coh is larger by ZPE(Co) (stage 1b)
+a,CoO,pbe_d3,4.2587,4.26,-0.0012838,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,pbe_d3,2.3918,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,pbe_d3,1.2021,0.31272,0.88937,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,pbe_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+re,N2,pbe_d3,1.1081,1.0977,0.010459,A,54,
+re,H2,pbe_d3,0.7616,0.74144,0.020161,A,60,
+rOH (re),H2O,pbe_d3,0.97978,0.958,0.021781,A,66,
+rNH,NH3,pbe_d3,1.0274,1.012,0.015423,A,76,
+aHOH (equilibrium),H2O,pbe_d3,103.66,104.48,-0.82143,deg,67,
+aHNH,NH3,pbe_d3,106.26,106.67,-0.40502,deg,77,
+a,Co_hcp,pbe,2.4922,2.5074,-0.015197,A,0,exp at 293 K
+c,Co_hcp,pbe,4.0292,4.0699,-0.040664,A,1,exp at 293 K
+c/a,Co_hcp,pbe,1.6167,1.6232,-0.0064233,-,2,exp at 293 K
+moment per Co,Co_hcp,pbe,1.615,1.72,-0.105,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,pbe,3.522,3.5442,-0.022238,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,pbe,17.204,4.6846,12.519,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,pbe,5.477,4.4059,1.0712,eV/Co,,exp is DeltasubH(0 K) = E_coh - ZPE(solid): exp E_coh is larger by ZPE(Co) (stage 1b)
+a,CoO,pbe,4.1917,4.26,-0.068332,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,pbe,2.3647,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,pbe,1.2657,0.31272,0.95298,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,pbe,-2.0931,-1.6929,-0.40025,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+re,N2,pbe,1.1081,1.0977,0.010459,A,54,
+re,H2,pbe,0.76154,0.74144,0.020097,A,60,
+rOH (re),H2O,pbe,0.97978,0.958,0.02178,A,66,
+rNH,NH3,pbe,1.0274,1.012,0.015424,A,76,
+aHOH (equilibrium),H2O,pbe,103.66,104.48,-0.82074,deg,67,
+aHNH,NH3,pbe,106.27,106.67,-0.40325,deg,77,
+a,Co_hcp,u1_d3,2.4814,2.5074,-0.025989,A,0,exp at 293 K
+c,Co_hcp,u1_d3,4.0161,4.0699,-0.053751,A,1,exp at 293 K
+c/a,Co_hcp,u1_d3,1.6185,1.6232,-0.0046659,-,2,exp at 293 K
+moment per Co,Co_hcp,u1_d3,1.72,1.72,0,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,u1_d3,3.5088,3.5442,-0.035449,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,u1_d3,2.9651,4.6846,-1.7196,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+a,CoO,u1_d3,4.2547,4.26,-0.0053225,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,u1_d3,2.4447,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,u1_d3,0.8692,0.31272,0.55648,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,u1_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+a,Co_hcp,u2_d3,2.4813,2.5074,-0.026066,A,0,exp at 293 K
+c,Co_hcp,u2_d3,4.0488,4.0699,-0.021104,A,1,exp at 293 K
+c/a,Co_hcp,u2_d3,1.6317,1.6232,0.0085413,-,2,exp at 293 K
+moment per Co,Co_hcp,u2_d3,1.79,1.72,0.07,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,u2_d3,3.5282,3.5442,-0.016019,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,u2_d3,-38.996,4.6846,-43.681,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+a,CoO,u2_d3,4.2576,4.26,-0.0024447,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,u2_d3,2.5079,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,u2_d3,0.74751,0.31272,0.4348,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,u2_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+a,Co_hcp,u3_d3,2.4742,2.5074,-0.033154,A,0,exp at 293 K
+c,Co_hcp,u3_d3,4.1093,4.0699,0.039408,A,1,exp at 293 K
+c/a,Co_hcp,u3_d3,1.6608,1.6232,0.037672,-,2,exp at 293 K
+moment per Co,Co_hcp,u3_d3,1.83,1.72,0.11,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,u3_d3,3.5516,3.5442,0.0073619,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,u3_d3,-129.96,4.6846,-134.65,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+a,CoO,u3_d3,4.2582,4.26,-0.0017754,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,u3_d3,2.5387,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,u3_d3,0.50378,0.31272,0.19106,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,u3_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+a,Co_hcp,u4_d3,2.5193,2.5074,0.011855,A,0,exp at 293 K
+c,Co_hcp,u4_d3,4.4295,4.0699,0.35956,A,1,exp at 293 K
+c/a,Co_hcp,u4_d3,1.7582,1.6232,0.13508,-,2,exp at 293 K
+moment per Co,Co_hcp,u4_d3,2.055,1.72,0.335,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,u4_d3,3.5758,3.5442,0.031592,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,u4_d3,-82.56,4.6846,-87.244,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,u4_d3,3.1138,4.4059,-1.292,eV/Co,,exp is DeltasubH(0 K) = E_coh - ZPE(solid): exp E_coh is larger by ZPE(Co) (stage 1b)
+a,CoO,u4_d3,4.2586,4.26,-0.0014259,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,u4_d3,2.5607,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,u4_d3,0.43631,0.31272,0.12359,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,u4_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+a,Co_hcp,u5_d3,2.5126,2.5074,0.0051981,A,0,exp at 293 K
+c,Co_hcp,u5_d3,4.0223,4.0699,-0.04762,A,1,exp at 293 K
+c/a,Co_hcp,u5_d3,1.6008,1.6232,-0.022315,-,2,exp at 293 K
+moment per Co,Co_hcp,u5_d3,1.865,1.72,0.145,muB,4,DFT spin only; exp includes the orbital moment
+a,Co_fcc,u5_d3,3.5388,3.5442,-0.0054069,A,28,exp at 293 K (metastable fcc)
+E(fcc) - E(hcp),Co,u5_d3,45.666,4.6846,40.981,meV/Co,,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,u5_d3,2.2115,4.4059,-2.1944,eV/Co,,exp is DeltasubH(0 K) = E_coh - ZPE(solid): exp E_coh is larger by ZPE(Co) (stage 1b)
+a,CoO,u5_d3,4.2594,4.26,-0.00062507,A,33,"exp at 299 K (cubic, near T_N)"
+|moment| per Co,CoO,u5_d3,2.5739,,,muB,,integrated in QE's atomic sphere; exp not confirmed in benchmark_exp.csv
+Co + H2O -> CoO + H2,reaction,u5_d3,-0.017253,0.31272,-0.32997,eV,,exp: DeltarH(0 K) minus gas ZPE (-0.304 eV); solid ZPE difference still in
+N2 + 3 H2 -> 2 NH3,reaction,u5_d3,-2.1153,-1.6929,-0.4224,eV,,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+"U linear response (Co1, Co2 mean)",CoO,hp,6.5544,,,eV,,hp.x at the PBE ground state

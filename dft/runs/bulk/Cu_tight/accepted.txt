@@ -1,0 +1,2 @@
+Cu_tight accepted energy: -403.82017785 Ry, the final SCF after "Begin final coordinates" (relax.out line ~2377, V = 11.482 A^3, |P| < 0.2 kbar; same as bulk/Cu -403.82017 Ry).
+The last "!" energy (-403.77508137 Ry, P = 30.5 kbar) comes from a spurious step after the bfgs history reset: do not use it.

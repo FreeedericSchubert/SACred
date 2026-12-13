@@ -1,0 +1,16 @@
+{
+ "motif": "Fe-S2C:SV",
+ "enzyme": "FeMo-co Fe bound to the carbide, 11 entries / 83 sites (3U7Q)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "pdos_scf_bare",
+ "start": "bare/scf.in (3x3x1 SCF, bare_ref)",
+ "note": "projwfc.x PDOS on the 3x3x1 SCF (d-band descriptor test)"
+}

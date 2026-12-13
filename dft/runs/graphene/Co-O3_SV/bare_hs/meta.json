@@ -1,0 +1,15 @@
+{
+ "motif": "Co-O3:SV",
+ "enzyme": "xTB random sample, native: calibrated dG_H -0.65 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  69
+ ],
+ "state": "bare_hs",
+ "start": "relaxed DFT structure (bare), starting moments {'O': 1, 'Co': 3} muB: 0.67 eV below the screen's state in a single point"
+}

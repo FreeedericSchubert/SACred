@@ -1,0 +1,17 @@
+{
+ "motif": "Ni-N3:SV",
+ "enzyme": "xTB scan: calibrated dG_H -0.13 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  69
+ ],
+ "state": "conv_cell9_H_M",
+ "start": "relaxed DFT structure (H_M), single point",
+ "ih": 72,
+ "setting": "cell9"
+}

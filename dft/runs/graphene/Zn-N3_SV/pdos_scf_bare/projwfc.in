@@ -1,0 +1,7 @@
+&PROJWFC
+  prefix = 'pw'
+  ngauss = 0
+  degauss = 0.005
+  DeltaE = 0.02
+  filpdos = 'pdos'
+/

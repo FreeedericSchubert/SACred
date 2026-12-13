@@ -1,0 +1,6 @@
+{
+ "system": "H2O",
+ "rung": "pbe_d3",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1"
+}

@@ -1,0 +1,16 @@
+{
+ "motif": "Co-N3C:DV",
+ "enzyme": "xTB library: calibrated dG_H -0.01 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "tight_bare",
+ "start": "scf.in of Co-N3C_DV/bare (Gamma-relaxed geometry), relaxed again at 3x3x1 k with tight thresholds (S0, paper/stability_plan.md)"
+}

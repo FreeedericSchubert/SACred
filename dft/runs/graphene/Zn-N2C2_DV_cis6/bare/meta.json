@@ -1,0 +1,16 @@
+{
+ "motif": "Zn-N2C2:DV:cis6",
+ "enzyme": "xTB random sample, absent: calibrated dG_H +0.38 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  67
+ ],
+ "state": "bare",
+ "start": "GFN2-xTB geometry"
+}

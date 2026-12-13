@@ -30,7 +30,7 @@
   starting_magnetization(3) = 0.053
 /
 &ELECTRONS
-  conv_thr = 1.0d-7
+  conv_thr = 1.0d-5
   mixing_beta = 0.1
   mixing_ndim = 16
   scf_must_converge = .false.

@@ -1,0 +1,4 @@
+runs/graphene/Co-N2OC_DV_NONC/nloss_50_tight
+runs/graphene/Co-N2OC_DV_NONC/nloss_50_tight_hs
+runs/graphene/Co-N3C_DV/nloss_40_tight
+runs/graphene/Co-N3C_DV/nloss_40_tight_hs

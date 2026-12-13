@@ -1,0 +1,16 @@
+{
+ "motif": "Ni-S3:SV",
+ "enzyme": "Ni-Fe CO dehydrogenase C-cluster Ni",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "pdos_scf_bare",
+ "start": "bare/scf.in (3x3x1 SCF, bare_ref)",
+ "note": "projwfc.x PDOS on the 3x3x1 SCF (d-band descriptor test)"
+}

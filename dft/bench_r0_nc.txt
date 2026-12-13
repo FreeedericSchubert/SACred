@@ -1,0 +1,9 @@
+runs/bench/Co_hcp/nc_ecut
+runs/bench/Co_fcc/nc_ecut
+runs/bench/CoO/nc_ecut
+runs/bench/N2/nc_ecut
+runs/bench/H2/nc_ecut
+runs/bench/NH3/nc_ecut
+runs/bench/H2O/nc_ecut
+runs/bench/Co_fcc/hse_d3_nc_probe
+runs/bench/Co_hcp/hse_d3_nc_probe

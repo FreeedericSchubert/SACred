@@ -1,0 +1,9 @@
+subset,value,a,b,metals,n_a,n_b,diff,lo,hi,p_perm
+all,holds_800,native,absent,9,150,450,-0.3263,-0.4067,-0.2453,0.0001
+all,holds_1000,native,absent,9,150,450,-0.2588,-0.3271,-0.1894,0.0001
+all,E_escape,native,absent,9,150,450,-1.3171,-1.6100,-1.0192,0.0001
+all,active_and_holds,native,absent,7,126,342,-0.0846,-0.1416,-0.0282,0.0144
+n_C<=1,holds_800,native,absent,9,142,284,-0.2381,-0.3225,-0.1494,0.0001
+n_C<=1,holds_1000,native,absent,9,142,284,-0.1378,-0.2095,-0.0643,0.0012
+n_C<=1,E_escape,native,absent,9,142,284,-0.9310,-1.2530,-0.6254,0.0001
+n_C<=1,active_and_holds,native,absent,7,118,216,-0.0488,-0.1052,0.0080,0.1372

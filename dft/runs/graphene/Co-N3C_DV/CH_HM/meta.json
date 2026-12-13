@@ -1,0 +1,20 @@
+{
+ "motif": "Co-N3C:DV",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "CH_HM",
+ "enzyme": "operating conditions: H on the metal with the C donor hydrogenated (below) (as for Co-N2OC; Li et al. arXiv 2602.04475; Meng & Zhong, Angew. 2026)",
+ "ih": [
+  71,
+  72
+ ],
+ "start": "relaxed DFT structure + H"
+}

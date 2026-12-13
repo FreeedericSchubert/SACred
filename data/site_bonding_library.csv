@@ -1,0 +1,3021 @@
+dir,state,M_cn,M_bonded,M_dz,M_planar,flags,notes
+Co-C3_SV,H_M,4,CCCH,1.27,False,,
+Co-C3_SV,bare,3,CCC,1.25,False,,
+Co-C4_DV,H_M,5,CCCCH,0.22,False,,
+Co-C4_DV,bare,6,CCCCCC,0.01,True,C4p Mplan6,C51:4p(CCCCo); C52:4p(CCCCo)
+Co-N2C2_DV_cis5,H_M,5,CCHNN,0.17,False,,
+Co-N2C2_DV_cis5,bare,4,CCNN,-0.01,True,,
+Co-N2C2_DV_cis6,H_M,5,CCHNN,0.14,False,,
+Co-N2C2_DV_cis6,bare,4,CCNN,-0.01,True,,
+Co-N2C2_DV_trans,H_M,5,CCHNN,0.15,False,,
+Co-N2C2_DV_trans,bare,4,CCNN,-0.0,True,,
+Co-N2C_SV,H_M,4,CHNN,1.2,False,,
+Co-N2C_SV,bare,3,CNN,1.03,False,,
+Co-N2O2_DV_cis5,H_M,5,HNNOO,0.19,False,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-N2O2_DV_cis5,bare,4,NNOO,-0.01,True,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-N2O2_DV_cis6,H_M,5,HNNOO,0.23,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-N2O2_DV_cis6,bare,4,NNOO,-0.01,True,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-N2O2_DV_trans,H_M,5,HNNOO,0.22,False,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-N2O2_DV_trans,bare,4,NNOO,-0.01,True,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-N2OC_DV_CNNO,H_M,5,CHNNO,0.16,False,Xover,O40:3(CCCo)
+Co-N2OC_DV_CNNO,bare,4,CNNO,-0.01,True,Xover,O40:3(CCCo)
+Co-N2OC_DV_CONN,H_M,5,CHNNO,0.16,False,Xover,O31:3(CCCo)
+Co-N2OC_DV_CONN,bare,4,CNNO,-0.01,True,Xover,O31:3(CCCo)
+Co-N2OC_DV_NONC,H_M,5,CHNNO,0.17,False,Xover,O31:3(CCCo)
+Co-N2OC_DV_NONC,bare,4,CNNO,-0.01,True,Xover,O31:3(CCCo)
+Co-N2O_SV,H_M,4,HNNO,1.33,False,Xover,O31:3(CCCo)
+Co-N2O_SV,bare,3,NNO,1.24,False,Xover,O31:3(CCCo)
+Co-N2S2_DV_cis5,H_M,5,HNNSS,0.84,False,,
+Co-N2S2_DV_cis5,H_S,4,NNSS,0.72,False,Xover,S31:4(CCCoH)
+Co-N2S2_DV_cis5,bare,4,NNSS,0.62,False,,
+Co-N2S2_DV_cis6,H_M,5,HNNSS,0.87,False,,
+Co-N2S2_DV_cis6,H_S,4,NNSS,0.75,True,Xover,S50:4(CCCoH)
+Co-N2S2_DV_cis6,bare,4,NNSS,0.68,True,,
+Co-N2S2_DV_trans,H_M,5,HNNSS,1.15,False,,
+Co-N2S2_DV_trans,H_S,4,NNSS,0.1,False,Xover,S31:4(CCCoH)
+Co-N2S2_DV_trans,bare,4,NNSS,0.21,False,,
+Co-N2SC_DV_CNNS,H_M,5,CHNNS,0.43,False,,
+Co-N2SC_DV_CNNS,H_S,4,CNNS,0.09,False,Xover,S40:4(CCCoH)
+Co-N2SC_DV_CNNS,bare,4,CNNS,0.16,False,,
+Co-N2SC_DV_CNSN,H_M,5,CHNNS,0.56,False,,
+Co-N2SC_DV_CNSN,H_S,4,CNNS,0.41,False,Xover,S50:4(CCCoH)
+Co-N2SC_DV_CNSN,bare,4,CNNS,0.29,False,,
+Co-N2SC_DV_CSNN,H_M,5,CHNNS,0.51,False,,
+Co-N2SC_DV_CSNN,H_S,4,CNNS,0.37,False,Xover,S31:4(CCCoH)
+Co-N2SC_DV_CSNN,bare,4,CNNS,0.23,False,,
+Co-N2SO_DV_NNOS,H_M,5,HNNOS,0.6,False,Xover,O50:3(CCCo)
+Co-N2SO_DV_NNOS,H_S,4,NNOS,0.42,True,Xover,S40:4(CCCoH); O50:3(CCCo)
+Co-N2SO_DV_NNOS,bare,4,NNOS,0.26,False,Xover,O50:3(CCCo)
+Co-N2SO_DV_NSNO,H_M,5,HNNOS,0.59,False,Xover,O40:3(CCCo)
+Co-N2SO_DV_NSNO,H_S,4,NNOS,0.39,True,Xover,S31:4(CCCoH); O40:3(CCCo)
+Co-N2SO_DV_NSNO,bare,4,NNOS,0.27,False,Xover,O40:3(CCCo)
+Co-N2SO_DV_NSON,H_M,5,HNNOS,0.5,False,Xover,O50:3(CCCo)
+Co-N2SO_DV_NSON,H_S,4,NNOS,0.33,False,Xover,S31:4(CCCoH); O50:3(CCCo)
+Co-N2SO_DV_NSON,bare,4,NNOS,0.23,False,Xover,O50:3(CCCo)
+Co-N2S_SV,H_M,4,HNNS,1.47,False,,
+Co-N2S_SV,H_S,3,NNS,1.35,False,Xover,S31:4(CCCoH)
+Co-N2S_SV,bare,3,NNS,1.33,False,,
+Co-N3C_DV,H_M,5,CHNNN,0.14,False,,
+Co-N3C_DV,bare,4,CNNN,-0.01,True,,
+Co-N3O_DV,H_M,5,HNNNO,0.17,False,Xover,O41:3(CCCo)
+Co-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCCo)
+Co-N3S_DV,H_M,5,HNNNS,0.48,False,,
+Co-N3S_DV,H_S,4,NNNS,0.33,False,Xover,S41:4(CCCoH)
+Co-N3S_DV,bare,4,NNNS,0.23,False,,
+Co-N3_SV,H_M,4,HNNN,1.1,False,,
+Co-N3_SV,bare,3,NNN,0.99,False,,
+Co-N4_DV,H_M,5,HNNNN,0.13,False,,
+Co-N4_DV,bare,4,NNNN,-0.01,True,,
+Co-NC2_SV,H_M,4,CCHN,1.2,False,,
+Co-NC2_SV,bare,3,CCN,1.14,False,,
+Co-NC3_DV,H_M,5,CCCHN,0.25,False,,
+Co-NC3_DV,bare,5,CCCCN,0.02,True,C4p Mplan5,C29:4p(CCCCo)
+Co-NO2C_DV_CNOO,H_M,5,CHNOO,0.21,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-NO2C_DV_CNOO,bare,4,CNOO,-0.01,True,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-NO2C_DV_COON,H_M,5,CHNOO,0.19,False,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-NO2C_DV_COON,bare,4,CNOO,-0.01,True,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-NO2C_DV_ONOC,H_M,5,CHNOO,0.19,False,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-NO2C_DV_ONOC,bare,4,CNOO,-0.01,True,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-NO2_SV,H_M,4,HNOO,1.41,False,Xover,O31:3(CCCo); O42:3(CCCo)
+Co-NO2_SV,bare,3,NOO,1.31,False,Xover,O31:3(CCCo); O42:3(CCCo)
+Co-NO3_DV,H_M,5,HNOOO,0.39,False,Xover,O31:3(CCCo); O40:3(CCCo); O50:3(CCCo)
+Co-NO3_DV,bare,4,NOOO,-0.01,True,Xover,O31:3(CCCo); O40:3(CCCo); O50:3(CCCo)
+Co-NOC2_DV_CCNO,H_M,5,CCHNO,0.18,False,Xover,O40:3(CCCo)
+Co-NOC2_DV_CCNO,bare,4,CCNO,-0.01,True,Xover,O40:3(CCCo)
+Co-NOC2_DV_CNCO,H_M,5,CCHNO,0.18,False,Xover,O40:3(CCCo)
+Co-NOC2_DV_CNCO,bare,4,CCNO,-0.01,True,Xover,O40:3(CCCo)
+Co-NOC2_DV_CNOC,H_M,5,CCHNO,0.18,False,Xover,O50:3(CCCo)
+Co-NOC2_DV_CNOC,bare,4,CCNO,0.01,True,Xover,O50:3(CCCo)
+Co-NOC_SV,H_M,4,CHNO,1.18,False,Xover,O42:3(CCCo)
+Co-NOC_SV,bare,3,CNO,1.19,False,Xover,O42:3(CCCo)
+Co-NS2C_DV_CNSS,H_M,5,CHNSS,0.92,False,,
+Co-NS2C_DV_CNSS,H_S,4,CNSS,0.73,False,Xover,S50:4(CCCoH)
+Co-NS2C_DV_CNSS,bare,4,CNSS,0.75,False,,
+Co-NS2C_DV_CSNS,H_M,5,CHNSS,0.84,False,,
+Co-NS2C_DV_CSNS,H_S,4,CNSS,0.74,False,Xover,S31:4(CCCoH)
+Co-NS2C_DV_CSNS,bare,4,CNSS,0.6,False,,
+Co-NS2C_DV_SNCS,H_M,5,CHNSS,1.07,False,,
+Co-NS2C_DV_SNCS,H_S,4,CNSS,0.05,False,Xover,S41:4(CCCoH)
+Co-NS2C_DV_SNCS,bare,4,CNSS,0.13,False,,
+Co-NS2O_DV_NOSS,H_M,5,HNOSS,0.99,False,Xover,O31:3(CCCo)
+Co-NS2O_DV_NOSS,H_S,4,NOSS,0.79,True,Xover,O31:3(CCCo); S50:4(CCCoH)
+Co-NS2O_DV_NOSS,bare,4,NOSS,0.71,True,Xover,O31:3(CCCo)
+Co-NS2O_DV_SNOS,H_M,4,HNSS,1.45,False,,
+Co-NS2O_DV_SNOS,H_S,4,NOSS,0.01,False,Xover,S41:4(CCCoH); O50:3(CCCo)
+Co-NS2O_DV_SNOS,bare,4,NOSS,0.18,False,Xover,O50:3(CCCo)
+Co-NS2O_DV_SNSO,H_M,5,HNOSS,0.96,False,Xover,O40:3(CCCo)
+Co-NS2O_DV_SNSO,H_S,4,NOSS,0.75,False,Xover,O40:3(CCCo); S41:4(CCCoH)
+Co-NS2O_DV_SNSO,bare,4,NOSS,0.64,False,Xover,O40:3(CCCo)
+Co-NS2_SV,H_M,6,CCHNSS,0.84,False,,
+Co-NS2_SV,H_S,3,NSS,1.8,False,Xover,S42:4(CCCoH)
+Co-NS2_SV,bare,3,NSS,1.75,False,,
+Co-NS3_DV,H_M,5,HNSSS,1.41,False,,
+Co-NS3_DV,H_S,4,NSSS,1.14,False,Xover,S31:4(CCCoH)
+Co-NS3_DV,bare,4,NSSS,1.02,True,,
+Co-NSC2_DV_CCNS,H_M,5,CCHNS,0.54,False,,
+Co-NSC2_DV_CCNS,H_S,4,CCNS,0.2,False,Xover,S40:4(CCCoH)
+Co-NSC2_DV_CCNS,bare,4,CCNS,0.17,False,,
+Co-NSC2_DV_CNCS,H_M,5,CCHNS,0.49,False,,
+Co-NSC2_DV_CNCS,H_S,4,CCNS,0.07,False,Xover,S40:4(CCCoH)
+Co-NSC2_DV_CNCS,bare,4,CCNS,0.04,False,,
+Co-NSC2_DV_CNSC,H_M,5,CCHNS,0.62,False,,
+Co-NSC2_DV_CNSC,H_S,4,CCNS,0.49,True,Xover,S50:4(CCCoH)
+Co-NSC2_DV_CNSC,bare,4,CCNS,0.31,False,,
+Co-NSC_SV,H_M,4,CHNS,0.69,False,,
+Co-NSC_SV,H_S,3,CNS,1.43,False,Xover,S42:4(CCCoH)
+Co-NSC_SV,bare,3,CNS,1.4,False,,
+Co-NSO2_DV_NSOO,H_M,4,HNOS,1.01,False,Xover,O50:3(CCCo)
+Co-NSO2_DV_NSOO,H_S,4,NOOS,0.09,False,Xover,S31:4(CCCoH); O40:3(CCCo); O50:3(CCCo)
+Co-NSO2_DV_NSOO,bare,4,NOOS,0.24,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-NSO2_DV_ONOS,H_M,5,HNOOS,0.83,False,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-NSO2_DV_ONOS,H_S,4,NOOS,0.12,False,Xover,S40:4(CCCoH); O41:3(CCCo); O50:3(CCCo)
+Co-NSO2_DV_ONOS,bare,4,NOOS,0.25,False,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-NSO2_DV_ONSO,H_M,5,HNOOS,0.85,False,Xover,O40:3(CCCo); O41:3(CCCo)
+Co-NSO2_DV_ONSO,H_S,4,NOOS,0.5,True,Xover,O40:3(CCCo); O41:3(CCCo); S50:4(CCCoH)
+Co-NSO2_DV_ONSO,bare,4,NOOS,0.31,False,Xover,O40:3(CCCo); O41:3(CCCo)
+Co-NSOC_DV_CNOS,H_M,5,CHNOS,0.54,False,Xover,O50:3(CCCo)
+Co-NSOC_DV_CNOS,H_S,4,CNOS,0.12,False,Xover,S40:4(CCCoH); O50:3(CCCo)
+Co-NSOC_DV_CNOS,bare,4,CNOS,0.17,False,Xover,O50:3(CCCo)
+Co-NSOC_DV_CNSO,H_M,5,CHNOS,0.62,False,Xover,O40:3(CCCo)
+Co-NSOC_DV_CNSO,H_S,4,CNOS,0.47,True,Xover,O40:3(CCCo); S50:4(CCCoH)
+Co-NSOC_DV_CNSO,bare,4,CNOS,0.32,False,Xover,O40:3(CCCo)
+Co-NSOC_DV_CONS,H_M,5,CHNOS,0.51,False,Xover,O31:3(CCCo)
+Co-NSOC_DV_CONS,H_S,4,CNOS,0.16,False,Xover,O31:3(CCCo); S40:4(CCCoH)
+Co-NSOC_DV_CONS,bare,4,CNOS,0.21,False,Xover,O31:3(CCCo)
+Co-NSOC_DV_COSN,H_M,5,CHNOS,0.58,False,Xover,O31:3(CCCo)
+Co-NSOC_DV_COSN,H_S,4,CNOS,0.4,False,Xover,O31:3(CCCo); S50:4(CCCoH)
+Co-NSOC_DV_COSN,bare,4,CNOS,0.28,False,Xover,O31:3(CCCo)
+Co-NSOC_DV_CSNO,H_M,5,CHNOS,0.59,False,Xover,O40:3(CCCo)
+Co-NSOC_DV_CSNO,H_S,4,CNOS,0.44,True,Xover,S31:4(CCCoH); O40:3(CCCo)
+Co-NSOC_DV_CSNO,bare,4,CNOS,0.25,False,Xover,O40:3(CCCo)
+Co-NSOC_DV_CSON,H_M,5,CHNOS,0.53,False,Xover,O50:3(CCCo)
+Co-NSOC_DV_CSON,H_S,4,CNOS,0.35,False,Xover,S31:4(CCCoH); O50:3(CCCo)
+Co-NSOC_DV_CSON,bare,4,CNOS,0.2,False,Xover,O50:3(CCCo)
+Co-NSO_SV,H_M,4,HNOS,1.04,False,Xover,O31:3(CCCo)
+Co-NSO_SV,H_S,4,CNOS,1.54,False,Xover,O31:3(CCCo); S42:4(CCCoH)
+Co-NSO_SV,bare,4,CNOS,1.5,False,Xover,O31:3(CCCo)
+Co-O2C2_DV_cis5,H_M,5,CCHOO,0.19,False,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-O2C2_DV_cis5,bare,4,CCOO,-0.01,True,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-O2C2_DV_cis6,H_M,5,CCHOO,0.22,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-O2C2_DV_cis6,bare,4,CCOO,0.02,True,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-O2C2_DV_trans,H_M,5,CCHOO,0.2,False,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-O2C2_DV_trans,bare,4,CCOO,0.0,True,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-O2C_SV,H_M,4,CHOO,1.34,False,Xover,O41:3(CCCo); O42:3(CCCo)
+Co-O2C_SV,bare,3,COO,1.29,False,Xover,O41:3(CCCo); O42:3(CCCo)
+Co-O3C_DV,H_M,5,CHOOO,0.28,False,Xover,O31:3(CCCo); O40:3(CCCo); O50:3(CCCo)
+Co-O3C_DV,bare,4,COOO,-0.0,True,Xover,O31:3(CCCo); O40:3(CCCo); O50:3(CCCo)
+Co-O3_SV,H_M,4,HOOO,1.45,False,Xover,O31:3(CCCo); O41:3(CCCo); O42:3(CCCo)
+Co-O3_SV,bare,3,OOO,1.41,False,Xover,O31:3(CCCo); O41:3(CCCo); O42:3(CCCo)
+Co-O4_DV,H_M,5,HOOOO,1.02,False,Xover,O31:3(CCCo); O40:3(CCCo); O41:3(CCCo); O50:3(CCCo)
+Co-O4_DV,bare,4,OOOO,0.01,True,Xover,O31:3(CCCo); O40:3(CCCo); O41:3(CCCo); O50:3(CCCo)
+Co-OC2_SV,H_M,4,CCHO,1.18,False,Xover,O41:3(CCCo)
+Co-OC2_SV,bare,3,CCO,1.1,False,Xover,O41:3(CCCo)
+Co-OC3_DV,H_M,5,CCCHO,0.22,False,Xover,O41:3(CCCo)
+Co-OC3_DV,bare,4,CCCO,0.04,True,Xover,O41:3(CCCo)
+Co-S2C2_DV_cis5,H_M,5,CCHSS,0.87,False,,
+Co-S2C2_DV_cis5,H_S,4,CCSS,0.76,False,Xover,S31:4(CCCoH)
+Co-S2C2_DV_cis5,bare,4,CCSS,0.56,False,,
+Co-S2C2_DV_cis6,H_M,5,CCHSS,0.99,False,,
+Co-S2C2_DV_cis6,H_S,4,CCSS,0.95,True,Xover,S50:4(CCCoH)
+Co-S2C2_DV_cis6,bare,4,CCSS,0.89,True,,
+Co-S2C2_DV_trans,H_M,5,CCHSS,0.83,False,,
+Co-S2C2_DV_trans,H_S,4,CCSS,-0.01,False,Xover,S31:4(CCCoH)
+Co-S2C2_DV_trans,bare,4,CCSS,-0.02,False,,
+Co-S2C_SV,H_M,5,CCHSS,1.07,False,,
+Co-S2C_SV,H_S,4,CCSS,0.9,False,Xover,S41:4(CCCoH)
+Co-S2C_SV,bare,3,CSS,2.09,False,,
+Co-S2O2_DV_cis5,H_M,5,HOOSS,1.14,False,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-S2O2_DV_cis5,H_S,4,OOSS,0.66,False,Xover,S31:4(CCCoH); O41:3(CCCo); O50:3(CCCo)
+Co-S2O2_DV_cis5,bare,4,OOSS,0.68,False,Xover,O41:3(CCCo); O50:3(CCCo)
+Co-S2O2_DV_cis6,H_M,5,HOOSS,1.25,False,Xover,O31:3(CCCo); O41:3(CCCo)
+Co-S2O2_DV_cis6,H_S,4,OOSS,0.93,False,Xover,O31:3(CCCo); O41:3(CCCo); S50:4(CCCoH)
+Co-S2O2_DV_cis6,bare,4,OOSS,0.78,True,Xover,O31:3(CCCo); O41:3(CCCo)
+Co-S2O2_DV_trans,H_M,4,HOSS,1.5,False,Xover,O40:3(CCCo)
+Co-S2O2_DV_trans,H_S,4,OOSS,-0.13,False,Xover,S31:4(CCCoH); O40:3(CCCo); O41:3(CCCo)
+Co-S2O2_DV_trans,bare,4,OOSS,-0.05,False,Xover,O40:3(CCCo); O41:3(CCCo)
+Co-S2OC_DV_COSS,H_M,5,CHOSS,1.0,False,Xover,O31:3(CCCo)
+Co-S2OC_DV_COSS,H_S,4,COSS,0.8,True,Xover,O31:3(CCCo); S50:4(CCCoH)
+Co-S2OC_DV_COSS,bare,4,COSS,0.79,True,Xover,O31:3(CCCo)
+Co-S2OC_DV_CSOS,H_M,5,CHOSS,0.92,False,Xover,O50:3(CCCo)
+Co-S2OC_DV_CSOS,H_S,4,COSS,0.78,False,Xover,S31:4(CCCoH); O50:3(CCCo)
+Co-S2OC_DV_CSOS,bare,4,COSS,0.64,False,Xover,O50:3(CCCo)
+Co-S2OC_DV_CSSO,H_M,5,CHOSS,1.2,False,Xover,O40:3(CCCo)
+Co-S2OC_DV_CSSO,H_S,4,COSS,-0.01,False,Xover,S31:4(CCCoH); O40:3(CCCo)
+Co-S2OC_DV_CSSO,bare,4,COSS,0.0,False,Xover,O40:3(CCCo)
+Co-S2O_SV,H_M,6,CCHOSS,1.71,False,Xover,O31:3(CCCo)
+Co-S2O_SV,H_S,4,CCSS,0.92,False,Xover,S41:4(CCCoH)
+Co-S2O_SV,bare,5,CCOSS,1.32,False,Xover,O31:3(CCCo)
+Co-S3C_DV,H_M,5,CHSSS,1.38,False,,
+Co-S3C_DV,H_S,4,CSSS,1.25,False,Xover,S31:4(CCCoH)
+Co-S3C_DV,bare,4,CSSS,1.15,True,,
+Co-S3O_DV,H_M,4,HSSS,1.8,False,,
+Co-S3O_DV,H_S,4,OSSS,0.64,False,Xover,S31:4(CCCoH); O41:3(CCCo)
+Co-S3O_DV,bare,4,OSSS,1.12,False,Xover,O41:3(CCCo)
+Co-S3_SV,H_M,6,CCHSSS,1.25,False,,
+Co-S3_SV,H_S,5,CCSSS,1.08,False,Xover,S41:4(CCCoH)
+Co-S3_SV,bare,3,SSS,2.82,False,,
+Co-S4_DV,H_M,5,HSSSS,1.88,False,,
+Co-S4_DV,H_S,4,SSSS,1.6,True,Xover,S41:4(CCCoH)
+Co-S4_DV,bare,4,SSSS,1.48,True,,
+Co-SC2_SV,H_M,4,CCHS,1.6,False,,
+Co-SC2_SV,H_S,3,CCS,1.57,False,Xover,S41:4(CCCoH)
+Co-SC2_SV,bare,3,CCS,1.53,False,,
+Co-SC3_DV,H_M,5,CCCHS,0.61,False,,
+Co-SC3_DV,H_S,4,CCCS,0.56,True,Xover,S41:4(CCCoH)
+Co-SC3_DV,bare,6,CCCCCS,0.15,False,C4p,C29:4p(CCCCo); C30:4p(CCCCo)
+Co-SO2C_DV_COOS,H_M,5,CHOOS,0.79,False,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-SO2C_DV_COOS,H_S,4,COOS,0.1,False,Xover,O31:3(CCCo); S40:4(CCCoH); O50:3(CCCo)
+Co-SO2C_DV_COOS,bare,4,COOS,0.23,False,Xover,O31:3(CCCo); O50:3(CCCo)
+Co-SO2C_DV_COSO,H_M,5,CHOOS,0.65,False,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-SO2C_DV_COSO,H_S,4,COOS,0.47,True,Xover,O31:3(CCCo); O40:3(CCCo); S50:4(CCCoH)
+Co-SO2C_DV_COSO,bare,4,COOS,0.32,False,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-SO2C_DV_CSOO,H_M,5,CHOOS,0.64,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-SO2C_DV_CSOO,H_S,4,COOS,0.43,True,Xover,S31:4(CCCoH); O40:3(CCCo); O50:3(CCCo)
+Co-SO2C_DV_CSOO,bare,4,COOS,0.22,False,Xover,O40:3(CCCo); O50:3(CCCo)
+Co-SO2_SV,H_M,4,HOOS,1.04,False,Xover,O31:3(CCCo); O42:3(CCCo)
+Co-SO2_SV,H_S,3,OOS,1.56,False,Xover,O31:3(CCCo); S41:4(CCCoH); O42:3(CCCo)
+Co-SO2_SV,bare,3,OOS,1.49,False,Xover,O31:3(CCCo); O42:3(CCCo)
+Co-SO3_DV,H_M,4,HOOS,1.05,False,Xover,O31:3(CCCo); O40:3(CCCo)
+Co-SO3_DV,H_S,4,OOOS,-0.09,False,Xover,O31:3(CCCo); O40:3(CCCo); S41:4(CCCoH); O50:3(CCCo)
+Co-SO3_DV,bare,4,OOOS,0.31,False,Xover,O31:3(CCCo); O40:3(CCCo); O50:3(CCCo)
+Co-SOC2_DV_CCOS,H_M,5,CCHOS,0.62,False,Xover,O50:3(CCCo)
+Co-SOC2_DV_CCOS,H_S,4,CCOS,0.46,False,Xover,S40:4(CCCoH); O50:3(CCCo)
+Co-SOC2_DV_CCOS,bare,4,CCOS,0.18,False,Xover,O50:3(CCCo)
+Co-SOC2_DV_COSC,H_M,5,CCHOS,0.48,False,Xover,O31:3(CCCo)
+Co-SOC2_DV_COSC,H_S,4,CCOS,0.46,False,Xover,O31:3(CCCo); S50:4(CCCoH)
+Co-SOC2_DV_COSC,bare,4,CCOS,0.34,False,Xover,O31:3(CCCo)
+Co-SOC2_DV_CSCO,H_M,5,CCHOS,0.59,False,Xover,O40:3(CCCo)
+Co-SOC2_DV_CSCO,H_S,4,CCOS,0.14,False,Xover,S31:4(CCCoH); O40:3(CCCo)
+Co-SOC2_DV_CSCO,bare,4,CCOS,0.12,False,Xover,O40:3(CCCo)
+Co-SOC_SV,H_M,6,CCCHOS,0.67,False,Xover,O42:3(CCCo)
+Co-SOC_SV,H_S,3,COS,1.58,False,Xover,S41:4(CCCoH); O42:3(CCCo)
+Co-SOC_SV,bare,3,COS,1.46,False,Xover,O42:3(CCCo)
+Cr-C3_SV,H_M,4,CCCH,1.46,False,,
+Cr-C3_SV,bare,3,CCC,1.42,False,,
+Cr-C4_DV,H_M,5,CCCCH,0.79,False,,
+Cr-C4_DV,bare,4,CCCC,0.69,False,,
+Cr-N2C2_DV_cis5,H_M,7,CCCCHNN,0.61,False,,
+Cr-N2C2_DV_cis5,bare,6,CCCCNN,0.16,True,C4p Mplan6,C51:4p(CCCCr); C52:4p(CCCCr)
+Cr-N2C2_DV_cis6,H_M,7,CCCCHNN,0.6,False,C4p,C52:4p(CCCCr)
+Cr-N2C2_DV_cis6,bare,6,CCCCNN,0.09,True,C4p Mplan6,C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N2C2_DV_trans,H_M,5,CCHNN,0.54,False,,
+Cr-N2C2_DV_trans,bare,6,CCCCNN,0.32,True,C4p Mplan6,C29:4p(CCCCr); C30:4p(CCCrN)
+Cr-N2C_SV,H_M,4,CHNN,1.32,False,,
+Cr-N2C_SV,bare,3,CNN,1.1,False,close,close N41-Cr71 1.75 A
+Cr-N2O2_DV_cis5,H_M,5,HNNOO,0.21,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-N2O2_DV_cis5,bare,4,NNOO,-0.01,True,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-N2O2_DV_cis6,H_M,5,HNNOO,0.21,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-N2O2_DV_cis6,bare,4,NNOO,-0.01,True,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-N2O2_DV_trans,H_M,5,HNNOO,0.22,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-N2O2_DV_trans,bare,4,NNOO,-0.01,True,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-N2OC_DV_CNNO,H_M,5,CHNNO,0.3,False,Xover,O40:3(CCCr)
+Cr-N2OC_DV_CNNO,bare,6,CCCNNO,-0.01,True,C4p Mplan6 Xover,O40:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N2OC_DV_CNON,H_M,7,CCCHNNO,0.41,False,C4p Xover,C29:4p(CCCrN); C30:4p(CCCrN); O50:3(CCCr)
+Cr-N2OC_DV_CNON,bare,6,CCCNNO,0.03,True,C4p Mplan6 Xover close,C29:4p(CCCrN); C30:4p(CCCrN); O50:3(CCCr); close N31-Cr70 1.78 A
+Cr-N2OC_DV_CONN,H_M,7,CCCHNNO,0.3,False,C4p Xover,O31:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N2OC_DV_CONN,bare,6,CCCNNO,0.01,True,C4p Mplan6 Xover,O31:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N2O_SV,H_M,4,HNNO,1.34,False,Xover,O31:3(CCCr)
+Cr-N2O_SV,bare,3,NNO,1.19,False,Xover,O31:3(CCCr)
+Cr-N2S2_DV_cis5,H_M,5,HNNSS,1.02,False,,
+Cr-N2S2_DV_cis5,H_S,6,CCNNSS,0.84,False,Xover,S31:4(CCCrH)
+Cr-N2S2_DV_cis5,bare,6,CCNNSS,0.77,False,,
+Cr-N2S2_DV_cis6,H_M,5,HNNSS,1.08,False,,
+Cr-N2S2_DV_cis6,H_S,4,NNSS,0.85,True,Xover,S50:4(CCCrH)
+Cr-N2S2_DV_cis6,bare,4,NNSS,0.75,False,,
+Cr-N2S2_DV_trans,H_M,5,HNNSS,1.37,False,,
+Cr-N2S2_DV_trans,H_S,4,NNSS,-0.14,False,Xover,S31:4(CCCrH)
+Cr-N2S2_DV_trans,bare,4,NNSS,0.01,False,,
+Cr-N2SC_DV_CNNS,H_M,5,CHNNS,0.55,False,,
+Cr-N2SC_DV_CNNS,H_S,4,CNNS,-0.14,False,Xover,S40:4(CCCrH)
+Cr-N2SC_DV_CNNS,bare,4,CNNS,-0.12,False,,
+Cr-N2SC_DV_CNSN,H_M,6,CCHNNS,0.8,False,,
+Cr-N2SC_DV_CNSN,H_S,6,CCCNNS,0.59,False,C4p Xover,C29:4p(CCCrN); S50:4(CCCrH)
+Cr-N2SC_DV_CNSN,bare,6,CCCNNS,0.42,False,C4p close,C29:4p(CCCrN); C30:4p(CCCrN); close N31-Cr70 1.78 A
+Cr-N2SC_DV_CSNN,H_M,6,CCHNNS,0.69,False,,
+Cr-N2SC_DV_CSNN,H_S,6,CCCNNS,0.5,False,C4p Xover,S31:4(CCCrH); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N2SC_DV_CSNN,bare,6,CCCNNS,0.37,False,C4p close,C51:4p(CCCrN); C52:4p(CCCCr); close N50-Cr70 1.78 A
+Cr-N2SO_DV_NNOS,H_M,5,HNNOS,0.63,False,Xover,O50:3(CCCr)
+Cr-N2SO_DV_NNOS,H_S,4,NNOS,0.38,False,Xover,S40:4(CCCrH); O50:3(CCCr)
+Cr-N2SO_DV_NNOS,bare,4,NNOS,0.15,False,Xover,O50:3(CCCr)
+Cr-N2SO_DV_NONS,H_M,5,HNNOS,0.65,False,Xover,O31:3(CCCr)
+Cr-N2SO_DV_NONS,H_S,4,NNOS,0.53,False,Xover,O31:3(CCCr); S40:4(CCCrH)
+Cr-N2SO_DV_NONS,bare,4,NNOS,0.24,False,Xover,O31:3(CCCr)
+Cr-N2SO_DV_NOSN,H_M,5,HNNOS,0.68,False,Xover,O31:3(CCCr)
+Cr-N2SO_DV_NOSN,H_S,4,NNOS,0.54,False,Xover,O31:3(CCCr); S50:4(CCCrH)
+Cr-N2SO_DV_NOSN,bare,4,NNOS,0.21,False,Xover,O31:3(CCCr)
+Cr-N2S_SV,H_M,6,CCHNNS,1.61,False,,
+Cr-N2S_SV,H_S,5,CCNNS,1.44,False,Xover,S31:4(CCCrH)
+Cr-N2S_SV,bare,5,CCNNS,1.43,False,,
+Cr-N3C_DV,H_M,7,CCCHNNN,0.26,False,C4p,C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N3C_DV,bare,6,CCCNNN,-0.02,True,C4p Mplan6,C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-N3O_DV,H_M,5,HNNNO,0.21,False,Xover,O41:3(CCCr)
+Cr-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCCr)
+Cr-N3S_DV,H_M,5,HNNNS,0.63,False,,
+Cr-N3S_DV,H_S,5,CNNNS,0.45,False,C4p Xover,C29:4p(CCCrN); S41:4(CCCrH)
+Cr-N3S_DV,bare,4,NNNS,0.22,False,,
+Cr-N3_SV,H_M,4,HNNN,1.26,False,,
+Cr-N3_SV,bare,3,NNN,1.05,False,close,close N31-Cr71 1.77 A
+Cr-N4_DV,H_M,5,HNNNN,0.21,False,,
+Cr-N4_DV,bare,4,NNNN,-0.01,True,,
+Cr-NC2_SV,H_M,4,CCHN,1.37,False,,
+Cr-NC2_SV,bare,3,CCN,1.33,False,close,close N41-Cr71 1.78 A
+Cr-NC3_DV,H_M,5,CCCHN,0.72,False,,
+Cr-NC3_DV,bare,6,CCCCCN,0.48,True,C4p Mplan6,C51:4p(CCCCr); C52:4p(CCCrN)
+Cr-NO2C_DV_CNOO,H_M,5,CHNOO,0.35,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-NO2C_DV_CNOO,bare,4,CNOO,0.0,True,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-NO2C_DV_CONO,H_M,5,CHNOO,0.27,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-NO2C_DV_CONO,bare,4,CNOO,-0.0,True,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-NO2C_DV_COON,H_M,5,CHNOO,0.55,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-NO2C_DV_COON,bare,4,CNOO,-0.0,True,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-NO2_SV,H_M,4,HNOO,1.32,False,Xover,O31:3(CCCr); O42:3(CCCr)
+Cr-NO2_SV,bare,3,NOO,1.24,False,Xover,O31:3(CCCr); O42:3(CCCr)
+Cr-NO3_DV,H_M,5,HNOOO,0.23,False,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-NO3_DV,bare,4,NOOO,-0.01,True,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-NOC2_DV_CCNO,H_M,7,CCCCHNO,0.52,False,C4p Xover,O40:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-NOC2_DV_CCNO,bare,6,CCCCNO,0.03,True,C4p Mplan6 Xover,O40:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-NOC2_DV_CNCO,H_M,5,CCHNO,0.79,False,Xover,O40:3(CCCr)
+Cr-NOC2_DV_CNCO,bare,6,CCCCNO,0.02,True,C4p Mplan6 Xover,O40:3(CCCr); C51:4p(CCCCr); C52:4p(CCCCr)
+Cr-NOC2_DV_CNOC,H_M,7,CCCCHNO,0.52,False,C4p Xover,C29:4p(CCCCr); C30:4p(CCCrN); O50:3(CCCr)
+Cr-NOC2_DV_CNOC,bare,6,CCCCNO,0.21,True,C4p Mplan6 Xover close,C29:4p(CCCCr); C30:4p(CCCrN); O50:3(CCCr); close N31-Cr70 1.77 A
+Cr-NOC_SV,H_M,4,CHNO,1.37,False,Xover,O42:3(CCCr)
+Cr-NOC_SV,bare,3,CNO,1.27,False,Xover,O42:3(CCCr)
+Cr-NS2C_DV_CNSS,H_M,5,CHNSS,1.37,False,,
+Cr-NS2C_DV_CNSS,H_S,4,CNSS,-0.2,False,Xover,S50:4(CCCrH)
+Cr-NS2C_DV_CNSS,bare,5,CCNSS,0.75,False,C4p,C30:4p(CCCrN)
+Cr-NS2C_DV_CSNS,H_M,7,CCCHNSS,1.07,False,,
+Cr-NS2C_DV_CSNS,H_S,6,CCCNSS,0.88,False,Xover,S31:4(CCCrH)
+Cr-NS2C_DV_CSNS,bare,6,CCCNSS,0.81,False,,
+Cr-NS2C_DV_CSSN,H_M,5,CHNSS,1.47,False,,
+Cr-NS2C_DV_CSSN,H_S,6,CCCNSS,-0.21,False,C4p Xover,S31:4(CCCrH); C52:4p(CCCCr)
+Cr-NS2C_DV_CSSN,bare,4,CNSS,-0.13,False,,
+Cr-NS2O_DV_NOSS,H_M,5,HNOSS,1.13,False,Xover,O31:3(CCCr)
+Cr-NS2O_DV_NOSS,H_S,4,NOSS,0.9,True,Xover,O31:3(CCCr); S50:4(CCCrH)
+Cr-NS2O_DV_NOSS,bare,4,NOSS,0.78,False,Xover,O31:3(CCCr)
+Cr-NS2O_DV_NSOS,H_M,5,HNOSS,1.1,False,Xover,O50:3(CCCr)
+Cr-NS2O_DV_NSOS,H_S,5,CNOSS,0.93,False,Xover,S31:4(CCCrH); O50:3(CCCr)
+Cr-NS2O_DV_NSOS,bare,5,CNOSS,0.77,False,Xover,O50:3(CCCr)
+Cr-NS2O_DV_NSSO,H_M,5,HNOSS,1.5,False,Xover,O40:3(CCCr)
+Cr-NS2O_DV_NSSO,H_S,4,NOSS,-0.19,False,Xover,S31:4(CCCrH); O40:3(CCCr)
+Cr-NS2O_DV_NSSO,bare,4,NOSS,-0.04,False,Xover,O40:3(CCCr)
+Cr-NS2_SV,H_M,8,CCCCHNSS,1.08,False,,
+Cr-NS2_SV,H_S,5,CCNSS,1.76,False,Xover close,S42:4(CCCrH); close N41-Cr71 1.78 A
+Cr-NS2_SV,bare,7,CCCCNSS,0.78,False,,
+Cr-NS3_DV,H_M,5,HNSSS,1.65,False,,
+Cr-NS3_DV,H_S,4,NSSS,0.21,False,Xover,S31:4(CCCrH)
+Cr-NS3_DV,bare,4,NSSS,0.33,False,,
+Cr-NSC2_DV_CCNS,H_M,7,CCCCHNS,0.87,False,,
+Cr-NSC2_DV_CCNS,H_S,4,CCNS,-0.4,False,Xover,S40:4(CCCrH)
+Cr-NSC2_DV_CCNS,bare,6,CCCCNS,-0.07,False,C4p,C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-NSC2_DV_CNCS,H_M,5,CCHNS,0.86,False,,
+Cr-NSC2_DV_CNCS,H_S,4,CCNS,-0.42,False,Xover,S40:4(CCCrH)
+Cr-NSC2_DV_CNCS,bare,4,CCNS,-0.19,False,,
+Cr-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.8,False,,
+Cr-NSC2_DV_CNSC,H_S,6,CCCCNS,0.66,False,Xover,S50:4(CCCrH)
+Cr-NSC2_DV_CNSC,bare,6,CCCCNS,0.6,False,C4p close,C29:4p(CCCCr); close N31-Cr70 1.78 A
+Cr-NSC_SV,H_M,5,CCHNS,1.66,False,,
+Cr-NSC_SV,H_S,5,CCCNS,1.51,False,Xover,S42:4(CCCrH)
+Cr-NSC_SV,bare,5,CCCNS,1.52,False,,
+Cr-NSO2_DV_NOOS,H_M,5,HNOOS,0.66,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-NSO2_DV_NOOS,H_S,4,NOOS,0.33,False,Xover,O31:3(CCCr); S40:4(CCCrH); O50:3(CCCr)
+Cr-NSO2_DV_NOOS,bare,4,NOOS,0.15,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-NSO2_DV_NOSO,H_M,5,HNOOS,0.64,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-NSO2_DV_NOSO,H_S,4,NOOS,0.35,False,Xover,O31:3(CCCr); O40:3(CCCr); S50:4(CCCrH)
+Cr-NSO2_DV_NOSO,bare,4,NOOS,0.16,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-NSO2_DV_NSOO,H_M,5,HNOOS,0.7,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-NSO2_DV_NSOO,H_S,4,NOOS,0.6,False,Xover,S31:4(CCCrH); O40:3(CCCr); O50:3(CCCr)
+Cr-NSO2_DV_NSOO,bare,4,NOOS,0.2,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-NSOC_DV_CNOS,H_M,5,CHNOS,0.56,False,Xover,O50:3(CCCr)
+Cr-NSOC_DV_CNOS,H_S,5,CCNOS,-0.22,False,C4p Xover,C30:4p(CCCrN); S40:4(CCCrH); O50:3(CCCr)
+Cr-NSOC_DV_CNOS,bare,5,CCNOS,-0.19,False,C4p Xover,C30:4p(CCCrN); O50:3(CCCr)
+Cr-NSOC_DV_CNSO,H_M,5,CHNOS,1.02,False,Xover,O40:3(CCCr)
+Cr-NSOC_DV_CNSO,H_S,5,CCNOS,0.72,False,Xover,O40:3(CCCr); S50:4(CCCrH)
+Cr-NSOC_DV_CNSO,bare,5,CCNOS,0.47,False,C4p Xover,C30:4p(CCCrN); O40:3(CCCr)
+Cr-NSOC_DV_CONS,H_M,5,CHNOS,0.68,False,Xover,O31:3(CCCr)
+Cr-NSOC_DV_CONS,H_S,4,CNOS,-0.19,False,Xover,O31:3(CCCr); S40:4(CCCrH)
+Cr-NSOC_DV_CONS,bare,4,CNOS,-0.14,False,Xover,O31:3(CCCr)
+Cr-NSOC_DV_COSN,H_M,5,CHNOS,0.85,False,Xover,O31:3(CCCr)
+Cr-NSOC_DV_COSN,H_S,6,CCCNOS,0.68,False,Xover,O31:3(CCCr); S50:4(CCCrH)
+Cr-NSOC_DV_COSN,bare,6,CCCNOS,0.55,False,C4p Xover,C29:4p(CCCrN); O31:3(CCCr)
+Cr-NSOC_DV_CSNO,H_M,6,CCHNOS,0.81,False,Xover,O40:3(CCCr)
+Cr-NSOC_DV_CSNO,H_S,6,CCCNOS,0.57,False,C4p Xover,S31:4(CCCrH); O40:3(CCCr); C52:4p(CCCCr)
+Cr-NSOC_DV_CSNO,bare,6,CCCNOS,0.38,False,C4p Xover,O40:3(CCCr); C51:4p(CCCrN); C52:4p(CCCCr)
+Cr-NSOC_DV_CSON,H_M,5,CHNOS,0.78,False,Xover,O50:3(CCCr)
+Cr-NSOC_DV_CSON,H_S,6,CCCNOS,0.58,False,C4p Xover,S31:4(CCCrH); O50:3(CCCr); C52:4p(CCCCr)
+Cr-NSOC_DV_CSON,bare,6,CCCNOS,0.44,False,C4p Xover,O50:3(CCCr); C51:4p(CCCrO); C52:4p(CCCCr)
+Cr-NSO_SV,H_M,6,CCHNOS,1.56,False,Xover,O31:3(CCCr)
+Cr-NSO_SV,H_S,6,CCCNOS,1.23,False,Xover,O31:3(CCCr); S42:4(CCCrH)
+Cr-NSO_SV,bare,6,CCCNOS,1.19,False,Xover,O31:3(CCCr)
+Cr-O2C2_DV_cis5,H_M,5,CCHOO,0.86,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-O2C2_DV_cis5,bare,6,CCCCOO,0.02,True,C4p Mplan6 Xover,O31:3(CCCr); O40:3(CCCr); C51:4p(CCCCr); C52:4p(CCCCr)
+Cr-O2C2_DV_cis6,H_M,5,CCHOO,0.96,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-O2C2_DV_cis6,bare,6,CCCCOO,0.06,True,C4p Mplan6 Xover,O40:3(CCCr); O50:3(CCCr); C51:4p(CCCrO); C52:4p(CCCCr)
+Cr-O2C2_DV_trans,H_M,5,CCHOO,0.66,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-O2C2_DV_trans,bare,6,CCCCOO,0.12,True,C4p Mplan6 Xover,C29:4p(CCCCr); C30:4p(CCCrO); O31:3(CCCr); O50:3(CCCr)
+Cr-O2C_SV,H_M,4,CHOO,1.4,False,Xover,O41:3(CCCr); O42:3(CCCr)
+Cr-O2C_SV,bare,3,COO,1.32,False,Xover,O41:3(CCCr); O42:3(CCCr)
+Cr-O3C_DV,H_M,5,CHOOO,0.34,False,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-O3C_DV,bare,4,COOO,0.0,True,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-O3_SV,H_M,4,HOOO,1.27,False,Xover,O31:3(CCCr); O41:3(CCCr); O42:3(CCCr)
+Cr-O3_SV,bare,3,OOO,1.27,False,Xover,O31:3(CCCr); O41:3(CCCr); O42:3(CCCr)
+Cr-O4_DV,H_M,5,HOOOO,0.24,False,Xover,O31:3(CCCr); O40:3(CCCr); O41:3(CCCr); O50:3(CCCr)
+Cr-O4_DV,bare,4,OOOO,-0.01,True,Xover,O31:3(CCCr); O40:3(CCCr); O41:3(CCCr); O50:3(CCCr)
+Cr-OC2_SV,H_M,4,CCHO,1.41,False,Xover,O41:3(CCCr)
+Cr-OC2_SV,bare,3,CCO,1.36,False,Xover,O41:3(CCCr)
+Cr-OC3_DV,H_M,5,CCCHO,0.81,False,Xover,O41:3(CCCr)
+Cr-OC3_DV,bare,6,CCCCCO,0.53,False,C4p Xover,C29:4p(CCCCr); C30:4p(CCCCr); O41:3(CCCr)
+Cr-S2C2_DV_cis5,H_M,7,CCCCHSS,1.22,False,,
+Cr-S2C2_DV_cis5,H_S,4,CCSS,-0.16,False,Xover,S31:4(CCCrH)
+Cr-S2C2_DV_cis5,bare,4,CCSS,-0.03,False,,
+Cr-S2C2_DV_cis6,H_M,5,CCHSS,1.53,False,,
+Cr-S2C2_DV_cis6,H_S,4,CCSS,-0.29,False,Xover,S50:4(CCCrH)
+Cr-S2C2_DV_cis6,bare,4,CCSS,-0.0,False,,
+Cr-S2C2_DV_trans,H_M,5,CCHSS,1.5,False,,
+Cr-S2C2_DV_trans,H_S,6,CCCCSS,-0.29,False,C4p Xover,S31:4(CCCrH); C52:4p(CCCCr)
+Cr-S2C2_DV_trans,bare,6,CCCCSS,-0.16,False,C4p,C29:4p(CCCCr)
+Cr-S2C_SV,H_M,7,CCCCHSS,1.13,False,,
+Cr-S2C_SV,H_S,7,CCCCCSS,0.83,False,Xover,S41:4(CCCrH)
+Cr-S2C_SV,bare,7,CCCCCSS,0.81,False,,
+Cr-S2O2_DV_cis5,H_M,5,HOOSS,1.11,False,Xover,O41:3(CCCr); O50:3(CCCr)
+Cr-S2O2_DV_cis5,H_S,4,OOSS,0.97,False,Xover,S31:4(CCCrH); O41:3(CCCr); O50:3(CCCr)
+Cr-S2O2_DV_cis5,bare,4,OOSS,0.79,False,Xover,O41:3(CCCr); O50:3(CCCr)
+Cr-S2O2_DV_cis6,H_M,5,HOOSS,1.16,False,Xover,O31:3(CCCr); O41:3(CCCr)
+Cr-S2O2_DV_cis6,H_S,4,OOSS,0.94,True,Xover,O31:3(CCCr); O41:3(CCCr); S50:4(CCCrH)
+Cr-S2O2_DV_cis6,bare,4,OOSS,0.82,False,Xover,O31:3(CCCr); O41:3(CCCr)
+Cr-S2O2_DV_trans,H_M,5,HOOSS,1.57,False,Xover,O40:3(CCCr); O41:3(CCCr)
+Cr-S2O2_DV_trans,H_S,4,OOSS,-0.15,False,Xover,S31:4(CCCrH); O40:3(CCCr); O41:3(CCCr)
+Cr-S2O2_DV_trans,bare,4,OOSS,-0.08,False,Xover,O40:3(CCCr); O41:3(CCCr)
+Cr-S2OC_DV_COSS,H_M,5,CHOSS,1.41,False,Xover,O31:3(CCCr)
+Cr-S2OC_DV_COSS,H_S,4,COSS,1.04,False,Xover,O31:3(CCCr); S50:4(CCCrH)
+Cr-S2OC_DV_COSS,bare,4,COSS,0.21,False,Xover,O31:3(CCCr)
+Cr-S2OC_DV_CSOS,H_M,5,CHOSS,1.25,False,Xover,O50:3(CCCr)
+Cr-S2OC_DV_CSOS,H_S,5,CCOSS,-0.12,False,Xover,S31:4(CCCrH); O50:3(CCCr)
+Cr-S2OC_DV_CSOS,bare,4,COSS,0.09,False,Xover,O50:3(CCCr)
+Cr-S2OC_DV_CSSO,H_M,5,CHOSS,1.61,False,Xover,O40:3(CCCr)
+Cr-S2OC_DV_CSSO,H_S,6,CCCOSS,-0.32,False,C4p Xover,S31:4(CCCrH); O40:3(CCCr); C52:4p(CCCCr)
+Cr-S2OC_DV_CSSO,bare,4,COSS,-0.2,False,Xover,O40:3(CCCr)
+Cr-S2O_SV,H_M,6,CCHOSS,1.77,False,Xover,O31:3(CCCr)
+Cr-S2O_SV,H_S,6,CCCOSS,0.92,False,Xover,O31:3(CCCr); S41:4(CCCrH)
+Cr-S2O_SV,bare,5,CCOSS,1.54,False,Xover,O31:3(CCCr)
+Cr-S3C_DV,H_M,5,CHSSS,1.83,False,,
+Cr-S3C_DV,H_S,5,CCSSS,0.04,False,Xover,S31:4(CCCrH)
+Cr-S3C_DV,bare,4,CSSS,0.19,False,,
+Cr-S3O_DV,H_M,5,HOSSS,1.66,False,Xover,O41:3(CCCr)
+Cr-S3O_DV,H_S,5,CCSSS,0.08,False,Xover,S31:4(CCCrH)
+Cr-S3O_DV,bare,6,CCOSSS,0.27,False,Xover,O41:3(CCCr)
+Cr-S3_SV,H_M,6,CCHSSS,1.61,False,,
+Cr-S3_SV,H_S,6,CCHSSS,1.59,False,,
+Cr-S3_SV,bare,5,CCSSS,1.35,False,,
+Cr-S4_DV,H_M,5,HSSSS,2.13,False,,
+Cr-S4_DV,H_S,5,CCSSS,0.15,False,,
+Cr-S4_DV,bare,6,CCSSSS,0.63,False,,
+Cr-SC2_SV,H_M,4,CCHS,1.85,False,,
+Cr-SC2_SV,H_S,5,CCCCS,1.58,False,Xover,S41:4(CCCrH)
+Cr-SC2_SV,bare,5,CCCCS,1.59,False,,
+Cr-SC3_DV,H_M,6,CCCCHS,0.93,False,,
+Cr-SC3_DV,H_S,4,CCCS,-0.65,False,Xover,S41:4(CCCrH)
+Cr-SC3_DV,bare,5,CCCCS,-0.51,False,C4p,C29:4p(CCCCr)
+Cr-SO2C_DV_COOS,H_M,5,CHOOS,0.61,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-SO2C_DV_COOS,H_S,4,COOS,-0.19,False,Xover,O31:3(CCCr); S40:4(CCCrH); O50:3(CCCr)
+Cr-SO2C_DV_COOS,bare,4,COOS,-0.21,False,Xover,O31:3(CCCr); O50:3(CCCr)
+Cr-SO2C_DV_COSO,H_M,5,CHOOS,0.99,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-SO2C_DV_COSO,H_S,4,COOS,0.77,False,Xover,O31:3(CCCr); O40:3(CCCr); S50:4(CCCrH)
+Cr-SO2C_DV_COSO,bare,4,COOS,0.42,False,Xover,O31:3(CCCr); O40:3(CCCr)
+Cr-SO2C_DV_CSOO,H_M,5,CHOOS,0.92,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-SO2C_DV_CSOO,H_S,5,CCOOS,0.69,False,Xover,S31:4(CCCrH); O40:3(CCCr); O50:3(CCCr)
+Cr-SO2C_DV_CSOO,bare,4,COOS,0.24,False,Xover,O40:3(CCCr); O50:3(CCCr)
+Cr-SO2_SV,H_M,6,CCHOOS,1.62,False,Xover,O31:3(CCCr); O42:3(CCCr)
+Cr-SO2_SV,H_S,6,CCCOOS,1.19,False,Xover,O31:3(CCCr); S41:4(CCCrH); O42:3(CCCr)
+Cr-SO2_SV,bare,6,CCCOOS,1.17,False,Xover,O31:3(CCCr); O42:3(CCCr)
+Cr-SO3_DV,H_M,5,HOOOS,0.69,False,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-SO3_DV,H_S,4,OOOS,0.59,False,Xover,O31:3(CCCr); O40:3(CCCr); S41:4(CCCrH); O50:3(CCCr)
+Cr-SO3_DV,bare,4,OOOS,0.16,False,Xover,O31:3(CCCr); O40:3(CCCr); O50:3(CCCr)
+Cr-SOC2_DV_CCOS,H_M,5,CCHOS,1.23,False,Xover,O50:3(CCCr)
+Cr-SOC2_DV_CCOS,H_S,4,CCOS,-0.44,False,Xover,S40:4(CCCrH); O50:3(CCCr)
+Cr-SOC2_DV_CCOS,bare,4,CCOS,-0.36,False,Xover,O50:3(CCCr)
+Cr-SOC2_DV_COCS,H_M,5,CCHOS,1.07,False,Xover,O31:3(CCCr)
+Cr-SOC2_DV_COCS,H_S,4,CCOS,-0.3,False,Xover,O31:3(CCCr); S40:4(CCCrH)
+Cr-SOC2_DV_COCS,bare,4,CCOS,-0.3,False,Xover,O31:3(CCCr)
+Cr-SOC2_DV_COSC,H_M,5,CCHOS,0.85,False,Xover,O31:3(CCCr)
+Cr-SOC2_DV_COSC,H_S,6,CCCCOS,0.7,False,Xover,O31:3(CCCr); S50:4(CCCrH)
+Cr-SOC2_DV_COSC,bare,6,CCCCOS,0.59,False,Xover,O31:3(CCCr)
+Cr-SOC_SV,H_M,6,CCCHOS,1.49,False,Xover,O42:3(CCCr)
+Cr-SOC_SV,H_S,6,CCCCOS,1.24,False,Xover,S41:4(CCCrH); O42:3(CCCr)
+Cr-SOC_SV,bare,6,CCCCOS,1.22,False,Xover,O42:3(CCCr)
+Cu-C3_SV,H_M,4,CCCH,1.43,False,,
+Cu-C3_SV,bare,3,CCC,1.42,False,,
+Cu-C4_DV,H_M,5,CCCCH,0.02,False,,
+Cu-C4_DV,bare,4,CCCC,-0.01,True,,
+Cu-N2C2_DV_cis5,H_M,5,CCHNN,0.3,False,,
+Cu-N2C2_DV_cis5,bare,4,CCNN,-0.01,True,,
+Cu-N2C2_DV_cis6,H_M,5,CCHNN,0.4,False,,
+Cu-N2C2_DV_cis6,bare,4,CCNN,-0.01,True,,
+Cu-N2C2_DV_trans,H_M,5,CCHNN,0.35,False,,
+Cu-N2C2_DV_trans,bare,4,CCNN,-0.01,True,,
+Cu-N2C_SV,H_M,4,CHNN,1.38,False,,
+Cu-N2C_SV,bare,3,CNN,1.34,False,,
+Cu-N2O2_DV_cis5,H_M,3,HNN,1.14,False,,
+Cu-N2O2_DV_cis5,bare,4,NNOO,0.38,True,Xover,O31:3(CCCu); O40:3(CCCu)
+Cu-N2O2_DV_cis6,H_M,3,HNN,1.3,False,,
+Cu-N2O2_DV_cis6,bare,4,NNOO,0.24,True,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-N2O2_DV_trans,H_M,5,HNNOO,0.97,False,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-N2O2_DV_trans,bare,4,NNOO,0.28,True,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-N2OC_DV_CNNO,H_M,5,CHNNO,0.85,False,Xover,O40:3(CCCu)
+Cu-N2OC_DV_CNNO,bare,4,CNNO,0.02,True,Xover,O40:3(CCCu)
+Cu-N2OC_DV_CONN,H_M,5,CHNNO,0.59,False,Xover,O31:3(CCCu)
+Cu-N2OC_DV_CONN,bare,4,CNNO,-0.01,True,Xover,O31:3(CCCu)
+Cu-N2OC_DV_NONC,H_M,4,CHNN,0.72,False,,
+Cu-N2OC_DV_NONC,bare,4,CNNO,-0.01,True,Xover,O31:3(CCCu)
+Cu-N2O_SV,H_M,4,HNNO,1.58,False,Xover,O31:3(CCCu)
+Cu-N2O_SV,bare,3,NNO,1.44,False,Xover,O31:3(CCCu)
+Cu-N2S2_DV_cis5,H_M,4,CHNS,2.13,False,,
+Cu-N2S2_DV_cis5,H_S,4,NNSS,-0.06,False,Xover,S31:4(CCCuH)
+Cu-N2S2_DV_cis5,bare,4,NNSS,0.03,False,,
+Cu-N2S2_DV_cis6,H_M,4,HNNS,1.52,False,,
+Cu-N2S2_DV_cis6,H_S,4,NNSS,0.33,False,Xover,S50:4(CCCuH)
+Cu-N2S2_DV_cis6,bare,4,NNSS,0.77,False,,
+Cu-N2S2_DV_trans,H_M,5,HNNSS,0.77,False,close,close Cu70-H71 1.36 A
+Cu-N2S2_DV_trans,H_S,4,NNSS,-0.15,False,Xover,S31:4(CCCuH)
+Cu-N2S2_DV_trans,bare,4,NNSS,0.87,True,,
+Cu-N2SC_DV_CNNS,H_M,4,CHNS,1.09,False,,
+Cu-N2SC_DV_CNNS,H_S,4,CNNS,0.1,False,Xover,S40:4(CCCuH)
+Cu-N2SC_DV_CNNS,bare,4,CNNS,0.24,False,,
+Cu-N2SC_DV_CNSN,H_M,5,CHNNS,0.84,False,,
+Cu-N2SC_DV_CNSN,H_S,4,CNNS,0.21,False,Xover,S50:4(CCCuH)
+Cu-N2SC_DV_CNSN,bare,4,CNNS,0.27,False,,
+Cu-N2SC_DV_CSNN,H_M,5,CHNNS,0.69,False,,
+Cu-N2SC_DV_CSNN,H_S,4,CNNS,0.07,False,Xover,S31:4(CCCuH)
+Cu-N2SC_DV_CSNN,bare,4,CNNS,0.21,False,,
+Cu-N2SO_DV_NNOS,H_M,4,HNNS,1.32,False,,
+Cu-N2SO_DV_NNOS,H_S,4,NNOS,-0.31,False,Xover,S40:4(CCCuH); O50:3(CCCu)
+Cu-N2SO_DV_NNOS,bare,4,NNOS,0.42,False,Xover,O50:3(CCCu)
+Cu-N2SO_DV_NSNO,H_M,4,HNNS,1.14,False,,
+Cu-N2SO_DV_NSNO,H_S,4,NNOS,-0.38,False,Xover,S31:4(CCCuH); O40:3(CCCu)
+Cu-N2SO_DV_NSNO,bare,4,NNOS,-0.11,False,Xover,O40:3(CCCu)
+Cu-N2SO_DV_NSON,H_M,4,HNOS,1.49,False,Xover,O50:3(CCCu)
+Cu-N2SO_DV_NSON,H_S,4,NNOS,-0.15,False,Xover,S31:4(CCCuH); O50:3(CCCu)
+Cu-N2SO_DV_NSON,bare,4,NNOS,0.29,False,Xover,O50:3(CCCu)
+Cu-N2S_SV,H_M,4,HNNS,1.38,False,,
+Cu-N2S_SV,H_S,3,NNS,1.57,False,Xover,S31:4(CCCuH)
+Cu-N2S_SV,bare,3,NNS,1.5,False,,
+Cu-N3C_DV,H_M,5,CHNNN,0.42,False,,
+Cu-N3C_DV,bare,4,CNNN,-0.01,True,,
+Cu-N3O_DV,H_M,4,HNNN,0.94,False,,
+Cu-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCCu)
+Cu-N3S_DV,H_M,4,HNNS,1.38,False,,
+Cu-N3S_DV,H_S,4,NNNS,-0.02,False,Xover,S41:4(CCCuH)
+Cu-N3S_DV,bare,4,NNNS,0.25,False,,
+Cu-N3_SV,H_M,4,HNNN,1.43,False,,
+Cu-N3_SV,bare,3,NNN,1.37,False,,
+Cu-N4_DV,H_M,5,HNNNN,0.54,False,,
+Cu-N4_DV,bare,4,NNNN,-0.01,True,,
+Cu-NC2_SV,H_M,4,CCHN,1.5,False,,
+Cu-NC2_SV,bare,3,CCN,1.34,False,,
+Cu-NC3_DV,H_M,5,CCCHN,0.24,False,,
+Cu-NC3_DV,bare,4,CCCN,-0.01,True,,
+Cu-NO2C_DV_CNOO,H_M,3,CHN,1.06,False,,
+Cu-NO2C_DV_CNOO,bare,4,CNOO,0.02,True,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-NO2C_DV_COON,H_M,5,CHNOO,0.56,False,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-NO2C_DV_COON,bare,4,CNOO,0.04,True,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-NO2C_DV_ONOC,H_M,4,CHNO,0.91,False,Xover,O41:3(CCCu)
+Cu-NO2C_DV_ONOC,bare,4,CNOO,0.04,True,Xover,O41:3(CCCu); O50:3(CCCu)
+Cu-NO2_SV,H_M,4,HNOO,1.66,False,Xover,O31:3(CCCu); O42:3(CCCu)
+Cu-NO2_SV,bare,3,NOO,1.48,False,Xover,O31:3(CCCu); O42:3(CCCu)
+Cu-NO3_DV,H_M,3,HNO,1.38,False,Xover,O31:3(CCCu)
+Cu-NO3_DV,bare,4,NOOO,0.73,False,Xover,O31:3(CCCu); O40:3(CCCu); O50:3(CCCu)
+Cu-NOC2_DV_CCNO,H_M,4,CCHN,0.85,False,,
+Cu-NOC2_DV_CCNO,bare,4,CCNO,0.02,True,Xover,O40:3(CCCu)
+Cu-NOC2_DV_CNCO,H_M,5,CCHNO,0.59,False,Xover,O40:3(CCCu)
+Cu-NOC2_DV_CNCO,bare,4,CCNO,-0.01,True,Xover,O40:3(CCCu)
+Cu-NOC2_DV_CNOC,H_M,5,CCHNO,0.54,False,Xover,O50:3(CCCu)
+Cu-NOC2_DV_CNOC,bare,4,CCNO,-0.01,True,Xover,O50:3(CCCu)
+Cu-NOC_SV,H_M,4,CHNO,1.46,False,Xover,O42:3(CCCu)
+Cu-NOC_SV,bare,3,CNO,1.44,False,Xover,O42:3(CCCu)
+Cu-NS2C_DV_CNSS,H_M,4,CHNS,1.32,False,,
+Cu-NS2C_DV_CNSS,H_S,4,CNSS,0.68,False,Xover,S50:4(CCCuH)
+Cu-NS2C_DV_CNSS,bare,4,CNSS,0.73,False,,
+Cu-NS2C_DV_CSNS,H_M,5,CHNSS,0.43,False,,
+Cu-NS2C_DV_CSNS,H_S,4,CNSS,-0.09,False,Xover,S31:4(CCCuH)
+Cu-NS2C_DV_CSNS,bare,4,CNSS,0.34,False,,
+Cu-NS2C_DV_SNCS,H_M,2,SS,1.49,True,Mlow close,close S40-Cu70 1.80 A
+Cu-NS2C_DV_SNCS,H_S,2,SS,1.46,True,Mlow Xover close,S41:4(CCCuH); close S41-Cu70 1.79 A
+Cu-NS2C_DV_SNCS,bare,4,CNSS,0.88,True,close,close S40-Cu70 2.00 A
+Cu-NS2O_DV_NOSS,H_M,3,HNS,1.76,False,,
+Cu-NS2O_DV_NOSS,H_S,4,NOSS,-0.36,False,Xover,O31:3(CCCu); S50:4(CCCuH)
+Cu-NS2O_DV_NOSS,bare,4,NOSS,0.86,False,Xover,O31:3(CCCu)
+Cu-NS2O_DV_SNOS,H_M,4,NOSS,1.2,False,Xover close,O50:3(CCCu); close S41-Cu70 1.92 A
+Cu-NS2O_DV_SNOS,H_S,4,NOSS,-0.48,False,Xover,S41:4(CCCuH); O50:3(CCCu)
+Cu-NS2O_DV_SNOS,bare,4,NOSS,-0.41,False,Xover,O50:3(CCCu)
+Cu-NS2O_DV_SNSO,H_M,3,HNS,2.12,False,,
+Cu-NS2O_DV_SNSO,H_S,4,NOSS,-0.1,False,Xover,O40:3(CCCu); S41:4(CCCuH)
+Cu-NS2O_DV_SNSO,bare,4,NOSS,-0.14,False,Xover,O40:3(CCCu)
+Cu-NS2_SV,H_M,3,HNS,2.32,False,,
+Cu-NS2_SV,H_S,5,CCNSS,1.06,False,Xover,S42:4(CCCuH)
+Cu-NS2_SV,bare,5,CCNSS,0.92,False,,
+Cu-NS3_DV,H_M,5,HNSSS,1.23,False,,
+Cu-NS3_DV,H_S,5,CCNSS,-0.45,False,Xover,S31:4(CCCuH)
+Cu-NS3_DV,bare,3,NSS,-0.01,False,,
+Cu-NSC2_DV_CCNS,H_M,4,CCHS,1.28,False,,
+Cu-NSC2_DV_CCNS,H_S,4,CCNS,0.17,False,Xover,S40:4(CCCuH)
+Cu-NSC2_DV_CCNS,bare,4,CCNS,0.27,False,,
+Cu-NSC2_DV_CNCS,H_M,5,CCHNS,0.8,False,,
+Cu-NSC2_DV_CNCS,H_S,4,CCNS,0.14,False,Xover,S40:4(CCCuH)
+Cu-NSC2_DV_CNCS,bare,4,CCNS,0.23,False,,
+Cu-NSC2_DV_CNSC,H_M,5,CCHNS,0.1,False,,
+Cu-NSC2_DV_CNSC,H_S,4,CCNS,0.25,False,Xover,S50:4(CCCuH)
+Cu-NSC2_DV_CNSC,bare,4,CCNS,0.29,False,,
+Cu-NSC_SV,H_M,3,CHN,1.45,False,,
+Cu-NSC_SV,H_S,3,CNS,1.64,False,Xover,S42:4(CCCuH)
+Cu-NSC_SV,bare,4,CCNS,0.95,False,,
+Cu-NSO2_DV_NSOO,H_M,4,HNOS,1.39,False,Xover,O50:3(CCCu)
+Cu-NSO2_DV_NSOO,H_S,4,NOOS,-0.48,False,Xover,S31:4(CCCuH); O40:3(CCCu); O50:3(CCCu)
+Cu-NSO2_DV_NSOO,bare,4,NOOS,-0.46,False,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-NSO2_DV_ONOS,H_M,4,HNOS,1.82,False,Xover,O41:3(CCCu)
+Cu-NSO2_DV_ONOS,H_S,4,NOOS,-0.49,False,Xover,S40:4(CCCuH); O41:3(CCCu); O50:3(CCCu)
+Cu-NSO2_DV_ONOS,bare,4,NOOS,-0.39,False,Xover,O41:3(CCCu); O50:3(CCCu)
+Cu-NSO2_DV_ONSO,H_M,3,HNO,1.45,False,Xover,O41:3(CCCu)
+Cu-NSO2_DV_ONSO,H_S,4,NOOS,-0.61,False,Xover,O40:3(CCCu); O41:3(CCCu); S50:4(CCCuH)
+Cu-NSO2_DV_ONSO,bare,4,NOOS,-0.48,False,Xover,O40:3(CCCu); O41:3(CCCu)
+Cu-NSOC_DV_CNOS,H_M,4,CHNS,1.35,False,,
+Cu-NSOC_DV_CNOS,H_S,4,CNOS,-0.25,False,Xover,S40:4(CCCuH); O50:3(CCCu)
+Cu-NSOC_DV_CNOS,bare,4,CNOS,0.31,False,Xover,O50:3(CCCu)
+Cu-NSOC_DV_CNSO,H_M,4,CHNS,1.16,False,,
+Cu-NSOC_DV_CNSO,H_S,4,CNOS,0.14,False,Xover,O40:3(CCCu); S50:4(CCCuH)
+Cu-NSOC_DV_CNSO,bare,4,CNOS,0.32,False,Xover,O40:3(CCCu)
+Cu-NSOC_DV_CONS,H_M,4,CHNS,0.97,False,,
+Cu-NSOC_DV_CONS,H_S,4,CNOS,-0.48,False,Xover,O31:3(CCCu); S40:4(CCCuH)
+Cu-NSOC_DV_CONS,bare,4,CNOS,0.14,False,Xover,O31:3(CCCu)
+Cu-NSOC_DV_COSN,H_M,5,CHNOS,0.45,False,Xover,O31:3(CCCu)
+Cu-NSOC_DV_COSN,H_S,4,CNOS,0.23,False,Xover,O31:3(CCCu); S50:4(CCCuH)
+Cu-NSOC_DV_COSN,bare,4,CNOS,0.31,False,Xover,O31:3(CCCu)
+Cu-NSOC_DV_CSNO,H_M,5,CHNOS,0.93,False,Xover,O40:3(CCCu)
+Cu-NSOC_DV_CSNO,H_S,4,CNOS,-0.29,False,Xover,S31:4(CCCuH); O40:3(CCCu)
+Cu-NSOC_DV_CSNO,bare,4,CNOS,0.15,False,Xover,O40:3(CCCu)
+Cu-NSOC_DV_CSON,H_M,5,CHNOS,0.73,False,Xover,O50:3(CCCu)
+Cu-NSOC_DV_CSON,H_S,4,CNOS,-0.07,False,Xover,S31:4(CCCuH); O50:3(CCCu)
+Cu-NSOC_DV_CSON,bare,4,CNOS,0.2,False,Xover,O50:3(CCCu)
+Cu-NSO_SV,H_M,3,HNO,1.6,False,Xover,O31:3(CCCu)
+Cu-NSO_SV,H_S,3,NOS,1.74,False,Xover,O31:3(CCCu); S42:4(CCCuH)
+Cu-NSO_SV,bare,5,CCNOS,0.88,False,Xover,O31:3(CCCu)
+Cu-O2C2_DV_cis5,H_M,3,CCH,1.05,False,,
+Cu-O2C2_DV_cis5,bare,4,CCOO,-0.01,True,Xover,O31:3(CCCu); O40:3(CCCu)
+Cu-O2C2_DV_cis6,H_M,3,CCH,1.2,False,,
+Cu-O2C2_DV_cis6,bare,4,CCOO,0.02,True,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-O2C2_DV_trans,H_M,5,CCHOO,0.42,False,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-O2C2_DV_trans,bare,4,CCOO,0.0,True,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-O2C_SV,H_M,3,CHO,1.79,False,Xover,O41:3(CCCu)
+Cu-O2C_SV,bare,3,COO,1.56,False,Xover,O41:3(CCCu); O42:3(CCCu)
+Cu-O3C_DV,H_M,3,CHO,1.1,False,Xover,O31:3(CCCu)
+Cu-O3C_DV,bare,4,COOO,0.54,False,Xover,O31:3(CCCu); O40:3(CCCu); O50:3(CCCu)
+Cu-O3_SV,H_M,4,HOOO,1.6,False,Xover,O31:3(CCCu); O41:3(CCCu); O42:3(CCCu)
+Cu-O3_SV,bare,3,OOO,1.5,False,Xover,O31:3(CCCu); O41:3(CCCu); O42:3(CCCu)
+Cu-O4_DV,H_M,5,HOOOO,1.19,False,Xover,O31:3(CCCu); O40:3(CCCu); O41:3(CCCu); O50:3(CCCu)
+Cu-O4_DV,bare,4,OOOO,0.84,False,Xover,O31:3(CCCu); O40:3(CCCu); O41:3(CCCu); O50:3(CCCu)
+Cu-OC2_SV,H_M,4,CCHO,1.58,False,Xover,O41:3(CCCu)
+Cu-OC2_SV,bare,3,CCO,1.38,False,Xover,O41:3(CCCu)
+Cu-OC3_DV,H_M,5,CCCHO,0.46,False,Xover,O41:3(CCCu)
+Cu-OC3_DV,bare,4,CCCO,-0.01,True,Xover,O41:3(CCCu)
+Cu-S2C2_DV_cis5,H_M,5,CCHSS,0.74,False,,
+Cu-S2C2_DV_cis5,H_S,4,CCSS,0.06,False,Xover,S31:4(CCCuH)
+Cu-S2C2_DV_cis5,bare,4,CCSS,0.54,False,,
+Cu-S2C2_DV_cis6,H_M,4,CCHS,1.75,False,,
+Cu-S2C2_DV_cis6,H_S,4,CCSS,0.69,False,Xover,S50:4(CCCuH)
+Cu-S2C2_DV_cis6,bare,4,CCSS,0.78,False,,
+Cu-S2C2_DV_trans,H_M,5,CCHSS,0.09,False,,
+Cu-S2C2_DV_trans,H_S,4,CCSS,0.55,True,Xover close,S31:4(CCCuH); close S50-Cu70 1.93 A
+Cu-S2C2_DV_trans,bare,4,CCSS,0.5,True,close,close S50-Cu70 1.94 A
+Cu-S2C_SV,H_M,3,CHS,2.08,False,,
+Cu-S2C_SV,H_S,2,CS,2.52,False,Mlow Xover,S41:4(CCCuH)
+Cu-S2C_SV,bare,6,CCCCSS,-0.03,False,close,close S42-Cu71 1.90 A
+Cu-S2O2_DV_cis5,H_M,5,HOOSS,-0.17,False,Xover,O41:3(CCCu); O50:3(CCCu)
+Cu-S2O2_DV_cis5,H_S,4,OOSS,-0.21,False,Xover,S31:4(CCCuH); O41:3(CCCu); O50:3(CCCu)
+Cu-S2O2_DV_cis5,bare,4,OOSS,-0.17,False,Xover,O41:3(CCCu); O50:3(CCCu)
+Cu-S2O2_DV_cis6,H_M,3,HOO,2.0,False,Xover,O31:3(CCCu); O41:3(CCCu)
+Cu-S2O2_DV_cis6,H_S,3,OOS,-0.55,False,Xover,O31:3(CCCu); O41:3(CCCu)
+Cu-S2O2_DV_cis6,bare,4,OOSS,0.02,False,Xover,O31:3(CCCu); O41:3(CCCu)
+Cu-S2O2_DV_trans,H_M,4,OOSS,0.94,False,Xover,O40:3(CCCu); O41:3(CCCu)
+Cu-S2O2_DV_trans,H_S,4,OOSS,-0.6,False,Xover,S31:4(CCCuH); O40:3(CCCu); O41:3(CCCu)
+Cu-S2O2_DV_trans,bare,4,OOSS,-0.56,False,Xover,O40:3(CCCu); O41:3(CCCu)
+Cu-S2OC_DV_COSS,H_M,5,CHOSS,-0.02,False,Xover,O31:3(CCCu)
+Cu-S2OC_DV_COSS,H_S,4,COSS,0.79,False,Xover,O31:3(CCCu); S50:4(CCCuH)
+Cu-S2OC_DV_COSS,bare,4,COSS,0.72,False,Xover,O31:3(CCCu)
+Cu-S2OC_DV_CSOS,H_M,4,COSS,-0.27,False,Xover,O50:3(CCCu)
+Cu-S2OC_DV_CSOS,H_S,4,COSS,-0.18,False,Xover,S31:4(CCCuH); O50:3(CCCu)
+Cu-S2OC_DV_CSOS,bare,4,COSS,-0.03,False,Xover,O50:3(CCCu)
+Cu-S2OC_DV_CSSO,H_M,4,CHSS,0.86,False,close,close S31-Cu70 1.93 A
+Cu-S2OC_DV_CSSO,H_S,4,COSS,-0.47,False,Xover,S31:4(CCCuH); O40:3(CCCu)
+Cu-S2OC_DV_CSSO,bare,4,COSS,0.85,True,Xover,O40:3(CCCu)
+Cu-S2O_SV,H_M,2,HO,2.4,False,Mlow Xover,O31:3(CCCu)
+Cu-S2O_SV,H_S,3,CSS,1.29,False,Xover,S41:4(CCCuH)
+Cu-S2O_SV,bare,3,OSS,2.11,False,Xover,O31:3(CCCu)
+Cu-S3C_DV,H_M,4,CSSS,0.83,False,close,close S50-Cu70 1.99 A
+Cu-S3C_DV,H_S,3,CCS,-0.48,False,Xover,S31:4(CCCuH)
+Cu-S3C_DV,bare,4,CSSS,1.17,False,,
+Cu-S3O_DV,H_M,2,HO,2.15,False,Mlow Xover,O41:3(CCCu)
+Cu-S3O_DV,H_S,5,CCOSS,-0.76,False,Xover,S31:4(CCCuH); O41:3(CCCu)
+Cu-S3O_DV,bare,3,OSS,-0.24,False,Xover,O41:3(CCCu)
+Cu-S3_SV,H_M,2,HS,3.37,False,Mlow,
+Cu-S3_SV,H_S,5,CCSSS,1.53,False,Xover,S41:4(CCCuH)
+Cu-S3_SV,bare,5,CCSSS,1.47,False,,
+Cu-S4_DV,H_M,4,SSSS,0.6,False,,
+Cu-S4_DV,H_S,4,CCSS,-0.33,False,Xover,S41:4(CCCuH)
+Cu-S4_DV,bare,4,SSSS,0.7,False,,
+Cu-SC2_SV,H_M,4,CCHS,1.85,False,,
+Cu-SC2_SV,H_S,3,CCS,1.68,False,Xover,S41:4(CCCuH)
+Cu-SC2_SV,bare,3,CCS,1.45,False,,
+Cu-SC3_DV,H_M,5,CCCHS,0.4,False,close,close C40-Cu70 1.76 A
+Cu-SC3_DV,H_S,4,CCCS,0.18,False,Xover,S41:4(CCCuH)
+Cu-SC3_DV,bare,4,CCCS,0.27,False,,
+Cu-SO2C_DV_COOS,H_M,2,CH,1.54,False,Mlow,
+Cu-SO2C_DV_COOS,H_S,4,COOS,-0.75,False,Xover,O31:3(CCCu); S40:4(CCCuH); O50:3(CCCu)
+Cu-SO2C_DV_COOS,bare,4,COOS,-0.37,False,Xover,O31:3(CCCu); O50:3(CCCu)
+Cu-SO2C_DV_COSO,H_M,4,COOS,-0.38,False,Xover,O31:3(CCCu); O40:3(CCCu)
+Cu-SO2C_DV_COSO,H_S,4,COOS,-0.34,False,Xover,O31:3(CCCu); O40:3(CCCu); S50:4(CCCuH)
+Cu-SO2C_DV_COSO,bare,4,COOS,0.5,False,Xover,O31:3(CCCu); O40:3(CCCu)
+Cu-SO2C_DV_CSOO,H_M,5,CHOOS,0.42,False,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-SO2C_DV_CSOO,H_S,4,COOS,-0.48,False,Xover,S31:4(CCCuH); O40:3(CCCu); O50:3(CCCu)
+Cu-SO2C_DV_CSOO,bare,4,COOS,-0.21,False,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-SO2_SV,H_M,3,HOO,1.49,False,Xover,O31:3(CCCu); O42:3(CCCu)
+Cu-SO2_SV,H_S,3,OOS,1.76,False,Xover,O31:3(CCCu); S41:4(CCCuH); O42:3(CCCu)
+Cu-SO2_SV,bare,5,CCOOS,0.87,False,Xover,O31:3(CCCu); O42:3(CCCu)
+Cu-SO3_DV,H_M,4,HOOS,1.43,False,Xover,O40:3(CCCu); O50:3(CCCu)
+Cu-SO3_DV,H_S,4,OOOS,-0.68,False,Xover,O31:3(CCCu); O40:3(CCCu); S41:4(CCCuH); O50:3(CCCu)
+Cu-SO3_DV,bare,4,OOOS,-0.62,False,Xover,O31:3(CCCu); O40:3(CCCu); O50:3(CCCu)
+Cu-SOC2_DV_CCOS,H_M,4,CCHS,1.4,False,,
+Cu-SOC2_DV_CCOS,H_S,4,CCOS,0.15,False,Xover,S40:4(CCCuH); O50:3(CCCu)
+Cu-SOC2_DV_CCOS,bare,4,CCOS,0.32,False,Xover,O50:3(CCCu)
+Cu-SOC2_DV_COSC,H_M,5,CCHOS,0.69,False,Xover close,O31:3(CCCu); close S50-Cu70 2.00 A
+Cu-SOC2_DV_COSC,H_S,4,CCOS,0.31,False,Xover,O31:3(CCCu); S50:4(CCCuH)
+Cu-SOC2_DV_COSC,bare,4,CCOS,0.29,False,Xover,O31:3(CCCu)
+Cu-SOC2_DV_CSCO,H_M,4,CCHS,0.97,False,,
+Cu-SOC2_DV_CSCO,H_S,4,CCOS,-0.08,False,Xover,S31:4(CCCuH); O40:3(CCCu)
+Cu-SOC2_DV_CSCO,bare,4,CCOS,0.22,False,Xover,O40:3(CCCu)
+Cu-SOC_SV,H_M,3,CHS,1.7,False,,
+Cu-SOC_SV,H_S,3,COS,1.81,False,Xover,S41:4(CCCuH); O42:3(CCCu)
+Cu-SOC_SV,bare,5,CCCOS,0.85,False,Xover,O42:3(CCCu)
+Fe-C2S2_DV_cis5,H_M,5,CCHSS,0.77,False,,
+Fe-C2S2_DV_cis5,H_S,4,CCSS,0.64,False,Xover,S31:4(CCFeH)
+Fe-C2S2_DV_cis5,bare,6,CCCCSS,0.51,False,C4p,C51:4p(CCCFe); C52:4p(CCCFe)
+Fe-C3_SV,H_M,4,CCCH,1.28,False,,
+Fe-C3_SV,bare,3,CCC,1.3,False,,
+Fe-C4_DV,H_M,7,CCCCCCH,0.04,False,C4p,C51:4p(CCCFe); C52:4p(CCCFe)
+Fe-C4_DV,bare,6,CCCCCC,0.11,True,C4p Mplan6,C51:4p(CCCFe); C52:4p(CCCFe)
+Fe-N2C2_DV_cis5,H_M,5,CCHNN,-0.01,False,,
+Fe-N2C2_DV_cis5,bare,4,CCNN,-0.01,True,,
+Fe-N2C2_DV_cis6,H_M,5,CCHNN,-0.05,False,,
+Fe-N2C2_DV_cis6,bare,4,CCNN,-0.01,True,,
+Fe-N2C2_DV_trans,H_M,5,CCHNN,-0.01,False,,
+Fe-N2C2_DV_trans,bare,4,CCNN,0.01,True,,
+Fe-N2C_SV,H_M,4,CHNN,1.25,False,,
+Fe-N2C_SV,bare,3,CNN,1.22,False,,
+Fe-N2O2_DV_cis5,H_M,5,HNNOO,0.05,False,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-N2O2_DV_cis5,bare,4,NNOO,-0.01,True,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-N2O2_DV_cis6,H_M,5,HNNOO,0.07,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-N2O2_DV_cis6,bare,4,NNOO,0.02,True,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-N2O2_DV_trans,H_M,5,HNNOO,0.08,False,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-N2O2_DV_trans,bare,4,NNOO,0.01,True,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-N2OC_DV_CNNO,H_M,5,CHNNO,0.01,False,Xover,O40:3(CCFe)
+Fe-N2OC_DV_CNNO,bare,4,CNNO,-0.01,True,Xover,O40:3(CCFe)
+Fe-N2OC_DV_CONN,H_M,5,CHNNO,0.02,False,Xover,O31:3(CCFe)
+Fe-N2OC_DV_CONN,bare,4,CNNO,-0.0,True,Xover,O31:3(CCFe)
+Fe-N2OC_DV_NONC,H_M,5,CHNNO,0.05,False,Xover,O31:3(CCFe)
+Fe-N2OC_DV_NONC,bare,4,CNNO,-0.01,True,Xover,O31:3(CCFe)
+Fe-N2O_SV,H_M,4,HNNO,1.36,False,Xover,O31:3(CCFe)
+Fe-N2O_SV,bare,3,NNO,1.26,False,Xover,O31:3(CCFe)
+Fe-N2S2_DV_cis5,H_M,5,HNNSS,0.74,False,,
+Fe-N2S2_DV_cis5,H_S,4,NNSS,0.92,False,Xover,S31:4(CCFeH)
+Fe-N2S2_DV_cis5,bare,4,NNSS,0.7,False,,
+Fe-N2S2_DV_cis6,H_M,5,HNNSS,0.76,False,,
+Fe-N2S2_DV_cis6,H_S,4,NNSS,0.97,False,Xover,S50:4(CCFeH)
+Fe-N2S2_DV_cis6,bare,4,NNSS,0.78,True,,
+Fe-N2S2_DV_trans,H_M,5,HNNSS,0.85,False,,
+Fe-N2S2_DV_trans,H_S,4,NNSS,-0.06,False,Xover,S31:4(CCFeH)
+Fe-N2S2_DV_trans,bare,4,NNSS,-0.12,False,,
+Fe-N2SC_DV_CNNS,H_M,7,CCCHNNS,0.0,False,C4p,C30:4p(CCFeN)
+Fe-N2SC_DV_CNNS,H_S,4,CNNS,0.44,False,Xover,S40:4(CCFeH)
+Fe-N2SC_DV_CNNS,bare,4,CNNS,0.21,False,,
+Fe-N2SC_DV_CNSN,H_M,6,CCHNNS,0.33,False,C4p,C30:4p(CCFeN)
+Fe-N2SC_DV_CNSN,H_S,4,CNNS,-0.11,False,Xover,S50:4(CCFeH)
+Fe-N2SC_DV_CNSN,bare,4,CNNS,0.34,False,,
+Fe-N2SC_DV_CSNN,H_M,7,CCCHNNS,0.31,False,C4p,C51:4p(CCFeN); C52:4p(CCCFe)
+Fe-N2SC_DV_CSNN,H_S,4,CNNS,0.43,True,Xover,S31:4(CCFeH)
+Fe-N2SC_DV_CSNN,bare,4,CNNS,0.23,False,,
+Fe-N2SO_DV_NNOS,H_M,5,HNNOS,0.4,False,Xover,O50:3(CCFe)
+Fe-N2SO_DV_NNOS,H_S,4,NNOS,-0.25,False,Xover,S40:4(CCFeH); O50:3(CCFe)
+Fe-N2SO_DV_NNOS,bare,4,NNOS,0.38,False,Xover,O50:3(CCFe)
+Fe-N2SO_DV_NSNO,H_M,5,HNNOS,0.41,False,Xover,O40:3(CCFe)
+Fe-N2SO_DV_NSNO,H_S,4,NNOS,-0.25,False,Xover,S31:4(CCFeH); O40:3(CCFe)
+Fe-N2SO_DV_NSNO,bare,4,NNOS,0.42,False,Xover,O40:3(CCFe)
+Fe-N2SO_DV_NSON,H_M,5,HNNOS,0.37,False,Xover,O50:3(CCFe)
+Fe-N2SO_DV_NSON,H_S,4,NNOS,-0.11,False,Xover,S31:4(CCFeH); O50:3(CCFe)
+Fe-N2SO_DV_NSON,bare,4,NNOS,-0.06,False,Xover,O50:3(CCFe)
+Fe-N2S_SV,H_M,6,CCHNNS,1.53,False,,
+Fe-N2S_SV,H_S,3,NNS,1.55,False,Xover,S31:4(CCFeH)
+Fe-N2S_SV,bare,5,CCNNS,1.53,False,,
+Fe-N3C_DV,H_M,5,CHNNN,-0.01,False,,
+Fe-N3C_DV,bare,4,CNNN,0.01,True,,
+Fe-N3O_DV,H_M,5,HNNNO,0.04,False,Xover,O41:3(CCFe)
+Fe-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCFe)
+Fe-N3S_DV,H_M,5,HNNNS,0.36,False,,
+Fe-N3S_DV,H_S,4,NNNS,-0.09,False,Xover,S41:4(CCFeH)
+Fe-N3S_DV,bare,4,NNNS,0.28,False,,
+Fe-N3_SV,H_M,4,HNNN,1.21,False,,
+Fe-N3_SV,bare,3,NNN,1.19,False,,
+Fe-N4_DV,H_M,5,HNNNN,0.01,False,,
+Fe-N4_DV,bare,4,NNNN,-0.01,True,,
+Fe-N4_DV_axNH3,H_M,6,HNNNNN,0.01,False,Xover,N71:4(FeHHH)
+Fe-N4_DV_axNH3,bare,5,NNNNN,-0.01,False,Xover,N71:4(FeHHH)
+Fe-NC2_SV,H_M,4,CCHN,1.28,False,,
+Fe-NC2_SV,bare,3,CCN,1.26,False,,
+Fe-NC3_DV,H_M,7,CCCCCHN,0.12,False,C4p,C29:4p(CCCFe); C30:4p(CCCFe)
+Fe-NC3_DV,bare,6,CCCCCN,0.07,True,C4p Mplan6,C29:4p(CCCFe); C30:4p(CCCFe)
+Fe-NO2C_DV_CNOO,H_M,5,CHNOO,0.05,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-NO2C_DV_CNOO,bare,4,CNOO,0.02,True,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-NO2C_DV_COON,H_M,5,CHNOO,0.07,False,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-NO2C_DV_COON,bare,4,CNOO,0.03,True,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-NO2C_DV_ONOC,H_M,5,CHNOO,0.04,False,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-NO2C_DV_ONOC,bare,4,CNOO,0.02,True,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-NO2_SV,H_M,4,HNOO,1.56,False,Xover,O31:3(CCFe); O42:3(CCFe)
+Fe-NO2_SV,bare,3,NOO,1.41,False,Xover,O31:3(CCFe); O42:3(CCFe)
+Fe-NO3_DV,H_M,5,HNOOO,0.09,False,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-NO3_DV,bare,4,NOOO,0.19,True,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-NOC2_DV_CCNO,H_M,5,CCHNO,-0.02,False,Xover,O40:3(CCFe)
+Fe-NOC2_DV_CCNO,bare,4,CCNO,0.0,True,Xover,O40:3(CCFe)
+Fe-NOC2_DV_CNCO,H_M,5,CCHNO,-0.0,False,Xover,O40:3(CCFe)
+Fe-NOC2_DV_CNCO,bare,4,CCNO,-0.0,True,Xover,O40:3(CCFe)
+Fe-NOC2_DV_CNOC,H_M,5,CCHNO,0.06,False,Xover,O50:3(CCFe)
+Fe-NOC2_DV_CNOC,bare,6,CCCCNO,0.06,True,C4p Mplan6 Xover,C29:4p(CCCFe); C30:4p(CCFeN); O50:3(CCFe)
+Fe-NOC_SV,H_M,4,CHNO,1.34,False,Xover,O42:3(CCFe)
+Fe-NOC_SV,bare,3,CNO,1.28,False,Xover,O42:3(CCFe)
+Fe-NS2C_DV_CNSS,H_M,5,CHNSS,0.79,False,,
+Fe-NS2C_DV_CNSS,H_S,4,CNSS,0.93,False,Xover,S50:4(CCFeH)
+Fe-NS2C_DV_CNSS,bare,4,CNSS,0.82,True,,
+Fe-NS2C_DV_CSNS,H_M,5,CHNSS,0.75,False,,
+Fe-NS2C_DV_CSNS,H_S,4,CNSS,0.81,False,Xover,S31:4(CCFeH)
+Fe-NS2C_DV_CSNS,bare,4,CNSS,0.61,False,,
+Fe-NS2C_DV_SNCS,H_M,5,CHNSS,0.99,False,,
+Fe-NS2C_DV_SNCS,H_S,4,CNSS,-0.16,False,Xover,S41:4(CCFeH)
+Fe-NS2C_DV_SNCS,bare,4,CNSS,-0.2,False,,
+Fe-NS2O_DV_NOSS,H_M,5,HNOSS,0.81,False,Xover,O31:3(CCFe)
+Fe-NS2O_DV_NOSS,H_S,4,NOSS,1.16,False,Xover,O31:3(CCFe); S50:4(CCFeH)
+Fe-NS2O_DV_NOSS,bare,4,NOSS,0.85,False,Xover,O31:3(CCFe)
+Fe-NS2O_DV_SNOS,H_M,5,HNOSS,1.03,False,Xover,O50:3(CCFe)
+Fe-NS2O_DV_SNOS,H_S,4,NOSS,-0.12,False,Xover,S41:4(CCFeH); O50:3(CCFe)
+Fe-NS2O_DV_SNOS,bare,4,NOSS,-0.22,False,Xover,O50:3(CCFe)
+Fe-NS2O_DV_SNSO,H_M,5,HNOSS,0.78,False,Xover,O40:3(CCFe)
+Fe-NS2O_DV_SNSO,H_S,4,NOSS,1.04,False,Xover,O40:3(CCFe); S41:4(CCFeH)
+Fe-NS2O_DV_SNSO,bare,4,NOSS,0.77,False,Xover,O40:3(CCFe)
+Fe-NS2_SV,H_M,4,HNSS,2.05,False,,
+Fe-NS2_SV,H_S,3,NSS,2.0,False,Xover,S42:4(CCFeH)
+Fe-NS2_SV,bare,3,NSS,1.99,False,,
+Fe-NS3_DV,H_M,5,HNSSS,1.21,False,,
+Fe-NS3_DV,H_S,4,NSSS,0.63,False,Xover,S31:4(CCFeH)
+Fe-NS3_DV,bare,3,NSS,-0.57,False,,
+Fe-NSC2_DV_CCNS,H_M,5,CCHNS,0.23,False,,
+Fe-NSC2_DV_CCNS,H_S,5,CCCNS,0.0,False,C4p Xover,S40:4(CCFeH); C52:4p(CCCFe)
+Fe-NSC2_DV_CCNS,bare,4,CCNS,0.12,False,,
+Fe-NSC2_DV_CNCS,H_M,4,CCNS,-0.29,False,,
+Fe-NSC2_DV_CNCS,H_S,4,CCNS,0.32,False,Xover,S40:4(CCFeH)
+Fe-NSC2_DV_CNCS,bare,5,CCCNS,0.1,False,C4p,C52:4p(CCCFe)
+Fe-NSC2_DV_CNSC,H_M,5,CCHNS,0.46,False,,
+Fe-NSC2_DV_CNSC,H_S,6,CCCCNS,-0.04,False,C4p Xover,C29:4p(CCCFe); C30:4p(CCFeN); S50:4(CCFeH)
+Fe-NSC2_DV_CNSC,bare,6,CCCCNS,0.07,False,C4p,C29:4p(CCCFe); C30:4p(CCFeN)
+Fe-NSC_SV,H_M,5,CCHNS,1.57,False,,
+Fe-NSC_SV,H_S,4,CCNS,1.57,False,Xover,S42:4(CCFeH)
+Fe-NSC_SV,bare,4,CCNS,1.58,False,,
+Fe-NSO2_DV_NSOO,H_M,5,HNOOS,0.43,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_NSOO,H_S,4,NOOS,-0.32,False,Xover,S31:4(CCFeH); O40:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_NSOO,bare,4,NOOS,-0.42,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_ONOS,H_M,5,HNOOS,0.4,False,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_ONOS,H_S,4,NOOS,-0.22,False,Xover,S40:4(CCFeH); O41:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_ONOS,bare,4,NOOS,-0.32,False,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-NSO2_DV_ONSO,H_M,5,HNOOS,0.48,False,Xover,O40:3(CCFe); O41:3(CCFe)
+Fe-NSO2_DV_ONSO,H_S,4,NOOS,-0.5,False,Xover,O40:3(CCFe); O41:3(CCFe); S50:4(CCFeH)
+Fe-NSO2_DV_ONSO,bare,4,NOOS,0.85,False,Xover,O40:3(CCFe); O41:3(CCFe)
+Fe-NSOC_DV_CNOS,H_M,5,CHNOS,0.31,False,Xover,O50:3(CCFe)
+Fe-NSOC_DV_CNOS,H_S,4,CNOS,-0.31,False,Xover,S40:4(CCFeH); O50:3(CCFe)
+Fe-NSOC_DV_CNOS,bare,4,CNOS,0.37,False,Xover,O50:3(CCFe)
+Fe-NSOC_DV_CNSO,H_M,5,CHNOS,0.43,False,Xover,O40:3(CCFe)
+Fe-NSOC_DV_CNSO,H_S,4,CNOS,-0.33,False,Xover,O40:3(CCFe); S50:4(CCFeH)
+Fe-NSOC_DV_CNSO,bare,4,CNOS,0.4,False,Xover,O40:3(CCFe)
+Fe-NSOC_DV_CONS,H_M,5,CHNOS,0.32,False,Xover,O31:3(CCFe)
+Fe-NSOC_DV_CONS,H_S,4,CNOS,0.74,False,Xover,O31:3(CCFe); S40:4(CCFeH)
+Fe-NSOC_DV_CONS,bare,4,CNOS,0.3,False,Xover,O31:3(CCFe)
+Fe-NSOC_DV_COSN,H_M,5,CHNOS,0.41,False,Xover,O31:3(CCFe)
+Fe-NSOC_DV_COSN,H_S,4,CNOS,-0.11,False,Xover,O31:3(CCFe); S50:4(CCFeH)
+Fe-NSOC_DV_COSN,bare,4,CNOS,-0.02,False,Xover,O31:3(CCFe)
+Fe-NSOC_DV_CSNO,H_M,5,CHNOS,0.44,False,Xover,O40:3(CCFe)
+Fe-NSOC_DV_CSNO,H_S,4,CNOS,0.69,False,Xover,S31:4(CCFeH); O40:3(CCFe)
+Fe-NSOC_DV_CSNO,bare,4,CNOS,0.31,False,Xover,O40:3(CCFe)
+Fe-NSOC_DV_CSON,H_M,5,CHNOS,0.39,False,Xover,O50:3(CCFe)
+Fe-NSOC_DV_CSON,H_S,4,CNOS,-0.17,False,Xover,S31:4(CCFeH); O50:3(CCFe)
+Fe-NSOC_DV_CSON,bare,4,CNOS,-0.34,False,Xover,O50:3(CCFe)
+Fe-NSO_SV,H_M,4,HNOS,1.64,False,Xover,O31:3(CCFe)
+Fe-NSO_SV,H_S,3,NOS,1.6,False,Xover,O31:3(CCFe); S42:4(CCFeH)
+Fe-NSO_SV,bare,3,NOS,1.55,False,Xover,O31:3(CCFe)
+Fe-O2C2_DV_cis5,H_M,5,CCHOO,0.01,False,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-O2C2_DV_cis5,bare,4,CCOO,0.0,True,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-O2C2_DV_cis6,H_M,5,CCHOO,0.02,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-O2C2_DV_cis6,bare,4,CCOO,0.04,True,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-O2C2_DV_trans,H_M,5,CCHOO,0.2,False,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-O2C2_DV_trans,bare,4,CCOO,0.05,True,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-O2C_SV,H_M,4,CHOO,1.42,False,Xover,O41:3(CCFe); O42:3(CCFe)
+Fe-O2C_SV,bare,3,COO,1.37,False,Xover,O41:3(CCFe); O42:3(CCFe)
+Fe-O3C_DV,H_M,5,CHOOO,0.1,False,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-O3C_DV,bare,4,COOO,0.12,True,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-O3_SV,H_M,4,HOOO,1.65,False,Xover,O31:3(CCFe); O41:3(CCFe); O42:3(CCFe)
+Fe-O3_SV,bare,3,OOO,1.56,False,Xover,O31:3(CCFe); O41:3(CCFe); O42:3(CCFe)
+Fe-O4_DV,H_M,5,HOOOO,0.16,False,Xover,O31:3(CCFe); O40:3(CCFe); O41:3(CCFe); O50:3(CCFe)
+Fe-O4_DV,bare,4,OOOO,0.41,True,Xover,O31:3(CCFe); O40:3(CCFe); O41:3(CCFe); O50:3(CCFe)
+Fe-OC2_SV,H_M,4,CCHO,1.4,False,Xover,O41:3(CCFe)
+Fe-OC2_SV,bare,3,CCO,1.29,False,Xover,O41:3(CCFe)
+Fe-OC3_DV,H_M,7,CCCCCHO,0.18,False,C4p Xover,C29:4p(CCCFe); C30:4p(CCCFe); O41:3(CCFe)
+Fe-OC3_DV,bare,6,CCCCCO,0.04,True,C4p Mplan6 Xover,C29:4p(CCCFe); C30:4p(CCCFe); O41:3(CCFe)
+Fe-S2C2_DV_cis5,H_M,5,CCHSS,0.77,False,,
+Fe-S2C2_DV_cis5,H_S,4,CCSS,0.64,False,Xover,S31:4(CCFeH)
+Fe-S2C2_DV_cis5,bare,6,CCCCSS,0.51,False,C4p,C51:4p(CCCFe); C52:4p(CCCFe)
+Fe-S2C2_DV_cis6,H_M,6,CCCHSS,0.64,False,C4p,C52:4p(CCCFe)
+Fe-S2C2_DV_cis6,H_S,3,CCS,-0.46,False,,
+Fe-S2C2_DV_cis6,bare,4,CCSS,-0.15,False,,
+Fe-S2C2_DV_trans,H_M,7,CCCCHSS,0.7,False,C4p,C29:4p(CCCFe)
+Fe-S2C2_DV_trans,H_S,4,CCSS,-0.28,False,Xover,S31:4(CCFeH)
+Fe-S2C2_DV_trans,bare,4,CCSS,-0.32,False,,
+Fe-S2C_SV,H_M,4,CHSS,2.22,False,,
+Fe-S2C_SV,H_S,3,CSS,2.17,False,Xover,S41:4(CCFeH)
+Fe-S2C_SV,bare,3,CSS,2.14,False,,
+Fe-S2O2_DV_cis5,H_M,5,HOOSS,0.81,False,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-S2O2_DV_cis5,H_S,4,OOSS,-0.33,False,Xover,S31:4(CCFeH); O41:3(CCFe); O50:3(CCFe)
+Fe-S2O2_DV_cis5,bare,4,OOSS,0.84,False,Xover,O41:3(CCFe); O50:3(CCFe)
+Fe-S2O2_DV_cis6,H_M,5,HOOSS,0.87,False,Xover,O31:3(CCFe); O41:3(CCFe)
+Fe-S2O2_DV_cis6,H_S,4,OOSS,1.33,False,Xover,O31:3(CCFe); O41:3(CCFe); S50:4(CCFeH)
+Fe-S2O2_DV_cis6,bare,4,OOSS,1.13,False,Xover,O31:3(CCFe); O41:3(CCFe)
+Fe-S2O2_DV_trans,H_M,5,HOOSS,1.39,False,Xover,O40:3(CCFe); O41:3(CCFe)
+Fe-S2O2_DV_trans,H_S,4,OOSS,-0.23,False,Xover,S31:4(CCFeH); O40:3(CCFe); O41:3(CCFe)
+Fe-S2O2_DV_trans,bare,4,OOSS,-0.31,False,Xover,O40:3(CCFe); O41:3(CCFe)
+Fe-S2OC_DV_COSS,H_M,7,CCCHOSS,0.55,False,C4p Xover,C30:4p(CCFeO); O31:3(CCFe)
+Fe-S2OC_DV_COSS,H_S,4,COSS,1.1,False,Xover,O31:3(CCFe); S50:4(CCFeH)
+Fe-S2OC_DV_COSS,bare,4,COSS,0.91,False,Xover,O31:3(CCFe)
+Fe-S2OC_DV_CSOS,H_M,5,CHOSS,0.79,False,Xover,O50:3(CCFe)
+Fe-S2OC_DV_CSOS,H_S,4,COSS,1.07,False,Xover,S31:4(CCFeH); O50:3(CCFe)
+Fe-S2OC_DV_CSOS,bare,4,COSS,0.72,False,Xover,O50:3(CCFe)
+Fe-S2OC_DV_CSSO,H_M,5,CHOSS,1.08,False,Xover,O40:3(CCFe)
+Fe-S2OC_DV_CSSO,H_S,4,COSS,-0.14,False,Xover,S31:4(CCFeH); O40:3(CCFe)
+Fe-S2OC_DV_CSSO,bare,4,COSS,-0.34,False,Xover,O40:3(CCFe)
+Fe-S2O_SV,H_M,4,HOSS,2.14,False,Xover,O31:3(CCFe)
+Fe-S2O_SV,H_S,3,OSS,1.84,False,Xover,O31:3(CCFe); S41:4(CCFeH)
+Fe-S2O_SV,bare,5,CCOSS,1.8,False,Xover,O31:3(CCFe)
+Fe-S3C_DV,H_M,7,CCCHSSS,0.38,False,C4p,C41:4p(CCFeH)
+Fe-S3C_DV,H_S,4,CSSS,0.61,False,Xover,S31:4(CCFeH)
+Fe-S3C_DV,bare,3,CSS,-0.22,False,,
+Fe-S3O_DV,H_M,5,HOSSS,1.28,False,Xover,O41:3(CCFe)
+Fe-S3O_DV,H_S,4,OSSS,0.27,False,Xover,S31:4(CCFeH); O41:3(CCFe)
+Fe-S3O_DV,bare,4,OSSS,-0.1,False,Xover,O41:3(CCFe)
+Fe-S3_SV,H_M,4,HSSS,2.77,False,,
+Fe-S3_SV,H_S,5,CCSSS,1.24,False,Xover,S41:4(CCFeH)
+Fe-S3_SV,bare,3,SSS,2.77,False,,
+Fe-S4_DV,H_M,6,CHSSSS,1.37,False,,
+Fe-S4_DV,H_S,4,SSSS,0.48,False,Xover,S41:4(CCFeH)
+Fe-S4_DV,bare,4,SSSS,0.64,False,,
+Fe-SC2_SV,H_M,4,CCHS,1.62,False,,
+Fe-SC2_SV,H_S,3,CCS,1.6,False,Xover,S41:4(CCFeH)
+Fe-SC2_SV,bare,3,CCS,1.63,False,,
+Fe-SC3_DV,H_M,7,CCCCCHS,0.34,False,C4p,C29:4p(CCCFe); C30:4p(CCCFe)
+Fe-SC3_DV,H_S,6,CCCCCS,-0.03,False,C4p Xover,C29:4p(CCCFe); C30:4p(CCCFe); S41:4(CCFeH)
+Fe-SC3_DV,bare,6,CCCCCS,-0.08,False,C4p,C29:4p(CCCFe); C30:4p(CCCFe)
+Fe-SO2C_DV_COOS,H_M,5,CHOOS,0.41,False,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-SO2C_DV_COOS,H_S,4,COOS,-0.6,False,Xover,O31:3(CCFe); S40:4(CCFeH); O50:3(CCFe)
+Fe-SO2C_DV_COOS,bare,4,COOS,0.97,False,Xover,O31:3(CCFe); O50:3(CCFe)
+Fe-SO2C_DV_COSO,H_M,5,CHOOS,0.43,False,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-SO2C_DV_COSO,H_S,4,COOS,-0.27,False,Xover,O31:3(CCFe); O40:3(CCFe); S50:4(CCFeH)
+Fe-SO2C_DV_COSO,bare,4,COOS,-0.29,False,Xover,O31:3(CCFe); O40:3(CCFe)
+Fe-SO2C_DV_CSOO,H_M,5,CHOOS,0.45,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-SO2C_DV_CSOO,H_S,4,COOS,-0.46,False,Xover,S31:4(CCFeH); O40:3(CCFe); O50:3(CCFe)
+Fe-SO2C_DV_CSOO,bare,4,COOS,-0.64,False,Xover,O40:3(CCFe); O50:3(CCFe)
+Fe-SO2_SV,H_M,4,HOOS,1.68,False,Xover,O31:3(CCFe); O42:3(CCFe)
+Fe-SO2_SV,H_S,3,OOS,1.74,False,Xover,O31:3(CCFe); S41:4(CCFeH); O42:3(CCFe)
+Fe-SO2_SV,bare,3,OOS,1.64,False,Xover,O31:3(CCFe); O42:3(CCFe)
+Fe-SO3_DV,H_M,5,HOOOS,0.51,False,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-SO3_DV,H_S,4,OOOS,-0.54,False,Xover,O31:3(CCFe); O40:3(CCFe); S41:4(CCFeH); O50:3(CCFe)
+Fe-SO3_DV,bare,4,OOOS,-0.53,False,Xover,O31:3(CCFe); O40:3(CCFe); O50:3(CCFe)
+Fe-SOC2_DV_CCOS,H_M,5,CCHOS,0.31,False,Xover,O50:3(CCFe)
+Fe-SOC2_DV_CCOS,H_S,4,CCOS,0.64,False,Xover,S40:4(CCFeH); O50:3(CCFe)
+Fe-SOC2_DV_CCOS,bare,4,CCOS,0.42,False,Xover,O50:3(CCFe)
+Fe-SOC2_DV_COSC,H_M,7,CCCCHOS,0.27,False,C4p Xover,O31:3(CCFe); C52:4p(CCCFe)
+Fe-SOC2_DV_COSC,H_S,4,CCOS,-0.36,False,Xover,O31:3(CCFe); S50:4(CCFeH)
+Fe-SOC2_DV_COSC,bare,4,CCOS,-0.43,False,Xover,O31:3(CCFe)
+Fe-SOC2_DV_CSCO,H_M,5,CCHOS,0.36,False,Xover,O40:3(CCFe)
+Fe-SOC2_DV_CSCO,H_S,5,CCCOS,0.42,True,C4p Mplan5 Xover,S31:4(CCFeH); O40:3(CCFe); C51:4p(CCCFe)
+Fe-SOC2_DV_CSCO,bare,6,CCCCOS,0.23,False,C4p Xover,O40:3(CCFe); C51:4p(CCCFe); C52:4p(CCCFe)
+Fe-SOC_SV,H_M,4,CHOS,1.58,False,Xover,O42:3(CCFe)
+Fe-SOC_SV,H_S,3,COS,1.6,False,Xover,S41:4(CCFeH); O42:3(CCFe)
+Fe-SOC_SV,bare,3,COS,1.57,False,Xover,O42:3(CCFe)
+Mn-C3_SV,H_M,4,CCCH,1.3,False,close,close C41-Mn71 1.82 A
+Mn-C3_SV,bare,3,CCC,1.45,False,,
+Mn-C4_DV,H_M,7,CCCCCCH,0.42,False,C4p close,C51:4p(CCCMn); C52:4p(CCCMn); close C41-Mn70 1.81 A
+Mn-C4_DV,bare,4,CCCC,0.82,False,,
+Mn-N2C2_DV_cis5,H_M,7,CCCCHNN,0.24,False,C4p close,C29:4p(CCMnN); C30:4p(CCMnN); close N40-Mn70 1.77 A
+Mn-N2C2_DV_cis5,bare,6,CCCCNN,0.03,True,C4p Mplan6,C51:4p(CCCMn); C52:4p(CCCMn)
+Mn-N2C2_DV_cis6,H_M,7,CCCCHNN,0.3,False,C4p,C51:4p(CCMnN); C52:4p(CCCMn)
+Mn-N2C2_DV_cis6,bare,6,CCCCNN,0.05,True,C4p Mplan6 close,C51:4p(CCMnN); C52:4p(CCCMn); close C41-Mn70 1.81 A
+Mn-N2C2_DV_trans,H_M,7,CCCCHNN,0.22,False,C4p close,C29:4p(CCCMn); C30:4p(CCMnN); close N31-Mn70 1.76 A
+Mn-N2C2_DV_trans,bare,6,CCCCNN,0.36,True,C4p Mplan6,C51:4p(CCMnN); C52:4p(CCCMn)
+Mn-N2C_SV,H_M,5,CCHNN,1.19,False,close,close N41-Mn71 1.74 A
+Mn-N2C_SV,bare,3,CNN,1.25,False,,
+Mn-N2O2_DV_cis5,H_M,5,HNNOO,0.27,False,Xover,O31:3(CCMn); O40:3(CCMn)
+Mn-N2O2_DV_cis5,bare,4,NNOO,-0.01,True,Xover,O31:3(CCMn); O40:3(CCMn)
+Mn-N2O2_DV_cis6,H_M,5,HNNOO,0.28,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-N2O2_DV_cis6,bare,4,NNOO,-0.01,True,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-N2O2_DV_trans,H_M,5,HNNOO,0.26,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-N2O2_DV_trans,bare,4,NNOO,0.01,True,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-N2OC_DV_CNNO,H_M,5,CHNNO,0.27,False,Xover,O40:3(CCMn)
+Mn-N2OC_DV_CNNO,bare,5,CCNNO,0.03,True,C4p Mplan5 Xover,C30:4p(CCMnN); O40:3(CCMn)
+Mn-N2OC_DV_CONN,H_M,5,CHNNO,0.27,False,Xover,O31:3(CCMn)
+Mn-N2OC_DV_CONN,bare,4,CNNO,0.02,True,Xover,O31:3(CCMn)
+Mn-N2OC_DV_NONC,H_M,5,CHNNO,0.29,False,Xover,O31:3(CCMn)
+Mn-N2OC_DV_NONC,bare,6,CCCNNO,0.01,True,C4p Mplan6 Xover,O31:3(CCMn); C51:4p(CCMnN); C52:4p(CCMnN)
+Mn-N2O_SV,H_M,6,CCHNNO,1.06,False,Xover,O31:3(CCMn)
+Mn-N2O_SV,bare,3,NNO,1.23,False,Xover,O31:3(CCMn)
+Mn-N2S2_DV_cis5,H_M,5,HNNSS,1.01,False,,
+Mn-N2S2_DV_cis5,H_S,6,CCNNSS,0.79,False,Xover close,S31:4(CCHMn); close S31-Mn70 2.07 A
+Mn-N2S2_DV_cis5,bare,6,CCNNSS,0.66,False,,
+Mn-N2S2_DV_cis6,H_M,5,HNNSS,1.12,False,,
+Mn-N2S2_DV_cis6,H_S,4,NNSS,0.87,True,Xover,S50:4(CCHMn)
+Mn-N2S2_DV_cis6,bare,4,NNSS,0.8,True,,
+Mn-N2S2_DV_trans,H_M,5,HNNSS,1.25,False,,
+Mn-N2S2_DV_trans,H_S,4,NNSS,0.09,False,Xover,S31:4(CCHMn)
+Mn-N2S2_DV_trans,bare,4,NNSS,0.07,False,,
+Mn-N2SC_DV_CNNS,H_M,5,CHNNS,0.65,False,,
+Mn-N2SC_DV_CNNS,H_S,4,CNNS,0.25,False,Xover,S40:4(CCHMn)
+Mn-N2SC_DV_CNNS,bare,4,CNNS,0.19,False,,
+Mn-N2SC_DV_CNSN,H_M,5,CHNNS,0.79,False,,
+Mn-N2SC_DV_CNSN,H_S,6,CCCNNS,0.34,False,C4p Xover,C29:4p(CCMnN); C30:4p(CCMnN); S50:4(CCHMn)
+Mn-N2SC_DV_CNSN,bare,6,CCCNNS,0.25,False,C4p close,C29:4p(CCMnN); C30:4p(CCMnN); close N31-Mn70 1.76 A
+Mn-N2SC_DV_CSNN,H_M,5,CHNNS,0.68,False,,
+Mn-N2SC_DV_CSNN,H_S,6,CCCNNS,0.58,False,C4p Xover,S31:4(CCHMn); C51:4p(CCMnN); C52:4p(CCCMn)
+Mn-N2SC_DV_CSNN,bare,6,CCCNNS,0.35,False,C4p close,C51:4p(CCMnN); C52:4p(CCCMn); close N50-Mn70 1.77 A
+Mn-N2SO_DV_NNOS,H_M,5,HNNOS,0.71,False,Xover,O50:3(CCMn)
+Mn-N2SO_DV_NNOS,H_S,4,NNOS,0.42,False,Xover,S40:4(CCHMn); O50:3(CCMn)
+Mn-N2SO_DV_NNOS,bare,4,NNOS,0.28,False,Xover,O50:3(CCMn)
+Mn-N2SO_DV_NSNO,H_M,5,HNNOS,0.67,False,Xover,O40:3(CCMn)
+Mn-N2SO_DV_NSNO,H_S,5,CNNOS,0.54,True,C4p Mplan5 Xover close,S31:4(CCHMn); O40:3(CCMn); C51:4p(CCMnN); close S31-Mn70 2.05 A
+Mn-N2SO_DV_NSNO,bare,4,NNOS,0.28,False,Xover,O40:3(CCMn)
+Mn-N2SO_DV_NSON,H_M,5,HNNOS,0.65,False,Xover,O50:3(CCMn)
+Mn-N2SO_DV_NSON,H_S,4,NNOS,0.23,False,Xover,S31:4(CCHMn); O50:3(CCMn)
+Mn-N2SO_DV_NSON,bare,4,NNOS,0.21,False,Xover,O50:3(CCMn)
+Mn-N2S_SV,H_M,6,CCHNNS,1.44,False,close,close N42-Mn71 1.77 A
+Mn-N2S_SV,H_S,5,CCNNS,1.49,False,Xover close,S31:4(CCHMn); close S31-Mn71 2.04 A
+Mn-N2S_SV,bare,5,CCNNS,1.51,False,,
+Mn-N3C_DV,H_M,5,CHNNN,0.24,False,,
+Mn-N3C_DV,bare,6,CCCNNN,-0.0,True,C4p Mplan6 close,C29:4p(CCMnN); C30:4p(CCMnN); close N31-Mn70 1.78 A
+Mn-N3O_DV,H_M,5,HNNNO,0.25,False,Xover,O41:3(CCMn)
+Mn-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCMn)
+Mn-N3S_DV,H_M,5,HNNNS,0.63,False,,
+Mn-N3S_DV,H_S,4,NNNS,0.38,False,Xover,S41:4(CCHMn)
+Mn-N3S_DV,bare,4,NNNS,0.25,False,,
+Mn-N3_SV,H_M,4,HNNN,1.17,False,close,close N41-Mn71 1.77 A
+Mn-N3_SV,bare,3,NNN,1.17,False,,
+Mn-N4_DV,H_M,5,HNNNN,0.22,False,,
+Mn-N4_DV,bare,4,NNNN,-0.01,True,,
+Mn-NC2_SV,H_M,4,CCHN,1.23,False,close,close N41-Mn71 1.72 A
+Mn-NC2_SV,bare,3,CCN,1.34,False,,
+Mn-NC3_DV,H_M,7,CCCCCHN,0.29,False,C4p close,C51:4p(CCCMn); C52:4p(CCMnN); close N41-Mn70 1.75 A
+Mn-NC3_DV,bare,6,CCCCCN,0.4,True,C4p Mplan6 close,C51:4p(CCCMn); C52:4p(CCMnN); close N41-Mn70 1.78 A
+Mn-NO2C_DV_CNOO,H_M,5,CHNOO,0.33,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-NO2C_DV_CNOO,bare,5,CCNOO,0.03,True,C4p Mplan5 Xover,C30:4p(CCMnN); O40:3(CCMn); O50:3(CCMn)
+Mn-NO2C_DV_COON,H_M,5,CHNOO,0.3,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-NO2C_DV_COON,bare,4,CNOO,0.03,True,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-NO2C_DV_ONOC,H_M,5,CHNOO,0.3,False,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-NO2C_DV_ONOC,bare,4,CNOO,0.03,True,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-NO2_SV,H_M,6,CCHNOO,1.12,False,Xover,O31:3(CCMn); O42:3(CCMn)
+Mn-NO2_SV,bare,3,NOO,1.27,False,Xover,O31:3(CCMn); O42:3(CCMn)
+Mn-NO3_DV,H_M,5,HNOOO,0.3,False,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-NO3_DV,bare,4,NOOO,0.01,True,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-NOC2_DV_CCNO,H_M,5,CCHNO,0.35,False,Xover,O40:3(CCMn)
+Mn-NOC2_DV_CCNO,bare,6,CCCCNO,0.01,True,C4p Mplan6 Xover close,C29:4p(CCMnO); C30:4p(CCCMn); O40:3(CCMn); close C31-Mn70 1.82 A
+Mn-NOC2_DV_CNCO,H_M,7,CCCCHNO,0.28,False,C4p Xover close,C29:4p(CCMnO); C30:4p(CCMnN); O40:3(CCMn); close N31-Mn70 1.78 A
+Mn-NOC2_DV_CNCO,bare,6,CCCCNO,0.01,True,C4p Mplan6 Xover close,C29:4p(CCMnO); C30:4p(CCMnN); O40:3(CCMn); close N31-Mn70 1.76 A
+Mn-NOC2_DV_CNOC,H_M,7,CCCCHNO,0.28,False,C4p Xover,O50:3(CCMn); C51:4p(CCMnO); C52:4p(CCCMn)
+Mn-NOC2_DV_CNOC,bare,6,CCCCNO,0.08,True,C4p Mplan6 Xover close,O50:3(CCMn); C51:4p(CCMnO); C52:4p(CCCMn); close C41-Mn70 1.81 A
+Mn-NOC_SV,H_M,6,CCCHNO,1.08,False,Xover close,O42:3(CCMn); close O42-Mn71 1.73 A
+Mn-NOC_SV,bare,3,CNO,1.32,False,Xover,O42:3(CCMn)
+Mn-NS2C_DV_CNSS,H_M,5,CHNSS,1.2,False,,
+Mn-NS2C_DV_CNSS,H_S,4,CNSS,0.89,True,Xover,S50:4(CCHMn)
+Mn-NS2C_DV_CNSS,bare,4,CNSS,0.87,True,,
+Mn-NS2C_DV_CSNS,H_M,5,CHNSS,1.12,False,,
+Mn-NS2C_DV_CSNS,H_S,6,CCCNSS,0.85,False,Xover,S31:4(CCHMn)
+Mn-NS2C_DV_CSNS,bare,6,CCCNSS,0.69,False,,
+Mn-NS2C_DV_SNCS,H_M,5,CHNSS,1.42,False,,
+Mn-NS2C_DV_SNCS,H_S,4,CNSS,0.07,False,Xover,S41:4(CCHMn)
+Mn-NS2C_DV_SNCS,bare,5,CCNSS,0.05,False,C4p,C30:4p(CCMnN)
+Mn-NS2O_DV_NOSS,H_M,5,HNOSS,1.14,False,Xover,O31:3(CCMn)
+Mn-NS2O_DV_NOSS,H_S,4,NOSS,0.94,False,Xover,O31:3(CCMn); S50:4(CCHMn)
+Mn-NS2O_DV_NOSS,bare,4,NOSS,0.81,False,Xover,O31:3(CCMn)
+Mn-NS2O_DV_SNOS,H_M,5,HNOSS,1.42,False,Xover close,O50:3(CCMn); close S41-Mn70 2.07 A
+Mn-NS2O_DV_SNOS,H_S,4,NOSS,0.11,False,Xover,S41:4(CCHMn); O50:3(CCMn)
+Mn-NS2O_DV_SNOS,bare,4,NOSS,0.03,False,Xover,O50:3(CCMn)
+Mn-NS2O_DV_SNSO,H_M,5,HNOSS,1.08,False,Xover,O40:3(CCMn)
+Mn-NS2O_DV_SNSO,H_S,4,NOSS,0.9,False,Xover close,O40:3(CCMn); S41:4(CCHMn); close S41-Mn70 2.04 A
+Mn-NS2O_DV_SNSO,bare,4,NOSS,0.71,False,Xover,O40:3(CCMn)
+Mn-NS2_SV,H_M,6,CCHNSS,1.78,False,close,close N41-Mn71 1.75 A
+Mn-NS2_SV,H_S,3,NSS,1.97,False,Xover close,S42:4(CCHMn); close S42-Mn71 2.05 A
+Mn-NS2_SV,bare,3,NSS,2.04,False,,
+Mn-NS3_DV,H_M,5,HNSSS,1.59,False,,
+Mn-NS3_DV,H_S,4,NSSS,1.43,False,Xover close,S31:4(CCHMn); close S31-Mn70 2.01 A
+Mn-NS3_DV,bare,4,NSSS,0.53,False,,
+Mn-NSC2_DV_CCNS,H_M,5,CCHNS,0.9,False,,
+Mn-NSC2_DV_CCNS,H_S,6,CCCCNS,0.3,False,C4p Xover,S40:4(CCHMn); C51:4p(CCMnN); C52:4p(CCCMn)
+Mn-NSC2_DV_CCNS,bare,6,CCCCNS,0.16,False,C4p close,C51:4p(CCMnN); C52:4p(CCCMn); close C41-Mn70 1.82 A
+Mn-NSC2_DV_CNCS,H_M,6,CCCHNS,0.66,False,C4p,C30:4p(CCMnN)
+Mn-NSC2_DV_CNCS,H_S,6,CCCCNS,0.61,False,Xover,S40:4(CCHMn)
+Mn-NSC2_DV_CNCS,bare,6,CCCCNS,0.49,False,C4p close,C51:4p(CCCMn); C52:4p(CCCMn); close C41-Mn70 1.82 A
+Mn-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.64,False,C4p close,C29:4p(CCCMn); close N31-Mn70 1.77 A
+Mn-NSC2_DV_CNSC,H_S,6,CCCCNS,0.75,False,Xover,S50:4(CCHMn)
+Mn-NSC2_DV_CNSC,bare,6,CCCCNS,0.6,False,,
+Mn-NSC_SV,H_M,6,CCCHNS,1.53,False,close,close N41-Mn71 1.76 A
+Mn-NSC_SV,H_S,5,CCCNS,1.57,False,Xover close,S42:4(CCHMn); close S42-Mn71 2.04 A
+Mn-NSC_SV,bare,5,CCCNS,1.6,False,,
+Mn-NSO2_DV_NSOO,H_M,5,HNOOS,0.73,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-NSO2_DV_NSOO,H_S,4,NOOS,0.65,False,Xover close,S31:4(CCHMn); O40:3(CCMn); O50:3(CCMn); close S31-Mn70 2.03 A
+Mn-NSO2_DV_NSOO,bare,4,NOOS,0.2,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-NSO2_DV_ONOS,H_M,5,HNOOS,0.73,False,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-NSO2_DV_ONOS,H_S,4,NOOS,0.2,False,Xover,S40:4(CCHMn); O41:3(CCMn); O50:3(CCMn)
+Mn-NSO2_DV_ONOS,bare,4,NOOS,0.22,False,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-NSO2_DV_ONSO,H_M,5,HNOOS,0.76,False,Xover,O40:3(CCMn); O41:3(CCMn)
+Mn-NSO2_DV_ONSO,H_S,4,NOOS,0.62,True,Xover close,O40:3(CCMn); O41:3(CCMn); S50:4(CCHMn); close S50-Mn70 2.05 A
+Mn-NSO2_DV_ONSO,bare,4,NOOS,0.29,False,Xover,O40:3(CCMn); O41:3(CCMn)
+Mn-NSOC_DV_CNOS,H_M,5,CHNOS,0.76,False,Xover,O50:3(CCMn)
+Mn-NSOC_DV_CNOS,H_S,5,CCNOS,0.33,False,C4p Xover,C30:4p(CCMnN); S40:4(CCHMn); O50:3(CCMn)
+Mn-NSOC_DV_CNOS,bare,4,CNOS,0.24,False,Xover,O50:3(CCMn)
+Mn-NSOC_DV_CNSO,H_M,5,CHNOS,0.85,False,Xover,O40:3(CCMn)
+Mn-NSOC_DV_CNSO,H_S,5,CCNOS,0.5,False,C4p Xover,C30:4p(CCMnN); O40:3(CCMn); S50:4(CCHMn)
+Mn-NSOC_DV_CNSO,bare,5,CCNOS,0.31,False,C4p Xover,C30:4p(CCMnN); O40:3(CCMn)
+Mn-NSOC_DV_CONS,H_M,5,CHNOS,0.68,False,Xover,O31:3(CCMn)
+Mn-NSOC_DV_CONS,H_S,4,CNOS,0.37,False,Xover,O31:3(CCMn); S40:4(CCHMn)
+Mn-NSOC_DV_CONS,bare,6,CCCNOS,0.2,False,C4p Xover,O31:3(CCMn); C51:4p(CCMnN); C52:4p(CCCMn)
+Mn-NSOC_DV_COSN,H_M,5,CHNOS,0.79,False,Xover,O31:3(CCMn)
+Mn-NSOC_DV_COSN,H_S,6,CCCNOS,0.64,False,Xover close,O31:3(CCMn); S50:4(CCHMn); close S50-Mn70 2.07 A
+Mn-NSOC_DV_COSN,bare,6,CCCNOS,0.36,False,C4p Xover,C29:4p(CCMnN); C30:4p(CCMnO); O31:3(CCMn)
+Mn-NSOC_DV_CSNO,H_M,5,CHNOS,0.75,False,Xover,O40:3(CCMn)
+Mn-NSOC_DV_CSNO,H_S,6,CCCNOS,0.15,False,C4p Xover,C29:4p(CCMnO); S31:4(CCHMn); O40:3(CCMn)
+Mn-NSOC_DV_CSNO,bare,6,CCCNOS,0.32,False,C4p Xover close,O40:3(CCMn); C51:4p(CCMnN); C52:4p(CCCMn); close N50-Mn70 1.78 A
+Mn-NSOC_DV_CSON,H_M,5,CHNOS,0.74,False,Xover,O50:3(CCMn)
+Mn-NSOC_DV_CSON,H_S,6,CCCNOS,0.08,False,C4p Xover,C29:4p(CCMnN); S31:4(CCHMn); O50:3(CCMn)
+Mn-NSOC_DV_CSON,bare,6,CCCNOS,0.03,False,C4p Xover,C29:4p(CCMnN); O50:3(CCMn)
+Mn-NSO_SV,H_M,7,CCCHNOS,1.38,False,Xover,O31:3(CCMn)
+Mn-NSO_SV,H_S,5,CCNOS,1.46,False,Xover close,O31:3(CCMn); S42:4(CCHMn); close S42-Mn71 2.06 A
+Mn-NSO_SV,bare,5,CCNOS,1.46,False,Xover,O31:3(CCMn)
+Mn-O2C2_DV_cis5,H_M,5,CCHOO,0.35,False,Xover,O31:3(CCMn); O40:3(CCMn)
+Mn-O2C2_DV_cis5,bare,6,CCCCOO,0.02,True,C4p Mplan6 Xover,C29:4p(CCMnO); C30:4p(CCMnO); O31:3(CCMn); O40:3(CCMn)
+Mn-O2C2_DV_cis6,H_M,5,CCHOO,0.41,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-O2C2_DV_cis6,bare,4,CCOO,0.04,True,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-O2C2_DV_trans,H_M,5,CCHOO,0.33,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-O2C2_DV_trans,bare,4,CCOO,0.58,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-O2C_SV,H_M,6,CCCHOO,1.18,False,Xover,O41:3(CCMn); O42:3(CCMn)
+Mn-O2C_SV,bare,3,COO,1.37,False,Xover,O41:3(CCMn); O42:3(CCMn)
+Mn-O3C_DV,H_M,5,CHOOO,0.34,False,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-O3C_DV,bare,4,COOO,0.02,True,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-O3_SV,H_M,6,CCHOOO,1.24,False,Xover,O31:3(CCMn); O41:3(CCMn); O42:3(CCMn)
+Mn-O3_SV,bare,3,OOO,1.4,False,Xover,O31:3(CCMn); O41:3(CCMn); O42:3(CCMn)
+Mn-O4_DV,H_M,5,HOOOO,0.34,False,Xover,O31:3(CCMn); O40:3(CCMn); O41:3(CCMn); O50:3(CCMn)
+Mn-O4_DV,bare,4,OOOO,0.02,True,Xover,O31:3(CCMn); O40:3(CCMn); O41:3(CCMn); O50:3(CCMn)
+Mn-OC2_SV,H_M,6,CCCCHO,1.1,False,Xover close,O41:3(CCMn); close O41-Mn71 1.71 A
+Mn-OC2_SV,bare,3,CCO,1.41,False,Xover,O41:3(CCMn)
+Mn-OC3_DV,H_M,7,CCCCCHO,0.31,False,C4p Xover close,O41:3(CCMn); C51:4p(CCCMn); C52:4p(CCMnO); close O41-Mn70 1.73 A
+Mn-OC3_DV,bare,6,CCCCCO,0.01,True,C4p Mplan6 Xover close,O41:3(CCMn); C51:4p(CCCMn); C52:4p(CCMnO); close O41-Mn70 1.71 A
+Mn-S2C2_DV_cis5,H_M,5,CCHSS,1.26,False,,
+Mn-S2C2_DV_cis5,H_S,6,CCCCSS,0.69,False,Xover,S31:4(CCHMn)
+Mn-S2C2_DV_cis5,bare,6,CCCCSS,0.88,False,,
+Mn-S2C2_DV_cis6,H_M,5,CCHSS,1.34,False,,
+Mn-S2C2_DV_cis6,H_S,4,CCSS,1.01,False,Xover,S50:4(CCHMn)
+Mn-S2C2_DV_cis6,bare,4,CCSS,1.06,False,,
+Mn-S2C2_DV_trans,H_M,5,CCHSS,1.24,False,,
+Mn-S2C2_DV_trans,H_S,6,CCCCSS,-0.37,False,C4p Xover,S31:4(CCHMn); C52:4p(CCCMn)
+Mn-S2C2_DV_trans,bare,6,CCCCSS,-0.0,False,C4p,C29:4p(CCCMn)
+Mn-S2C_SV,H_M,4,CHSS,2.29,False,,
+Mn-S2C_SV,H_S,3,CSS,2.12,False,Xover close,S41:4(CCHMn); close S41-Mn71 2.04 A
+Mn-S2C_SV,bare,3,CSS,2.21,False,,
+Mn-S2O2_DV_cis5,H_M,5,HOOSS,1.12,False,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-S2O2_DV_cis5,H_S,4,OOSS,0.94,False,Xover close,S31:4(CCHMn); O41:3(CCMn); O50:3(CCMn); close S31-Mn70 2.05 A
+Mn-S2O2_DV_cis5,bare,4,OOSS,0.75,False,Xover,O41:3(CCMn); O50:3(CCMn)
+Mn-S2O2_DV_cis6,H_M,5,HOOSS,1.16,False,Xover,O31:3(CCMn); O41:3(CCMn)
+Mn-S2O2_DV_cis6,H_S,4,OOSS,1.05,False,Xover close,O31:3(CCMn); O41:3(CCMn); S50:4(CCHMn); close S50-Mn70 2.06 A
+Mn-S2O2_DV_cis6,bare,4,OOSS,0.86,True,Xover,O31:3(CCMn); O41:3(CCMn)
+Mn-S2O2_DV_trans,H_M,5,HOOSS,1.43,False,Xover,O40:3(CCMn); O41:3(CCMn)
+Mn-S2O2_DV_trans,H_S,4,OOSS,0.06,False,Xover,S31:4(CCHMn); O40:3(CCMn); O41:3(CCMn)
+Mn-S2O2_DV_trans,bare,4,OOSS,-0.03,False,Xover,O40:3(CCMn); O41:3(CCMn)
+Mn-S2OC_DV_COSS,H_M,5,CHOSS,1.28,False,Xover,O31:3(CCMn)
+Mn-S2OC_DV_COSS,H_S,4,COSS,0.99,False,Xover,O31:3(CCMn); S50:4(CCHMn)
+Mn-S2OC_DV_COSS,bare,4,COSS,0.93,True,Xover,O31:3(CCMn)
+Mn-S2OC_DV_CSOS,H_M,5,CHOSS,1.22,False,Xover,O50:3(CCMn)
+Mn-S2OC_DV_CSOS,H_S,5,CCOSS,1.05,False,Xover close,S31:4(CCHMn); O50:3(CCMn); close S31-Mn70 2.06 A
+Mn-S2OC_DV_CSOS,bare,4,COSS,0.71,False,Xover,O50:3(CCMn)
+Mn-S2OC_DV_CSSO,H_M,5,CHOSS,1.48,False,Xover close,O40:3(CCMn); close S31-Mn70 2.06 A
+Mn-S2OC_DV_CSSO,H_S,4,COSS,0.03,False,Xover,S31:4(CCHMn); O40:3(CCMn)
+Mn-S2OC_DV_CSSO,bare,4,COSS,-0.03,False,Xover,O40:3(CCMn)
+Mn-S2O_SV,H_M,6,CCHOSS,1.53,False,Xover,O31:3(CCMn)
+Mn-S2O_SV,H_S,5,CCOSS,1.76,False,Xover close,O31:3(CCMn); S41:4(CCHMn); close S41-Mn71 2.06 A
+Mn-S2O_SV,bare,5,CCOSS,1.79,False,Xover,O31:3(CCMn)
+Mn-S3C_DV,H_M,5,CHSSS,1.65,False,,
+Mn-S3C_DV,H_S,5,CCSSS,0.7,False,Xover,S31:4(CCHMn)
+Mn-S3C_DV,bare,5,CCSSS,0.45,False,,
+Mn-S3O_DV,H_M,5,HOSSS,1.61,False,Xover,O41:3(CCMn)
+Mn-S3O_DV,H_S,6,CCOSSS,0.8,False,Xover,S31:4(CCHMn); O41:3(CCMn)
+Mn-S3O_DV,bare,4,OSSS,0.47,False,Xover,O41:3(CCMn)
+Mn-S3_SV,H_M,4,HSSS,2.8,False,,
+Mn-S3_SV,H_S,5,CCSSS,1.25,False,Xover,S41:4(CCHMn)
+Mn-S3_SV,bare,3,SSS,2.8,False,,
+Mn-S4_DV,H_M,7,CCHSSSS,0.46,False,,
+Mn-S4_DV,H_S,4,SSSS,1.82,True,Xover close,S41:4(CCHMn); close S41-Mn70 2.05 A
+Mn-S4_DV,bare,4,SSSS,1.79,True,,
+Mn-SC2_SV,H_M,4,CCHS,1.97,False,close,close S41-Mn71 2.06 A
+Mn-SC2_SV,H_S,3,CCS,1.66,False,Xover close,S41:4(CCHMn); close S41-Mn71 2.03 A
+Mn-SC2_SV,bare,3,CCS,1.7,False,,
+Mn-SC3_DV,H_M,7,CCCCCHS,0.6,False,C4p close,C51:4p(CCCMn); close C50-Mn70 1.81 A
+Mn-SC3_DV,H_S,4,CCCS,0.83,False,Xover,S41:4(CCHMn)
+Mn-SC3_DV,bare,4,CCCS,-0.47,False,,
+Mn-SO2C_DV_COOS,H_M,5,CHOOS,0.8,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-SO2C_DV_COOS,H_S,4,COOS,0.44,False,Xover,O31:3(CCMn); S40:4(CCHMn); O50:3(CCMn)
+Mn-SO2C_DV_COOS,bare,4,COOS,0.25,False,Xover,O31:3(CCMn); O50:3(CCMn)
+Mn-SO2C_DV_COSO,H_M,5,CHOOS,0.86,False,Xover,O31:3(CCMn); O40:3(CCMn)
+Mn-SO2C_DV_COSO,H_S,4,COOS,0.6,True,Xover close,O31:3(CCMn); O40:3(CCMn); S50:4(CCHMn); close S50-Mn70 2.06 A
+Mn-SO2C_DV_COSO,bare,4,COOS,0.32,False,Xover,O31:3(CCMn); O40:3(CCMn)
+Mn-SO2C_DV_CSOO,H_M,5,CHOOS,0.85,False,Xover,O40:3(CCMn); O50:3(CCMn)
+Mn-SO2C_DV_CSOO,H_S,6,CCCOOS,0.08,False,C4p Xover,C29:4p(CCMnO); S31:4(CCHMn); O40:3(CCMn); O50:3(CCMn)
+Mn-SO2C_DV_CSOO,bare,6,CCCOOS,0.05,False,C4p Xover,C29:4p(CCMnO); O40:3(CCMn); O50:3(CCMn)
+Mn-SO2_SV,H_M,7,CCCHOOS,1.36,False,Xover,O31:3(CCMn); O42:3(CCMn)
+Mn-SO2_SV,H_S,5,CCOOS,1.5,False,Xover close,O31:3(CCMn); S41:4(CCHMn); O42:3(CCMn); close S41-Mn71 2.07 A
+Mn-SO2_SV,bare,5,CCOOS,1.48,False,Xover,O31:3(CCMn); O42:3(CCMn)
+Mn-SO3_DV,H_M,5,HOOOS,0.78,False,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-SO3_DV,H_S,4,OOOS,0.23,False,Xover,O31:3(CCMn); O40:3(CCMn); S41:4(CCHMn); O50:3(CCMn)
+Mn-SO3_DV,bare,4,OOOS,0.21,False,Xover,O31:3(CCMn); O40:3(CCMn); O50:3(CCMn)
+Mn-SOC2_DV_CCOS,H_M,5,CCHOS,1.0,False,Xover,O50:3(CCMn)
+Mn-SOC2_DV_CCOS,H_S,4,CCOS,0.37,False,Xover,S40:4(CCHMn); O50:3(CCMn)
+Mn-SOC2_DV_CCOS,bare,4,CCOS,0.2,False,Xover,O50:3(CCMn)
+Mn-SOC2_DV_COSC,H_M,7,CCCCHOS,0.63,False,C4p Xover,C29:4p(CCCMn); O31:3(CCMn)
+Mn-SOC2_DV_COSC,H_S,6,CCCCOS,0.76,False,Xover,O31:3(CCMn); S50:4(CCHMn)
+Mn-SOC2_DV_COSC,bare,6,CCCCOS,0.6,False,Xover,O31:3(CCMn)
+Mn-SOC2_DV_CSCO,H_M,5,CCHOS,0.77,False,Xover,O40:3(CCMn)
+Mn-SOC2_DV_CSCO,H_S,6,CCCCOS,0.4,False,C4p Xover,S31:4(CCHMn); O40:3(CCMn); C51:4p(CCCMn); C52:4p(CCCMn)
+Mn-SOC2_DV_CSCO,bare,6,CCCCOS,0.31,False,C4p Xover close,O40:3(CCMn); C51:4p(CCCMn); C52:4p(CCCMn); close C50-Mn70 1.82 A
+Mn-SOC_SV,H_M,6,CCCHOS,1.43,False,Xover,O42:3(CCMn)
+Mn-SOC_SV,H_S,5,CCCOS,1.54,False,Xover close,S41:4(CCHMn); O42:3(CCMn); close S41-Mn71 2.04 A
+Mn-SOC_SV,bare,5,CCCOS,1.55,False,Xover,O42:3(CCMn)
+Mo-C3_SV,H_M,4,CCCH,1.62,False,close,close C41-Mo71 1.95 A
+Mo-C3_SV,bare,3,CCC,1.16,False,,
+Mo-C4_DV,H_M,7,CCCCCCH,0.85,False,,
+Mo-C4_DV,bare,6,CCCCCC,0.74,False,,
+Mo-N2C2_DV_cis5,H_M,7,CCCCHNN,0.73,False,,
+Mo-N2C2_DV_cis5,bare,6,CCCCNN,0.44,True,C4p Mplan6 close,C29:4p(CCMoN); C30:4p(CCMoN); close N31-Mo70 1.90 A
+Mo-N2C2_DV_cis6,H_M,7,CCCCHNN,0.69,False,,
+Mo-N2C2_DV_cis6,bare,6,CCCCNN,0.44,False,C4p close,C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.90 A
+Mo-N2C2_DV_trans,H_M,7,CCCCHNN,0.65,False,,
+Mo-N2C2_DV_trans,bare,6,CCCCNN,0.42,False,C4p close,C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.90 A
+Mo-N2C_SV,H_M,4,CHNN,1.47,False,close,close N41-Mo71 1.88 A
+Mo-N2C_SV,bare,5,CCCNN,1.03,False,,
+Mo-N2O2_DV_cis5,H_M,9,CCCCHNNOO,0.25,False,C4p Xover,C29:4p(CCMoO); C30:4p(CCMoO); O31:3(CCMo); O40:3(CCMo); C51:4p(CCMoN); C52:4p(CCMoN)
+Mo-N2O2_DV_cis5,bare,6,CCNNOO,0.02,True,C4p Mplan6 Xover close,O31:3(CCMo); O40:3(CCMo); C51:4p(CCMoN); C52:4p(CCMoN); close N41-Mo70 1.86 A
+Mo-N2O2_DV_cis6,H_M,9,CCCCHNNOO,0.21,False,C4p Xover,C29:4p(CCMoO); C30:4p(CCMoN); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN)
+Mo-N2O2_DV_cis6,bare,8,CCCCNNOO,0.03,True,C4p Mplan8 Xover close,C29:4p(CCMoO); C30:4p(CCMoN); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN); close N41-Mo70 1.90 A
+Mo-N2O2_DV_trans,H_M,9,CCCCHNNOO,0.26,False,C4p Xover,C29:4p(CCMoN); C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN)
+Mo-N2O2_DV_trans,bare,8,CCCCNNOO,0.03,True,C4p Mplan8 Xover,C29:4p(CCMoN); C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN)
+Mo-N2OC_DV_CNNO,H_M,7,CCCHNNO,0.34,False,C4p Xover close,O40:3(CCMo); C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.87 A
+Mo-N2OC_DV_CNNO,bare,6,CCCNNO,-0.0,True,C4p Mplan6 Xover close,O40:3(CCMo); C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.87 A
+Mo-N2OC_DV_CONN,H_M,7,CCCHNNO,0.36,False,C4p Xover close,O31:3(CCMo); C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.84 A
+Mo-N2OC_DV_CONN,bare,6,CCCNNO,0.02,True,C4p Mplan6 Xover close,O31:3(CCMo); C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.82 A
+Mo-N2OC_DV_NONC,H_M,7,CCCHNNO,0.52,False,C4p Xover close,O31:3(CCMo); C51:4p(CCMoN); C52:4p(CCMoN); close N50-Mo70 1.86 A
+Mo-N2OC_DV_NONC,bare,6,CCCNNO,0.01,True,C4p Mplan6 Xover close,O31:3(CCMo); C51:4p(CCMoN); C52:4p(CCMoN); close N50-Mo70 1.82 A
+Mo-N2O_SV,H_M,6,CCHNNO,1.16,False,Xover,O31:3(CCMo)
+Mo-N2O_SV,bare,5,CCNNO,0.97,False,Xover,O31:3(CCMo)
+Mo-N2S2_DV_cis5,H_M,7,CCHNNSS,1.1,False,,
+Mo-N2S2_DV_cis5,H_S,6,CCNNSS,-0.01,False,Xover,S31:4(CCHMo)
+Mo-N2S2_DV_cis5,bare,6,CCNNSS,0.12,False,,
+Mo-N2S2_DV_cis6,H_M,5,HNNSS,1.49,False,,
+Mo-N2S2_DV_cis6,H_S,5,CCCSS,-0.83,False,Xover,S50:4(CCHMo)
+Mo-N2S2_DV_cis6,bare,7,CCCNNSS,-0.06,False,C4p,C30:4p(CCMoN); C52:4p(CCMoN)
+Mo-N2S2_DV_trans,H_M,8,CCCHNNSS,0.71,False,,
+Mo-N2S2_DV_trans,H_S,6,CCNNSS,-0.31,False,C4p Xover,S31:4(CCHMo); C52:4p(CCMoN)
+Mo-N2S2_DV_trans,bare,8,CCCCNNSS,-0.09,False,C4p,C29:4p(CCMoN); C52:4p(CCMoN)
+Mo-N2SC_DV_CNNS,H_M,7,CCCHNNS,0.33,False,C4p,C30:4p(CCMoN)
+Mo-N2SC_DV_CNNS,H_S,6,CCCNNS,-0.23,False,C4p Xover,C30:4p(CCMoN); S40:4(CCHMo)
+Mo-N2SC_DV_CNNS,bare,6,CCCNNS,-0.12,False,C4p,C30:4p(CCMoN)
+Mo-N2SC_DV_CNSN,H_M,7,CCCHNNS,0.89,False,,
+Mo-N2SC_DV_CNSN,H_S,6,CCCNNS,0.73,False,Xover close,S50:4(CCHMo); close N31-Mo70 1.89 A
+Mo-N2SC_DV_CNSN,bare,6,CCCNNS,0.62,False,close,close N31-Mo70 1.85 A
+Mo-N2SC_DV_CSNN,H_M,7,CCCHNNS,0.77,False,close,close N50-Mo70 1.88 A
+Mo-N2SC_DV_CSNN,H_S,6,CCCNNS,0.6,False,Xover close,S31:4(CCHMo); close N50-Mo70 1.88 A
+Mo-N2SC_DV_CSNN,bare,6,CCCNNS,0.49,False,C4p close,C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.84 A
+Mo-N2SO_DV_NNOS,H_M,7,CCHNNOS,0.54,False,C4p Xover close,C30:4p(CCMoN); O50:3(CCMo); close N31-Mo70 1.87 A
+Mo-N2SO_DV_NNOS,H_S,6,CCNNOS,0.32,False,C4p Xover close,C30:4p(CCMoN); S40:4(CCHMo); O50:3(CCMo); close N31-Mo70 1.87 A
+Mo-N2SO_DV_NNOS,bare,6,CCNNOS,0.09,False,C4p Xover close,C30:4p(CCMoN); O50:3(CCMo); close N31-Mo70 1.87 A
+Mo-N2SO_DV_NSNO,H_M,7,CCHNNOS,0.41,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo)
+Mo-N2SO_DV_NSNO,H_S,6,CCNNOS,0.61,False,Xover,S31:4(CCHMo); O40:3(CCMo)
+Mo-N2SO_DV_NSNO,bare,6,CCNNOS,0.13,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo)
+Mo-N2SO_DV_NSON,H_M,7,CCHNNOS,0.48,False,C4p Xover close,C29:4p(CCMoN); O50:3(CCMo); close N40-Mo70 1.91 A
+Mo-N2SO_DV_NSON,H_S,6,CCCNNS,0.2,False,C4p,C29:4p(CCMoN)
+Mo-N2SO_DV_NSON,bare,6,CCCNNS,0.32,False,C4p,C29:4p(CCMoN)
+Mo-N2S_SV,H_M,7,CCCHNNS,1.56,False,,
+Mo-N2S_SV,H_S,6,CCCNNS,1.29,False,Xover,S31:4(CCHMo)
+Mo-N2S_SV,bare,5,CCNNS,1.37,False,,
+Mo-N3C_DV,H_M,7,CCCHNNN,0.42,False,C4p close,C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.88 A
+Mo-N3C_DV,bare,6,CCCNNN,0.09,True,C4p Mplan6 close,C51:4p(CCMoN); C52:4p(CCCMo); close N50-Mo70 1.85 A
+Mo-N3O_DV,H_M,7,CCHNNNO,0.25,False,C4p Xover close,C29:4p(CCMoN); C30:4p(CCMoN); O41:3(CCMo); close N40-Mo70 1.85 A
+Mo-N3O_DV,bare,6,CCNNNO,0.02,True,C4p Mplan6 Xover close,C29:4p(CCMoN); C30:4p(CCMoN); O41:3(CCMo); close N40-Mo70 1.84 A
+Mo-N3S_DV,H_M,7,CCHNNNS,0.46,False,C4p close,C51:4p(CCMoN); close N50-Mo70 1.90 A
+Mo-N3S_DV,H_S,6,CCNNNS,0.51,False,C4p Xover close,C30:4p(CCMoN); S41:4(CCHMo); close N40-Mo70 1.89 A
+Mo-N3S_DV,bare,6,CCNNNS,0.05,False,C4p,C51:4p(CCMoN)
+Mo-N3_SV,H_M,4,HNNN,1.43,False,close,close N41-Mo71 1.90 A
+Mo-N3_SV,bare,3,NNN,0.96,False,,
+Mo-N4_DV,H_M,7,CCHNNNN,0.26,False,C4p close,C51:4p(CCMoN); C52:4p(CCMoN); close N41-Mo70 1.88 A
+Mo-N4_DV,bare,6,CCNNNN,0.02,True,C4p Mplan6 close,C51:4p(CCMoN); C52:4p(CCMoN); close N41-Mo70 1.87 A
+Mo-NC2_SV,H_M,4,CCHN,1.52,False,close,close N41-Mo71 1.86 A
+Mo-NC2_SV,bare,5,CCCCN,1.1,False,,
+Mo-NC3_DV,H_M,7,CCCCCHN,0.76,False,,
+Mo-NC3_DV,bare,6,CCCCCN,0.59,False,C4p,C52:4p(CCMoN)
+Mo-NO2C_DV_CNOO,H_M,7,CCCHNOO,0.23,False,C4p Xover close,O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo); close C41-Mo70 1.92 A
+Mo-NO2C_DV_CNOO,bare,6,CCCNOO,0.03,True,C4p Mplan6 Xover close,O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo); close C41-Mo70 1.91 A
+Mo-NO2C_DV_COON,H_M,7,CCCHNOO,0.49,False,C4p Xover,O31:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo)
+Mo-NO2C_DV_COON,bare,6,CCCNOO,0.01,True,C4p Mplan6 Xover close,O31:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo); close O50-Mo70 1.80 A
+Mo-NO2C_DV_ONOC,H_M,7,CCCHNOO,0.33,False,C4p Xover close,C29:4p(CCCMo); C30:4p(CCMoN); O41:3(CCMo); O50:3(CCMo); close N31-Mo70 1.85 A
+Mo-NO2C_DV_ONOC,bare,6,CCCNOO,0.04,True,C4p Mplan6 Xover close,C29:4p(CCCMo); C30:4p(CCMoN); O41:3(CCMo); O50:3(CCMo); close N31-Mo70 1.84 A
+Mo-NO2_SV,H_M,6,CCHNOO,1.22,False,Xover,O31:3(CCMo); O42:3(CCMo)
+Mo-NO2_SV,bare,3,NOO,0.93,False,Xover,O31:3(CCMo); O42:3(CCMo)
+Mo-NO3_DV,H_M,9,CCCCHNOOO,0.22,False,C4p Xover,C29:4p(CCMoO); C30:4p(CCMoO); O31:3(CCMo); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN)
+Mo-NO3_DV,bare,8,CCCCNOOO,-0.01,True,C4p Mplan8 Xover,C29:4p(CCMoO); C30:4p(CCMoO); O31:3(CCMo); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoN)
+Mo-NOC2_DV_CCNO,H_M,7,CCCCHNO,0.64,False,Xover close,O40:3(CCMo); close C41-Mo70 1.94 A
+Mo-NOC2_DV_CCNO,bare,6,CCCCNO,0.38,True,C4p Mplan6 Xover close,O40:3(CCMo); C51:4p(CCMoN); C52:4p(CCCMo); close C41-Mo70 1.92 A
+Mo-NOC2_DV_CNCO,H_M,7,CCCCHNO,0.55,False,C4p Xover close,O40:3(CCMo); C51:4p(CCCMo); C52:4p(CCCMo); close C41-Mo70 1.93 A
+Mo-NOC2_DV_CNCO,bare,6,CCCCNO,0.37,False,C4p Xover close,O40:3(CCMo); C51:4p(CCCMo); C52:4p(CCCMo); close C41-Mo70 1.92 A
+Mo-NOC2_DV_CNOC,H_M,7,CCCCHNO,0.68,False,Xover close,O50:3(CCMo); close N31-Mo70 1.87 A
+Mo-NOC2_DV_CNOC,bare,6,CCCCNO,0.39,True,C4p Mplan6 Xover close,C29:4p(CCCMo); C30:4p(CCMoN); O50:3(CCMo); close N31-Mo70 1.84 A
+Mo-NOC_SV,H_M,6,CCCHNO,1.15,False,Xover,O42:3(CCMo)
+Mo-NOC_SV,bare,4,CCNO,1.01,False,Xover,O42:3(CCMo)
+Mo-NS2C_DV_CNSS,H_M,7,CCCHNSS,0.91,False,close,close C41-Mo70 1.91 A
+Mo-NS2C_DV_CNSS,H_S,6,CCCNSS,-0.42,False,Xover,S50:4(CCHMo)
+Mo-NS2C_DV_CNSS,bare,6,CCCNSS,-0.08,False,C4p,C30:4p(CCMoN)
+Mo-NS2C_DV_CSNS,H_M,7,CCCHNSS,0.51,False,,
+Mo-NS2C_DV_CSNS,H_S,6,CCCNSS,-0.06,False,Xover,S31:4(CCHMo)
+Mo-NS2C_DV_CSNS,bare,6,CCCNSS,0.03,False,,
+Mo-NS2C_DV_SNCS,H_M,8,CCCCHNSS,0.7,False,,
+Mo-NS2C_DV_SNCS,H_S,4,CNSS,-0.4,False,Xover,S41:4(CCHMo)
+Mo-NS2C_DV_SNCS,bare,6,CCCNSS,-0.11,False,C4p,C51:4p(CCCMo)
+Mo-NS2O_DV_NOSS,H_M,7,CCCHNSS,1.03,False,,
+Mo-NS2O_DV_NOSS,H_S,4,NOSS,1.04,False,Xover,O31:3(CCMo); S50:4(CCHMo)
+Mo-NS2O_DV_NOSS,bare,6,CCNOSS,-0.43,False,C4p Xover,O31:3(CCMo); C52:4p(CCMoN)
+Mo-NS2O_DV_NSSO,H_M,8,CCCHNOSS,0.01,False,C4p Xover close,O40:3(CCMo); C52:4p(CCMoN); close Mo70-H71 1.57 A
+Mo-NS2O_DV_NSSO,H_S,5,CCNSS,-0.76,False,Xover,S31:4(CCHMo)
+Mo-NS2O_DV_NSSO,bare,7,CCCNOSS,-0.3,False,C4p Xover,O40:3(CCMo); C52:4p(CCMoN)
+Mo-NS2O_DV_SNOS,H_M,6,CCHOSS,-0.79,False,Xover close,S40:4(CCHMo); O50:3(CCMo); close Mo70-H71 1.49 A
+Mo-NS2O_DV_SNOS,H_S,5,CCNSS,-0.75,False,Xover,S41:4(CCHMo)
+Mo-NS2O_DV_SNOS,bare,5,CCOSS,-0.82,False,Xover,O50:3(CCMo)
+Mo-NS2O_DV_SNSO,H_M,7,CCHNOSS,0.6,False,Xover close,O40:3(CCMo); close Mo70-H71 1.57 A
+Mo-NS2O_DV_SNSO,H_S,5,CCNSS,-0.47,False,Xover,S41:4(CCHMo)
+Mo-NS2O_DV_SNSO,bare,6,CCCNSS,-0.03,False,,
+Mo-NS2_SV,H_M,8,CCCCHNSS,1.1,False,,
+Mo-NS2_SV,H_S,5,CCHSS,1.23,False,close,close Mo71-H72 1.42 A
+Mo-NS2_SV,bare,5,CCCSS,0.98,False,,
+Mo-NS3_DV,H_M,6,CHNSSS,-0.31,False,Xover close,N41:4(CCHMo); close Mo70-H71 1.57 A
+Mo-NS3_DV,H_S,5,CNSSS,-0.2,False,Xover,S31:4(CCHMo)
+Mo-NS3_DV,bare,5,CCSSS,-0.91,False,,
+Mo-NSC2_DV_CCNS,H_M,7,CCCCHNS,0.94,False,,
+Mo-NSC2_DV_CCNS,H_S,6,CCCCNS,0.84,False,Xover,S40:4(CCHMo)
+Mo-NSC2_DV_CCNS,bare,6,CCCCNS,-0.21,False,C4p,C30:4p(CCCMo)
+Mo-NSC2_DV_CNCS,H_M,7,CCCCHNS,0.9,False,,
+Mo-NSC2_DV_CNCS,H_S,6,CCCCNS,-0.44,False,Xover,S40:4(CCHMo)
+Mo-NSC2_DV_CNCS,bare,6,CCCCNS,-0.26,False,C4p,C30:4p(CCMoN)
+Mo-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.91,False,close,close N31-Mo70 1.90 A
+Mo-NSC2_DV_CNSC,H_S,6,CCCCNS,0.81,False,Xover close,S50:4(CCHMo); close N31-Mo70 1.88 A
+Mo-NSC2_DV_CNSC,bare,6,CCCCNS,0.7,False,close,close N31-Mo70 1.85 A
+Mo-NSC_SV,H_M,7,CCCCHNS,1.62,False,,
+Mo-NSC_SV,H_S,6,CCCCNS,1.31,False,Xover,S42:4(CCHMo)
+Mo-NSC_SV,bare,5,CCCNS,1.37,False,,
+Mo-NSO2_DV_NSOO,H_M,7,CCHNOOS,0.88,False,Xover,O40:3(CCMo); O50:3(CCMo)
+Mo-NSO2_DV_NSOO,H_S,6,CCCNOS,0.22,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo)
+Mo-NSO2_DV_NSOO,bare,6,CCNOOS,0.13,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo); O50:3(CCMo)
+Mo-NSO2_DV_ONOS,H_M,7,CCHNOOS,0.63,False,C4p Xover close,C30:4p(CCMoN); O41:3(CCMo); O50:3(CCMo); close N31-Mo70 1.89 A
+Mo-NSO2_DV_ONOS,H_S,6,CCCNOS,0.12,False,C4p Xover,C30:4p(CCMoN); O50:3(CCMo)
+Mo-NSO2_DV_ONOS,bare,6,CCNOOS,0.07,False,C4p Xover close,C30:4p(CCMoN); O41:3(CCMo); O50:3(CCMo); close N31-Mo70 1.89 A
+Mo-NSO2_DV_ONSO,H_M,7,CCHNOOS,0.66,False,C4p Xover,O40:3(CCMo); O41:3(CCMo); C52:4p(CCMoO)
+Mo-NSO2_DV_ONSO,H_S,6,CCCOOS,0.05,False,C4p Xover,O40:3(CCMo); O41:3(CCMo); C52:4p(CCMoO)
+Mo-NSO2_DV_ONSO,bare,6,CCNOOS,0.01,False,C4p Xover,O40:3(CCMo); O41:3(CCMo); C52:4p(CCMoO)
+Mo-NSOC_DV_CNOS,H_M,7,CCCHNOS,0.45,False,C4p Xover close,C30:4p(CCMoN); O50:3(CCMo); close N31-Mo70 1.86 A
+Mo-NSOC_DV_CNOS,H_S,6,CCCNOS,-0.22,False,C4p Xover,C30:4p(CCMoN); S40:4(CCHMo); O50:3(CCMo)
+Mo-NSOC_DV_CNOS,bare,6,CCCNOS,-0.16,False,C4p Xover close,C30:4p(CCMoN); O50:3(CCMo); close N31-Mo70 1.89 A
+Mo-NSOC_DV_CNSO,H_M,7,CCCHNOS,0.55,False,C4p Xover close,O40:3(CCMo); C52:4p(CCCMo); close C41-Mo70 1.92 A
+Mo-NSOC_DV_CNSO,H_S,7,CCCCNOS,0.17,False,C4p Xover,O40:3(CCMo); C52:4p(CCCMo)
+Mo-NSOC_DV_CNSO,bare,6,CCCNOS,-0.05,False,C4p Xover close,O40:3(CCMo); C52:4p(CCCMo); close C41-Mo70 1.95 A
+Mo-NSOC_DV_CONS,H_M,7,CCCHNOS,0.3,False,C4p Xover,C30:4p(CCMoO); O31:3(CCMo)
+Mo-NSOC_DV_CONS,H_S,6,CCCNOS,0.75,False,Xover close,O31:3(CCMo); S40:4(CCHMo); close N50-Mo70 1.91 A
+Mo-NSOC_DV_CONS,bare,6,CCCNOS,-0.08,False,C4p Xover,C30:4p(CCMoO); O31:3(CCMo)
+Mo-NSOC_DV_COSN,H_M,7,CCCCHNS,0.57,False,C4p,C52:4p(CCCMo)
+Mo-NSOC_DV_COSN,H_S,6,CCCCNS,0.2,False,C4p,C52:4p(CCCMo)
+Mo-NSOC_DV_COSN,bare,6,CCCCNS,0.24,False,C4p,C52:4p(CCCMo)
+Mo-NSOC_DV_CSNO,H_M,7,CCCHNOS,0.79,False,Xover close,O40:3(CCMo); close N50-Mo70 1.91 A
+Mo-NSOC_DV_CSNO,H_S,6,CCCNOS,0.68,False,Xover close,S31:4(CCHMo); O40:3(CCMo); close N50-Mo70 1.91 A
+Mo-NSOC_DV_CSNO,bare,6,CCCNOS,0.55,False,C4p Xover close,O40:3(CCMo); C52:4p(CCCMo); close N50-Mo70 1.86 A
+Mo-NSOC_DV_CSON,H_M,7,CCCCHNS,0.68,False,,
+Mo-NSOC_DV_CSON,H_S,6,CCCNOS,0.54,False,Xover,S31:4(CCHMo); O50:3(CCMo)
+Mo-NSOC_DV_CSON,bare,6,CCCNOS,0.37,False,C4p Xover,O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo)
+Mo-NSO_SV,H_M,8,CCCCHNOS,1.33,False,Xover,O31:3(CCMo)
+Mo-NSO_SV,H_S,6,CCCHOS,1.55,False,Xover close,O31:3(CCMo); close Mo71-H72 1.41 A
+Mo-NSO_SV,bare,4,CCOS,1.29,False,Xover,O31:3(CCMo)
+Mo-O2C2_DV_cis5,H_M,7,CCCCHOO,0.64,False,Xover close,O31:3(CCMo); O40:3(CCMo); close C50-Mo70 1.94 A
+Mo-O2C2_DV_cis5,bare,6,CCCCOO,0.12,True,C4p Mplan6 Xover close,O31:3(CCMo); O40:3(CCMo); C51:4p(CCCMo); C52:4p(CCCMo); close C50-Mo70 1.92 A
+Mo-O2C2_DV_cis6,H_M,7,CCCCHOO,0.63,False,Xover close,O40:3(CCMo); O50:3(CCMo); close C41-Mo70 1.95 A
+Mo-O2C2_DV_cis6,bare,6,CCCCOO,0.09,True,C4p Mplan6 Xover close,O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo); close C41-Mo70 1.90 A
+Mo-O2C2_DV_trans,H_M,7,CCCCHOO,0.65,False,Xover,O31:3(CCMo); O50:3(CCMo)
+Mo-O2C2_DV_trans,bare,6,CCCCOO,0.15,True,C4p Mplan6 Xover close,C29:4p(CCCMo); C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo); close O31-Mo70 1.77 A
+Mo-O2C_SV,H_M,7,CCCCHOO,1.12,False,Xover,O41:3(CCMo); O42:3(CCMo)
+Mo-O2C_SV,bare,5,CCCOO,1.0,False,Xover,O41:3(CCMo); O42:3(CCMo)
+Mo-O3C_DV,H_M,7,CCCHOOO,0.4,False,C4p Xover,O31:3(CCMo); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo)
+Mo-O3C_DV,bare,6,CCCOOO,0.01,True,C4p Mplan6 Xover close,O31:3(CCMo); O40:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCCMo); close O50-Mo70 1.83 A
+Mo-O3_SV,H_M,6,CCHOOO,1.39,False,Xover,O31:3(CCMo); O41:3(CCMo); O42:3(CCMo)
+Mo-O3_SV,bare,3,OOO,0.94,False,Xover,O31:3(CCMo); O41:3(CCMo); O42:3(CCMo)
+Mo-O4_DV,H_M,9,CCCCHOOOO,0.17,False,C4p Xover close,C29:4p(CCMoO); C30:4p(CCMoO); O31:3(CCMo); O40:3(CCMo); O41:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoO); close Mo70-H71 1.57 A
+Mo-O4_DV,bare,8,CCCCOOOO,0.0,True,C4p Mplan8 Xover,C29:4p(CCMoO); C30:4p(CCMoO); O31:3(CCMo); O40:3(CCMo); O41:3(CCMo); O50:3(CCMo); C51:4p(CCMoO); C52:4p(CCMoO)
+Mo-OC2_SV,H_M,6,CCCCHO,1.19,False,Xover,O41:3(CCMo)
+Mo-OC2_SV,bare,5,CCCCO,1.04,False,Xover,O41:3(CCMo)
+Mo-OC3_DV,H_M,5,CCCHO,0.94,False,Xover,O41:3(CCMo)
+Mo-OC3_DV,bare,6,CCCCCO,0.61,False,Xover,O41:3(CCMo)
+Mo-S2C2_DV_cis5,H_M,7,CCCCHSS,0.43,False,,
+Mo-S2C2_DV_cis5,H_S,6,CCCCSS,-0.17,False,Xover,S31:4(CCHMo)
+Mo-S2C2_DV_cis5,bare,6,CCCCSS,-0.06,False,,
+Mo-S2C2_DV_cis6,H_M,7,CCCCHSS,1.09,False,close,close C41-Mo70 1.90 A
+Mo-S2C2_DV_cis6,H_S,5,CCCSS,-0.36,False,Xover,S50:4(CCHMo)
+Mo-S2C2_DV_cis6,bare,6,CCCCSS,-0.13,False,C4p,C30:4p(CCCMo)
+Mo-S2C2_DV_trans,H_M,8,CCCCCHSS,0.78,False,,
+Mo-S2C2_DV_trans,H_S,6,CCCCSS,-0.42,False,Xover,S31:4(CCHMo)
+Mo-S2C2_DV_trans,bare,6,CCCCSS,-0.26,False,C4p,C29:4p(CCCMo)
+Mo-S2C_SV,H_M,8,CCCCCHSS,1.12,False,,
+Mo-S2C_SV,H_S,6,CCCHSS,1.36,False,close,close Mo71-H72 1.42 A
+Mo-S2C_SV,bare,5,CCCSS,1.33,False,Xover,S41:4(CCMoS); S42:4(CCMoS)
+Mo-S2O2_DV_cis5,H_M,5,HOOSS,1.12,False,Xover close,O41:3(CCMo); O50:3(CCMo); close Mo70-H71 1.57 A
+Mo-S2O2_DV_cis5,H_S,5,CCOSS,-0.57,False,Xover,S31:4(CCHMo); O41:3(CCMo)
+Mo-S2O2_DV_cis5,bare,5,CCOSS,-0.69,False,Xover,O41:3(CCMo)
+Mo-S2O2_DV_cis6,H_M,5,HOOSS,1.28,False,Xover close,O31:3(CCMo); O41:3(CCMo); close Mo70-H71 1.57 A
+Mo-S2O2_DV_cis6,H_S,3,CSS,-0.35,False,Xover,S50:4(CCHMo)
+Mo-S2O2_DV_cis6,bare,4,OOSS,-0.52,False,Xover,O31:3(CCMo); O41:3(CCMo)
+Mo-S2O2_DV_trans,H_M,9,CCCCHOOSS,-0.08,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo); O41:3(CCMo); C52:4p(CCMoO)
+Mo-S2O2_DV_trans,H_S,4,HOSS,-0.82,False,Xover close,O40:3(CCMo); close Mo70-H71 1.41 A
+Mo-S2O2_DV_trans,bare,5,CCOSS,-0.76,False,Xover,O40:3(CCMo)
+Mo-S2OC_DV_COSS,H_M,7,CCCCHSS,0.98,False,,
+Mo-S2OC_DV_COSS,H_S,6,CCCOSS,-0.26,False,C4p Xover,O31:3(CCMo); S50:4(CCHMo); C52:4p(CCCMo)
+Mo-S2OC_DV_COSS,bare,4,COSS,-0.52,False,Xover,O31:3(CCMo)
+Mo-S2OC_DV_CSOS,H_M,7,CCCHOSS,0.51,False,Xover close,O50:3(CCMo); close Mo70-H71 1.57 A
+Mo-S2OC_DV_CSOS,H_S,5,CCCSS,-0.38,False,Xover,S31:4(CCHMo)
+Mo-S2OC_DV_CSOS,bare,6,CCCOSS,-0.4,False,Xover,O50:3(CCMo)
+Mo-S2OC_DV_CSSO,H_M,7,CCCCHSS,0.93,False,,
+Mo-S2OC_DV_CSSO,H_S,5,CCCSS,-0.77,False,Xover,S31:4(CCHMo)
+Mo-S2OC_DV_CSSO,bare,7,CCCCOSS,-0.34,False,C4p Xover,O40:3(CCMo); C52:4p(CCCMo)
+Mo-S2O_SV,H_M,6,CCHOSS,1.84,False,Xover,O31:3(CCMo)
+Mo-S2O_SV,H_S,6,CCHOSS,1.44,False,Xover close,O31:3(CCMo); S41:4(CCMoS); S42:4(CCMoS); close Mo71-H72 1.41 A
+Mo-S2O_SV,bare,5,CCOSS,1.41,False,Xover,O31:3(CCMo); S41:4(CCMoS); S42:4(CCMoS)
+Mo-S3C_DV,H_M,5,CHSSS,-0.29,False,Xover close,S31:4(CCHMo); close Mo70-H71 1.46 A
+Mo-S3C_DV,H_S,5,CCSSS,-0.22,False,Xover,S31:4(CCHMo)
+Mo-S3C_DV,bare,4,CSSS,-0.27,False,,
+Mo-S3O_DV,H_M,4,HSSS,-0.61,False,close,close Mo70-H71 1.42 A
+Mo-S3O_DV,H_S,5,COSSS,-0.22,False,Xover,S31:4(CCHMo); O41:3(CCMo)
+Mo-S3O_DV,bare,4,CSSS,-0.32,False,,
+Mo-S3_SV,H_M,6,CCHSSS,1.67,False,,
+Mo-S3_SV,H_S,6,CCHSSS,1.36,False,Xover close,S31:4(CCMoS); S42:4(CCMoS); close Mo71-H72 1.42 A
+Mo-S3_SV,bare,3,SSS,2.56,False,close,close S41-Mo71 2.15 A
+Mo-S4_DV,H_M,6,CHSSSS,-0.09,False,Xover close,S41:4(CCHMo); close Mo70-H71 1.48 A
+Mo-S4_DV,H_S,4,SSSS,0.03,False,Xover,S41:4(CCHMo)
+Mo-S4_DV,bare,4,SSSS,-0.06,False,,
+Mo-SC2_SV,H_M,6,CCCCHS,1.86,False,,
+Mo-SC2_SV,H_S,6,CCCCCS,1.45,False,Xover,S41:4(CCHMo)
+Mo-SC2_SV,bare,5,CCCCS,1.43,False,,
+Mo-SC3_DV,H_M,7,CCCCCHS,0.55,False,,
+Mo-SC3_DV,H_S,6,CCCCCS,-0.51,False,Xover,S41:4(CCHMo)
+Mo-SC3_DV,bare,6,CCCCCS,-0.34,False,,
+Mo-SO2C_DV_COOS,H_M,7,CCCHOOS,0.35,False,C4p Xover close,C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo); close Mo70-H71 1.57 A
+Mo-SO2C_DV_COOS,H_S,7,CCCCOOS,0.19,False,C4p Xover,C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo)
+Mo-SO2C_DV_COOS,bare,6,CCCOOS,-0.3,False,C4p Xover,C30:4p(CCMoO); O31:3(CCMo); O50:3(CCMo)
+Mo-SO2C_DV_COSO,H_M,7,CCCHOOS,0.51,False,C4p Xover close,O31:3(CCMo); O40:3(CCMo); C52:4p(CCCMo); close C41-Mo70 1.93 A
+Mo-SO2C_DV_COSO,H_S,6,CCCCOS,0.17,False,C4p Xover,O40:3(CCMo); C52:4p(CCCMo)
+Mo-SO2C_DV_COSO,bare,6,CCCOOS,-0.14,False,C4p Xover,O31:3(CCMo); O40:3(CCMo); C52:4p(CCCMo)
+Mo-SO2C_DV_CSOO,H_M,7,CCCCHOS,0.78,False,Xover,O40:3(CCMo)
+Mo-SO2C_DV_CSOO,H_S,6,CCCOOS,0.8,False,Xover,S31:4(CCHMo); O40:3(CCMo); O50:3(CCMo)
+Mo-SO2C_DV_CSOO,bare,6,CCCOOS,0.46,False,Xover,O40:3(CCMo); O50:3(CCMo)
+Mo-SO2_SV,H_M,7,CCCHOOS,1.45,False,Xover,O31:3(CCMo); O42:3(CCMo)
+Mo-SO2_SV,H_S,6,CCCOOS,1.34,False,Xover,O31:3(CCMo); S41:4(CCHMo); O42:3(CCMo)
+Mo-SO2_SV,bare,5,CCOOS,1.38,False,Xover close,O31:3(CCMo); O42:3(CCMo); close S41-Mo71 2.19 A
+Mo-SO3_DV,H_M,5,HOOOS,0.73,False,Xover close,O31:3(CCMo); O40:3(CCMo); O50:3(CCMo); close Mo70-H71 1.57 A
+Mo-SO3_DV,H_S,4,OOOS,-0.68,False,Xover,O31:3(CCMo); O40:3(CCMo); S41:4(CCHMo); O50:3(CCMo)
+Mo-SO3_DV,bare,4,COOS,-0.87,False,Xover,O40:3(CCMo); O50:3(CCMo)
+Mo-SOC2_DV_CCOS,H_M,7,CCCCHOS,0.46,False,C4p Xover close,C30:4p(CCCMo); O50:3(CCMo); close C31-Mo70 1.92 A
+Mo-SOC2_DV_CCOS,H_S,6,CCCCOS,-0.29,False,C4p Xover,C30:4p(CCCMo); S40:4(CCHMo); O50:3(CCMo)
+Mo-SOC2_DV_CCOS,bare,6,CCCCOS,-0.27,False,C4p Xover,C30:4p(CCCMo); O50:3(CCMo)
+Mo-SOC2_DV_COSC,H_M,7,CCCCHOS,0.83,False,Xover,O31:3(CCMo)
+Mo-SOC2_DV_COSC,H_S,6,CCCCOS,0.71,False,Xover,O31:3(CCMo); S50:4(CCHMo)
+Mo-SOC2_DV_COSC,bare,6,CCCCOS,0.58,False,Xover,O31:3(CCMo)
+Mo-SOC2_DV_CSCO,H_M,7,CCCCHOS,0.52,False,Xover,O40:3(CCMo)
+Mo-SOC2_DV_CSCO,H_S,6,CCCCOS,0.44,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo)
+Mo-SOC2_DV_CSCO,bare,6,CCCCOS,-0.25,False,C4p Xover,C29:4p(CCMoO); O40:3(CCMo)
+Mo-SOC_SV,H_M,8,CCCCCHOS,1.35,False,Xover,O42:3(CCMo)
+Mo-SOC_SV,H_S,5,CCHOS,1.47,False,Xover close,S41:4(CCCMo); O42:3(CCMo); close Mo71-H72 1.41 A
+Mo-SOC_SV,bare,5,CCCOS,1.32,False,Xover,O42:3(CCMo)
+Ni-C3_SV,H_M,4,CCCH,1.28,False,,
+Ni-C3_SV,bare,3,CCC,1.22,False,,
+Ni-C4_DV,H_M,5,CCCCH,0.08,False,,
+Ni-C4_DV,bare,6,CCCCCC,0.05,True,C4p Mplan6,C51:4p(CCCNi); C52:4p(CCCNi)
+Ni-N2C2_DV_cis5,H_M,5,CCHNN,0.15,False,,
+Ni-N2C2_DV_cis5,bare,4,CCNN,-0.01,True,,
+Ni-N2C2_DV_cis6,H_M,5,CCHNN,0.1,False,,
+Ni-N2C2_DV_cis6,bare,4,CCNN,-0.01,True,,
+Ni-N2C2_DV_trans,H_M,5,CCHNN,0.13,False,,
+Ni-N2C2_DV_trans,bare,4,CCNN,-0.01,True,,
+Ni-N2C_SV,H_M,4,CHNN,1.3,False,,
+Ni-N2C_SV,bare,3,CNN,1.36,False,,
+Ni-N2O2_DV_cis5,H_M,5,HNNOO,0.46,False,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-N2O2_DV_cis5,bare,4,NNOO,-0.0,True,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-N2O2_DV_cis6,H_M,5,HNNOO,0.47,False,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-N2O2_DV_cis6,bare,4,NNOO,0.01,True,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-N2O2_DV_trans,H_M,5,HNNOO,0.39,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-N2O2_DV_trans,bare,4,NNOO,0.01,True,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-N2OC_DV_CNNO,H_M,5,CHNNO,0.35,False,Xover,O40:3(CCNi)
+Ni-N2OC_DV_CNNO,bare,4,CNNO,-0.01,True,Xover,O40:3(CCNi)
+Ni-N2OC_DV_CONN,H_M,5,CHNNO,0.32,False,Xover,O31:3(CCNi)
+Ni-N2OC_DV_CONN,bare,4,CNNO,-0.01,True,Xover,O31:3(CCNi)
+Ni-N2OC_DV_NONC,H_M,5,CHNNO,0.36,False,Xover,O31:3(CCNi)
+Ni-N2OC_DV_NONC,bare,4,CNNO,-0.01,True,Xover,O31:3(CCNi)
+Ni-N2O_SV,H_M,3,HNN,1.39,False,,
+Ni-N2O_SV,bare,3,NNO,1.4,False,Xover,O31:3(CCNi)
+Ni-N2S2_DV_cis5,H_M,5,HNNSS,1.13,False,,
+Ni-N2S2_DV_cis5,H_S,4,NNSS,0.28,False,Xover,S31:4(CCHNi)
+Ni-N2S2_DV_cis5,bare,4,NNSS,0.59,False,,
+Ni-N2S2_DV_cis6,H_M,5,HNNSS,1.22,False,,
+Ni-N2S2_DV_cis6,H_S,4,NNSS,0.56,False,Xover,S50:4(CCHNi)
+Ni-N2S2_DV_cis6,bare,4,NNSS,0.72,True,,
+Ni-N2S2_DV_trans,H_M,5,HNNSS,1.29,False,,
+Ni-N2S2_DV_trans,H_S,4,NNSS,0.05,False,Xover,S31:4(CCHNi)
+Ni-N2S2_DV_trans,bare,4,NNSS,0.22,False,,
+Ni-N2SC_DV_CNNS,H_M,5,CHNNS,0.84,False,,
+Ni-N2SC_DV_CNNS,H_S,4,CNNS,0.14,False,Xover,S40:4(CCHNi)
+Ni-N2SC_DV_CNNS,bare,4,CNNS,0.23,False,,
+Ni-N2SC_DV_CNSN,H_M,5,CHNNS,0.65,False,,
+Ni-N2SC_DV_CNSN,H_S,4,CNNS,0.33,False,Xover,S50:4(CCHNi)
+Ni-N2SC_DV_CNSN,bare,4,CNNS,0.28,False,,
+Ni-N2SC_DV_CSNN,H_M,5,CHNNS,0.69,False,,
+Ni-N2SC_DV_CSNN,H_S,4,CNNS,0.33,False,Xover,S31:4(CCHNi)
+Ni-N2SC_DV_CSNN,bare,4,CNNS,0.21,False,,
+Ni-N2SO_DV_NNOS,H_M,5,HNNOS,0.86,False,Xover,O50:3(CCNi)
+Ni-N2SO_DV_NNOS,H_S,4,NNOS,0.02,False,Xover,S40:4(CCHNi); O50:3(CCNi)
+Ni-N2SO_DV_NNOS,bare,4,NNOS,0.32,False,Xover,O50:3(CCNi)
+Ni-N2SO_DV_NSNO,H_M,4,HNNS,0.85,False,,
+Ni-N2SO_DV_NSNO,H_S,4,NNOS,-0.1,False,Xover,S31:4(CCHNi); O40:3(CCNi)
+Ni-N2SO_DV_NSNO,bare,4,NNOS,0.31,False,Xover,O40:3(CCNi)
+Ni-N2SO_DV_NSON,H_M,5,HNNOS,0.89,False,Xover,O50:3(CCNi)
+Ni-N2SO_DV_NSON,H_S,4,NNOS,-0.05,False,Xover,S31:4(CCHNi); O50:3(CCNi)
+Ni-N2SO_DV_NSON,bare,4,NNOS,0.21,False,Xover,O50:3(CCNi)
+Ni-N2S_SV,H_M,4,HNNS,1.03,False,,
+Ni-N2S_SV,H_S,3,NNS,1.61,False,Xover,S31:4(CCHNi)
+Ni-N2S_SV,bare,3,NNS,1.56,False,,
+Ni-N3C_DV,H_M,5,CHNNN,0.15,False,,
+Ni-N3C_DV,bare,4,CNNN,-0.01,True,,
+Ni-N3O_DV,H_M,5,HNNNO,0.4,False,Xover,O41:3(CCNi)
+Ni-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCNi)
+Ni-N3S_DV,H_M,5,HNNNS,0.82,False,,
+Ni-N3S_DV,H_S,4,NNNS,0.14,False,Xover,S41:4(CCHNi)
+Ni-N3S_DV,bare,4,NNNS,0.25,False,,
+Ni-N3_SV,H_M,4,HNNN,1.38,False,,
+Ni-N3_SV,bare,3,NNN,1.28,False,,
+Ni-N4_DV,H_M,5,HNNNN,0.3,False,,
+Ni-N4_DV,bare,4,NNNN,-0.01,True,,
+Ni-NC2_SV,H_M,4,CCHN,1.15,False,,
+Ni-NC2_SV,bare,3,CCN,1.21,False,,
+Ni-NC3_DV,H_M,5,CCCHN,0.14,False,,
+Ni-NC3_DV,bare,4,CCCN,-0.02,True,,
+Ni-NO2C_DV_CNOO,H_M,5,CHNOO,0.45,False,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-NO2C_DV_CNOO,bare,4,CNOO,0.01,True,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-NO2C_DV_COON,H_M,5,CHNOO,0.41,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-NO2C_DV_COON,bare,4,CNOO,0.0,True,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-NO2C_DV_ONOC,H_M,5,CHNOO,0.47,False,Xover,O41:3(CCNi); O50:3(CCNi)
+Ni-NO2C_DV_ONOC,bare,4,CNOO,0.01,True,Xover,O41:3(CCNi); O50:3(CCNi)
+Ni-NO2_SV,H_M,4,HNOO,1.43,False,Xover,O31:3(CCNi); O42:3(CCNi)
+Ni-NO2_SV,bare,3,NOO,1.5,False,Xover,O31:3(CCNi); O42:3(CCNi)
+Ni-NO3_DV,H_M,5,HNOOO,0.88,False,Xover,O31:3(CCNi); O40:3(CCNi); O50:3(CCNi)
+Ni-NO3_DV,bare,4,NOOO,0.68,False,Xover,O31:3(CCNi); O40:3(CCNi); O50:3(CCNi)
+Ni-NOC2_DV_CCNO,H_M,5,CCHNO,0.16,False,Xover,O40:3(CCNi)
+Ni-NOC2_DV_CCNO,bare,4,CCNO,0.0,True,Xover,O40:3(CCNi)
+Ni-NOC2_DV_CNCO,H_M,5,CCHNO,0.18,False,Xover,O40:3(CCNi)
+Ni-NOC2_DV_CNCO,bare,4,CCNO,-0.01,True,Xover,O40:3(CCNi)
+Ni-NOC2_DV_CNOC,H_M,5,CCHNO,0.28,False,Xover,O50:3(CCNi)
+Ni-NOC2_DV_CNOC,bare,4,CCNO,0.0,True,Xover,O50:3(CCNi)
+Ni-NOC_SV,H_M,4,CHNO,1.41,False,Xover,O42:3(CCNi)
+Ni-NOC_SV,bare,3,CNO,1.38,False,Xover,O42:3(CCNi)
+Ni-NS2C_DV_CNSS,H_M,5,CHNSS,1.27,False,,
+Ni-NS2C_DV_CNSS,H_S,4,CNSS,0.82,False,Xover,S50:4(CCHNi)
+Ni-NS2C_DV_CNSS,bare,4,CNSS,0.75,True,,
+Ni-NS2C_DV_CSNS,H_M,5,CHNSS,1.18,False,,
+Ni-NS2C_DV_CSNS,H_S,4,CNSS,0.47,False,Xover,S31:4(CCHNi)
+Ni-NS2C_DV_CSNS,bare,4,CNSS,0.57,False,,
+Ni-NS2C_DV_SNCS,H_M,4,CNSS,0.25,False,,
+Ni-NS2C_DV_SNCS,H_S,4,CNSS,0.06,False,Xover,S41:4(CCHNi)
+Ni-NS2C_DV_SNCS,bare,4,CNSS,0.23,False,,
+Ni-NS2O_DV_NOSS,H_M,5,HNOSS,1.29,False,Xover,O31:3(CCNi)
+Ni-NS2O_DV_NOSS,H_S,3,NSS,-0.02,False,Xover,S50:4(CCHNi)
+Ni-NS2O_DV_NOSS,bare,4,NOSS,0.8,True,Xover,O31:3(CCNi)
+Ni-NS2O_DV_SNOS,H_M,4,HNSS,1.46,False,,
+Ni-NS2O_DV_SNOS,H_S,4,NOSS,-0.39,False,Xover,S41:4(CCHNi); O50:3(CCNi)
+Ni-NS2O_DV_SNOS,bare,4,NOSS,-0.44,False,Xover,O50:3(CCNi)
+Ni-NS2O_DV_SNSO,H_M,5,HNOSS,1.26,False,Xover,O40:3(CCNi)
+Ni-NS2O_DV_SNSO,H_S,3,NSS,0.06,False,Xover,S41:4(CCHNi)
+Ni-NS2O_DV_SNSO,bare,4,NOSS,-0.01,False,Xover,O40:3(CCNi)
+Ni-NS2_SV,H_M,4,HNSS,1.92,False,,
+Ni-NS2_SV,H_S,3,NSS,2.04,False,Xover,S42:4(CCHNi)
+Ni-NS2_SV,bare,3,NSS,2.01,False,,
+Ni-NS3_DV,H_M,6,CCHSSS,-0.22,False,,
+Ni-NS3_DV,H_S,4,NSSS,-0.04,False,Xover,S31:4(CCHNi)
+Ni-NS3_DV,bare,4,NSSS,0.29,False,,
+Ni-NSC2_DV_CCNS,H_M,5,CCHNS,0.47,False,,
+Ni-NSC2_DV_CCNS,H_S,4,CCNS,0.28,False,Xover,S40:4(CCHNi)
+Ni-NSC2_DV_CCNS,bare,4,CCNS,0.24,False,,
+Ni-NSC2_DV_CNCS,H_M,5,CCHNS,0.23,False,,
+Ni-NSC2_DV_CNCS,H_S,4,CCNS,0.11,False,Xover,S40:4(CCHNi)
+Ni-NSC2_DV_CNCS,bare,4,CCNS,0.19,False,,
+Ni-NSC2_DV_CNSC,H_M,5,CCHNS,0.43,False,,
+Ni-NSC2_DV_CNSC,H_S,4,CCNS,0.36,False,Xover,S50:4(CCHNi)
+Ni-NSC2_DV_CNSC,bare,4,CCNS,0.26,False,,
+Ni-NSC_SV,H_M,4,CHNS,0.93,False,,
+Ni-NSC_SV,H_S,3,CNS,1.52,False,Xover,S42:4(CCHNi)
+Ni-NSC_SV,bare,3,CNS,1.63,False,,
+Ni-NSO2_DV_NSOO,H_M,4,HNOS,0.98,False,Xover,O50:3(CCNi)
+Ni-NSO2_DV_NSOO,H_S,3,NOS,-0.36,False,Xover,S31:4(CCHNi); O40:3(CCNi)
+Ni-NSO2_DV_NSOO,bare,4,NOOS,-0.12,False,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-NSO2_DV_ONOS,H_M,4,HNOS,1.13,False,Xover,O41:3(CCNi)
+Ni-NSO2_DV_ONOS,H_S,4,NOOS,-0.37,False,Xover,S40:4(CCHNi); O41:3(CCNi); O50:3(CCNi)
+Ni-NSO2_DV_ONOS,bare,4,NOOS,-0.08,False,Xover,O41:3(CCNi); O50:3(CCNi)
+Ni-NSO2_DV_ONSO,H_M,5,HNOOS,0.83,False,Xover,O40:3(CCNi); O41:3(CCNi)
+Ni-NSO2_DV_ONSO,H_S,4,NOOS,-0.38,False,Xover,O40:3(CCNi); O41:3(CCNi); S50:4(CCHNi)
+Ni-NSO2_DV_ONSO,bare,4,NOOS,0.61,False,Xover,O40:3(CCNi); O41:3(CCNi)
+Ni-NSOC_DV_CNOS,H_M,5,CHNOS,0.89,False,Xover,O50:3(CCNi)
+Ni-NSOC_DV_CNOS,H_S,4,CNOS,0.18,False,Xover,S40:4(CCHNi); O50:3(CCNi)
+Ni-NSOC_DV_CNOS,bare,4,CNOS,0.27,False,Xover,O50:3(CCNi)
+Ni-NSOC_DV_CNSO,H_M,5,CHNOS,0.82,False,Xover,O40:3(CCNi)
+Ni-NSOC_DV_CNSO,H_S,4,CNOS,0.41,False,Xover,O40:3(CCNi); S50:4(CCHNi)
+Ni-NSOC_DV_CNSO,bare,4,CNOS,0.31,False,Xover,O40:3(CCNi)
+Ni-NSOC_DV_CONS,H_M,5,CHNOS,0.91,False,Xover,O31:3(CCNi)
+Ni-NSOC_DV_CONS,H_S,4,CNOS,0.15,False,Xover,O31:3(CCNi); S40:4(CCHNi)
+Ni-NSOC_DV_CONS,bare,4,CNOS,0.3,False,Xover,O31:3(CCNi)
+Ni-NSOC_DV_COSN,H_M,5,CHNOS,0.66,False,Xover,O31:3(CCNi)
+Ni-NSOC_DV_COSN,H_S,4,CNOS,0.19,False,Xover,O31:3(CCNi); S50:4(CCHNi)
+Ni-NSOC_DV_COSN,bare,4,CNOS,0.26,False,Xover,O31:3(CCNi)
+Ni-NSOC_DV_CSNO,H_M,4,CHNS,0.87,False,,
+Ni-NSOC_DV_CSNO,H_S,4,CNOS,0.04,False,Xover,S31:4(CCHNi); O40:3(CCNi)
+Ni-NSOC_DV_CSNO,bare,4,CNOS,0.22,False,Xover,O40:3(CCNi)
+Ni-NSOC_DV_CSON,H_M,5,CHNOS,0.82,False,Xover,O50:3(CCNi)
+Ni-NSOC_DV_CSON,H_S,4,CNOS,0.0,False,Xover,S31:4(CCHNi); O50:3(CCNi)
+Ni-NSOC_DV_CSON,bare,4,CNOS,0.14,False,Xover,O50:3(CCNi)
+Ni-NSO_SV,H_M,3,HNS,1.11,False,,
+Ni-NSO_SV,H_S,3,NOS,1.7,False,Xover,O31:3(CCNi); S42:4(CCHNi)
+Ni-NSO_SV,bare,3,NOS,1.66,False,Xover,O31:3(CCNi)
+Ni-O2C2_DV_cis5,H_M,5,CCHOO,0.25,False,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-O2C2_DV_cis5,bare,4,CCOO,-0.01,True,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-O2C2_DV_cis6,H_M,5,CCHOO,0.36,False,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-O2C2_DV_cis6,bare,4,CCOO,0.02,True,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-O2C2_DV_trans,H_M,5,CCHOO,0.41,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-O2C2_DV_trans,bare,4,CCOO,0.01,True,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-O2C_SV,H_M,4,CHOO,1.4,False,Xover,O41:3(CCNi); O42:3(CCNi)
+Ni-O2C_SV,bare,3,COO,1.45,False,Xover,O41:3(CCNi); O42:3(CCNi)
+Ni-O3C_DV,H_M,5,CHOOO,0.74,False,Xover,O31:3(CCNi); O40:3(CCNi); O50:3(CCNi)
+Ni-O3C_DV,bare,4,COOO,0.03,True,Xover,O31:3(CCNi); O40:3(CCNi); O50:3(CCNi)
+Ni-O3_SV,H_M,4,HOOO,1.58,False,Xover,O31:3(CCNi); O41:3(CCNi); O42:3(CCNi)
+Ni-O3_SV,bare,3,OOO,1.56,False,Xover,O31:3(CCNi); O41:3(CCNi); O42:3(CCNi)
+Ni-O4_DV,H_M,5,HOOOO,1.05,False,Xover,O31:3(CCNi); O40:3(CCNi); O41:3(CCNi); O50:3(CCNi)
+Ni-O4_DV,bare,4,OOOO,0.96,False,Xover,O31:3(CCNi); O40:3(CCNi); O41:3(CCNi); O50:3(CCNi)
+Ni-OC2_SV,H_M,4,CCHO,1.1,False,Xover,O41:3(CCNi)
+Ni-OC2_SV,bare,3,CCO,1.43,False,Xover,O41:3(CCNi)
+Ni-OC3_DV,H_M,5,CCCHO,0.18,False,Xover,O41:3(CCNi)
+Ni-OC3_DV,bare,4,CCCO,0.01,True,Xover,O41:3(CCNi)
+Ni-S2C2_DV_cis5,H_M,5,CCHSS,1.05,False,,
+Ni-S2C2_DV_cis5,H_S,4,CCSS,0.69,False,Xover,S31:4(CCHNi)
+Ni-S2C2_DV_cis5,bare,4,CCSS,0.55,False,,
+Ni-S2C2_DV_cis6,H_M,5,CCHSS,1.17,False,,
+Ni-S2C2_DV_cis6,H_S,4,CCSS,0.87,True,Xover,S50:4(CCHNi)
+Ni-S2C2_DV_cis6,bare,4,CCSS,0.82,True,,
+Ni-S2C2_DV_trans,H_M,5,CCHSS,0.73,False,,
+Ni-S2C2_DV_trans,H_S,4,CCSS,0.1,False,Xover,S31:4(CCHNi)
+Ni-S2C2_DV_trans,bare,4,CCSS,0.22,False,,
+Ni-S2C_SV,H_M,4,CHSS,2.17,False,,
+Ni-S2C_SV,H_S,3,CSS,1.03,False,Xover,S41:4(CCHNi)
+Ni-S2C_SV,bare,3,CSS,2.17,False,,
+Ni-S2O2_DV_cis5,H_M,5,HOOSS,0.81,False,Xover,O41:3(CCNi); O50:3(CCNi)
+Ni-S2O2_DV_cis5,H_S,3,OSS,-0.02,False,Xover,S31:4(CCHNi); O41:3(CCNi)
+Ni-S2O2_DV_cis5,bare,4,OOSS,-0.21,False,Xover,O41:3(CCNi); O50:3(CCNi)
+Ni-S2O2_DV_cis6,H_M,5,HOOSS,1.58,False,Xover,O31:3(CCNi); O41:3(CCNi)
+Ni-S2O2_DV_cis6,H_S,3,OSS,-0.14,False,Xover,O41:3(CCNi); S50:4(CCHNi)
+Ni-S2O2_DV_cis6,bare,4,OOSS,-0.07,False,Xover,O31:3(CCNi); O41:3(CCNi)
+Ni-S2O2_DV_trans,H_M,3,HSS,1.46,False,,
+Ni-S2O2_DV_trans,H_S,4,OOSS,-0.52,False,Xover,S31:4(CCHNi); O40:3(CCNi); O41:3(CCNi)
+Ni-S2O2_DV_trans,bare,4,OOSS,-0.65,False,Xover,O40:3(CCNi); O41:3(CCNi)
+Ni-S2OC_DV_COSS,H_M,5,CHOSS,1.35,False,Xover,O31:3(CCNi)
+Ni-S2OC_DV_COSS,H_S,4,COSS,0.78,False,Xover,O31:3(CCNi); S50:4(CCHNi)
+Ni-S2OC_DV_COSS,bare,4,COSS,0.8,True,Xover,O31:3(CCNi)
+Ni-S2OC_DV_CSOS,H_M,5,CHOSS,1.3,False,Xover,O50:3(CCNi)
+Ni-S2OC_DV_CSOS,H_S,3,CSS,0.01,False,Xover,S31:4(CCHNi)
+Ni-S2OC_DV_CSOS,bare,4,COSS,0.51,False,Xover,O50:3(CCNi)
+Ni-S2OC_DV_CSSO,H_M,3,CSS,-0.14,False,,
+Ni-S2OC_DV_CSSO,H_S,4,COSS,-0.16,False,Xover,S31:4(CCHNi); O40:3(CCNi)
+Ni-S2OC_DV_CSSO,bare,4,COSS,-0.06,False,Xover,O40:3(CCNi)
+Ni-S2O_SV,H_M,4,HOSS,2.13,False,Xover,O31:3(CCNi)
+Ni-S2O_SV,H_S,4,CCSS,1.11,False,Xover,S41:4(CCHNi)
+Ni-S2O_SV,bare,3,OSS,1.97,False,Xover,O31:3(CCNi)
+Ni-S3C_DV,H_M,4,CSSS,0.54,False,,
+Ni-S3C_DV,H_S,3,CSS,-0.03,False,Xover,S31:4(CCHNi)
+Ni-S3C_DV,bare,4,CSSS,1.02,False,,
+Ni-S3O_DV,H_M,4,HSSS,1.42,False,,
+Ni-S3O_DV,H_S,4,OSSS,-0.18,False,Xover,S31:4(CCHNi); O41:3(CCNi)
+Ni-S3O_DV,bare,3,SSS,-0.21,False,,
+Ni-S3_SV,H_M,4,HSSS,3.06,False,,
+Ni-S3_SV,H_S,5,CCSSS,1.36,False,Xover,S41:4(CCHNi)
+Ni-S3_SV,bare,3,SSS,3.03,False,,
+Ni-S4_DV,H_M,5,HSSSS,2.63,False,,
+Ni-S4_DV,H_S,5,CSSSS,0.35,False,Xover,S41:4(CCHNi)
+Ni-S4_DV,bare,4,SSSS,0.54,False,,
+Ni-SC2_SV,H_M,4,CCHS,1.63,False,,
+Ni-SC2_SV,H_S,3,CCS,1.57,False,Xover,S41:4(CCHNi)
+Ni-SC2_SV,bare,3,CCS,1.59,False,,
+Ni-SC3_DV,H_M,5,CCCHS,0.45,False,,
+Ni-SC3_DV,H_S,4,CCCS,0.14,False,Xover,S41:4(CCHNi)
+Ni-SC3_DV,bare,4,CCCS,0.12,False,,
+Ni-SO2C_DV_COOS,H_M,5,CHOOS,0.87,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-SO2C_DV_COOS,H_S,4,COOS,-0.12,False,Xover,O31:3(CCNi); S40:4(CCHNi); O50:3(CCNi)
+Ni-SO2C_DV_COOS,bare,4,COOS,0.4,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-SO2C_DV_COSO,H_M,5,CHOOS,0.79,False,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-SO2C_DV_COSO,H_S,4,COOS,0.14,False,Xover,O31:3(CCNi); O40:3(CCNi); S50:4(CCHNi)
+Ni-SO2C_DV_COSO,bare,4,COOS,0.31,False,Xover,O31:3(CCNi); O40:3(CCNi)
+Ni-SO2C_DV_CSOO,H_M,4,CHOS,0.99,False,Xover,O50:3(CCNi)
+Ni-SO2C_DV_CSOO,H_S,4,COOS,-0.23,False,Xover,S31:4(CCHNi); O40:3(CCNi); O50:3(CCNi)
+Ni-SO2C_DV_CSOO,bare,4,COOS,0.04,False,Xover,O40:3(CCNi); O50:3(CCNi)
+Ni-SO2_SV,H_M,4,CCHS,0.82,False,,
+Ni-SO2_SV,H_S,3,OOS,1.71,False,Xover,O31:3(CCNi); S41:4(CCHNi); O42:3(CCNi)
+Ni-SO2_SV,bare,3,OOS,1.69,False,Xover,O31:3(CCNi); O42:3(CCNi)
+Ni-SO3_DV,H_M,3,HOS,1.4,False,Xover,O40:3(CCNi)
+Ni-SO3_DV,H_S,3,OOS,-0.52,False,Xover,O31:3(CCNi); S41:4(CCHNi); O50:3(CCNi)
+Ni-SO3_DV,bare,3,OOS,-0.67,False,Xover,O31:3(CCNi); O50:3(CCNi)
+Ni-SOC2_DV_CCOS,H_M,5,CCHOS,0.7,False,Xover,O50:3(CCNi)
+Ni-SOC2_DV_CCOS,H_S,4,CCOS,0.37,False,Xover,S40:4(CCHNi); O50:3(CCNi)
+Ni-SOC2_DV_CCOS,bare,4,CCOS,0.25,False,Xover,O50:3(CCNi)
+Ni-SOC2_DV_COSC,H_M,5,CCHOS,0.29,False,Xover,O31:3(CCNi)
+Ni-SOC2_DV_COSC,H_S,4,CCOS,0.33,False,Xover,O31:3(CCNi); S50:4(CCHNi)
+Ni-SOC2_DV_COSC,bare,4,CCOS,0.23,False,Xover,O31:3(CCNi)
+Ni-SOC2_DV_CSCO,H_M,5,CCHOS,0.75,False,Xover,O40:3(CCNi)
+Ni-SOC2_DV_CSCO,H_S,4,CCOS,0.12,False,Xover,S31:4(CCHNi); O40:3(CCNi)
+Ni-SOC2_DV_CSCO,bare,4,CCOS,0.25,False,Xover,O40:3(CCNi)
+Ni-SOC_SV,H_M,4,CHOS,1.16,False,Xover,O42:3(CCNi)
+Ni-SOC_SV,H_S,3,COS,1.71,False,Xover,S41:4(CCHNi); O42:3(CCNi)
+Ni-SOC_SV,bare,3,COS,1.69,False,Xover,O42:3(CCNi)
+Pt-C3_SV,H_M,4,CCCH,1.57,False,,
+Pt-C3_SV,bare,3,CCC,1.56,False,,
+Pt-C4_DV,H_M,5,CCCCH,0.58,False,,
+Pt-C4_DV,bare,6,CCCCCC,0.04,True,C4p Mplan6,C51:4p(CCCPt); C52:4p(CCCPt)
+Pt-N2C2_DV_cis5,H_M,5,CCHNN,0.41,False,,
+Pt-N2C2_DV_cis5,bare,4,CCNN,-0.0,True,,
+Pt-N2C2_DV_cis6,H_M,5,CCHNN,0.28,False,,
+Pt-N2C2_DV_cis6,bare,4,CCNN,0.0,True,,
+Pt-N2C2_DV_trans,H_M,5,CCHNN,0.26,False,,
+Pt-N2C2_DV_trans,bare,4,CCNN,-0.0,True,,
+Pt-N2C_SV,H_M,4,CHNN,1.53,False,,
+Pt-N2C_SV,bare,3,CNN,1.51,False,,
+Pt-N2O2_DV_cis5,H_M,3,HNN,1.32,False,,
+Pt-N2O2_DV_cis5,bare,4,NNOO,0.0,True,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-N2O2_DV_cis6,H_M,3,HNN,1.28,False,,
+Pt-N2O2_DV_cis6,bare,4,NNOO,-0.0,True,Xover,O40:3(CCPt); O50:3(CCPt)
+Pt-N2O2_DV_trans,H_M,4,HNNO,0.87,False,Xover,O50:3(CCPt)
+Pt-N2O2_DV_trans,bare,4,NNOO,-0.0,True,Xover,O31:3(CCPt); O50:3(CCPt)
+Pt-N2OC_DV_CNNO,H_M,5,CHNNO,0.32,False,Xover,O40:3(CCPt)
+Pt-N2OC_DV_CNNO,bare,4,CNNO,-0.0,True,Xover,O40:3(CCPt)
+Pt-N2OC_DV_CNON,H_M,4,CHNN,1.09,False,,
+Pt-N2OC_DV_CNON,bare,4,CNNO,-0.0,True,Xover,O50:3(CCPt)
+Pt-N2OC_DV_CONN,H_M,5,CHNNO,0.37,False,Xover,O31:3(CCPt)
+Pt-N2OC_DV_CONN,bare,4,CNNO,-0.0,True,Xover,O31:3(CCPt)
+Pt-N2O_SV,H_M,3,HNN,1.63,False,,
+Pt-N2O_SV,bare,2,NN,1.65,False,Mlow,
+Pt-N2S2_DV_cis5,H_M,5,HNNSS,1.1,False,,
+Pt-N2S2_DV_cis5,H_S,4,NNSS,0.71,False,Xover,S31:4(CCHPt)
+Pt-N2S2_DV_cis5,bare,4,NNSS,0.78,False,,
+Pt-N2S2_DV_cis6,H_M,5,HNNSS,1.28,False,,
+Pt-N2S2_DV_cis6,H_S,4,NNSS,0.95,False,Xover,S50:4(CCHPt)
+Pt-N2S2_DV_cis6,bare,4,NNSS,0.87,True,,
+Pt-N2S2_DV_trans,H_M,5,HNNSS,-0.14,False,,
+Pt-N2S2_DV_trans,H_S,4,NNSS,-0.09,False,Xover,S31:4(CCHPt)
+Pt-N2S2_DV_trans,bare,4,NNSS,0.56,False,,
+Pt-N2SC_DV_CNNS,H_M,5,CHNNS,0.62,False,,
+Pt-N2SC_DV_CNNS,H_S,4,CNNS,0.03,False,Xover,S40:4(CCHPt)
+Pt-N2SC_DV_CNNS,bare,4,CNNS,0.26,False,,
+Pt-N2SC_DV_CNSN,H_M,5,CHNNS,0.83,False,,
+Pt-N2SC_DV_CNSN,H_S,4,CNNS,0.63,False,Xover,S50:4(CCHPt)
+Pt-N2SC_DV_CNSN,bare,4,CNNS,0.49,False,,
+Pt-N2SC_DV_CSNN,H_M,5,CHNNS,0.85,False,,
+Pt-N2SC_DV_CSNN,H_S,4,CNNS,0.04,False,Xover,S31:4(CCHPt)
+Pt-N2SC_DV_CSNN,bare,4,CNNS,0.42,False,,
+Pt-N2SO_DV_NNOS,H_M,4,HNNS,1.29,False,,
+Pt-N2SO_DV_NNOS,H_S,4,NNOS,0.12,False,Xover,S40:4(CCHPt); O50:3(CCPt)
+Pt-N2SO_DV_NNOS,bare,4,NNOS,0.41,False,Xover,O50:3(CCPt)
+Pt-N2SO_DV_NONS,H_M,4,HNNS,1.23,False,,
+Pt-N2SO_DV_NONS,H_S,4,NNOS,0.12,False,Xover,O31:3(CCPt); S40:4(CCHPt)
+Pt-N2SO_DV_NONS,bare,4,NNOS,0.42,False,Xover,O31:3(CCPt)
+Pt-N2SO_DV_NOSN,H_M,4,HNOS,1.33,False,Xover,O31:3(CCPt)
+Pt-N2SO_DV_NOSN,H_S,4,NNOS,-0.31,False,Xover,O31:3(CCPt); S50:4(CCHPt)
+Pt-N2SO_DV_NOSN,bare,4,NNOS,0.35,False,Xover,O31:3(CCPt)
+Pt-N2S_SV,H_M,6,CCHNNS,0.91,False,,
+Pt-N2S_SV,H_S,3,NNS,1.94,False,Xover,S31:4(CCHPt)
+Pt-N2S_SV,bare,5,CCNNS,0.31,False,,
+Pt-N3C_DV,H_M,5,CHNNN,0.27,False,,
+Pt-N3C_DV,bare,4,CNNN,-0.01,True,,
+Pt-N3O_DV,H_M,4,HNNN,0.84,False,,
+Pt-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCPt)
+Pt-N3S_DV,H_M,5,HNNNS,1.09,False,,
+Pt-N3S_DV,H_S,4,NNNS,0.08,False,Xover,S41:4(CCHPt)
+Pt-N3S_DV,bare,4,NNNS,0.38,False,,
+Pt-N3_SV,H_M,4,HNNN,1.44,False,,
+Pt-N3_SV,bare,3,NNN,1.49,False,,
+Pt-N4_DV,H_M,5,HNNNN,0.22,False,,
+Pt-N4_DV,bare,4,NNNN,-0.01,True,,
+Pt-NC2_SV,H_M,4,CCHN,1.47,False,,
+Pt-NC2_SV,bare,3,CCN,1.53,False,,
+Pt-NC3_DV,H_M,5,CCCHN,0.57,False,,
+Pt-NC3_DV,bare,4,CCCN,0.08,True,,
+Pt-NO2C_DV_CNOO,H_M,3,CHN,1.27,False,,
+Pt-NO2C_DV_CNOO,bare,4,CNOO,0.01,True,Xover,O40:3(CCPt); O50:3(CCPt)
+Pt-NO2C_DV_CONO,H_M,3,CHN,1.32,False,,
+Pt-NO2C_DV_CONO,bare,4,CNOO,0.0,True,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-NO2C_DV_COON,H_M,4,CHNO,1.16,False,Xover,O31:3(CCPt)
+Pt-NO2C_DV_COON,bare,4,CNOO,0.0,True,Xover,O31:3(CCPt); O50:3(CCPt)
+Pt-NO2_SV,H_M,2,HN,1.71,False,Mlow,
+Pt-NO2_SV,bare,1,N,1.84,False,Mlow,
+Pt-NO3_DV,H_M,3,HNO,1.29,False,Xover,O31:3(CCPt)
+Pt-NO3_DV,bare,4,NOOO,0.01,True,Xover,O31:3(CCPt); O40:3(CCPt); O50:3(CCPt)
+Pt-NOC2_DV_CCNO,H_M,5,CCHNO,0.36,False,Xover,O40:3(CCPt)
+Pt-NOC2_DV_CCNO,bare,4,CCNO,0.01,True,Xover,O40:3(CCPt)
+Pt-NOC2_DV_CNCO,H_M,5,CCHNO,0.55,False,Xover,O40:3(CCPt)
+Pt-NOC2_DV_CNCO,bare,4,CCNO,0.0,True,Xover,O40:3(CCPt)
+Pt-NOC2_DV_CNOC,H_M,5,CCHNO,0.29,False,Xover,O50:3(CCPt)
+Pt-NOC2_DV_CNOC,bare,4,CCNO,0.01,True,Xover,O50:3(CCPt)
+Pt-NOC_SV,H_M,3,CHN,1.66,False,,
+Pt-NOC_SV,bare,2,CN,1.72,False,Mlow,
+Pt-NS2C_DV_CNSS,H_M,4,CHNS,1.77,False,,
+Pt-NS2C_DV_CNSS,H_S,4,CNSS,0.99,False,Xover,S50:4(CCHPt)
+Pt-NS2C_DV_CNSS,bare,4,CNSS,0.88,False,,
+Pt-NS2C_DV_CSNS,H_M,5,CHNSS,1.05,False,,
+Pt-NS2C_DV_CSNS,H_S,4,CNSS,0.84,False,Xover,S31:4(CCHPt)
+Pt-NS2C_DV_CSNS,bare,4,CNSS,0.73,False,,
+Pt-NS2C_DV_CSSN,H_M,5,CHNSS,0.1,False,Xover,S50:4(CCHPt)
+Pt-NS2C_DV_CSSN,H_S,4,CNSS,-0.14,False,Xover,S31:4(CCHPt)
+Pt-NS2C_DV_CSSN,bare,4,CNSS,0.81,False,,
+Pt-NS2O_DV_NOSS,H_M,4,HNSS,2.02,False,,
+Pt-NS2O_DV_NOSS,H_S,3,NSS,-0.65,False,Xover,S50:4(CCHPt)
+Pt-NS2O_DV_NOSS,bare,4,NOSS,0.91,False,Xover,O31:3(CCPt)
+Pt-NS2O_DV_NSOS,H_M,4,HNSS,2.05,False,,
+Pt-NS2O_DV_NSOS,H_S,3,NSS,-0.42,False,Xover,S31:4(CCHPt)
+Pt-NS2O_DV_NSOS,bare,4,NOSS,0.84,False,Xover,O50:3(CCPt)
+Pt-NS2O_DV_NSSO,H_M,4,HNSS,-1.16,False,,
+Pt-NS2O_DV_NSSO,H_S,3,NSS,-0.87,False,Xover,S31:4(CCHPt)
+Pt-NS2O_DV_NSSO,bare,3,NSS,-0.98,False,,
+Pt-NS2_SV,H_M,5,CHNSS,1.34,False,,
+Pt-NS2_SV,H_S,4,CCSS,1.37,False,Xover,S42:4(CCHPt)
+Pt-NS2_SV,bare,5,CCNSS,0.99,False,,
+Pt-NS3_DV,H_M,3,HNS,-0.51,False,,
+Pt-NS3_DV,H_S,4,CNSS,-0.44,False,Xover,S31:4(CCHPt)
+Pt-NS3_DV,bare,4,NSSS,1.22,False,,
+Pt-NSC2_DV_CCNS,H_M,5,CCHNS,0.87,False,,
+Pt-NSC2_DV_CCNS,H_S,4,CCNS,-0.0,False,Xover,S40:4(CCHPt)
+Pt-NSC2_DV_CCNS,bare,4,CCNS,0.37,False,,
+Pt-NSC2_DV_CNCS,H_M,5,CCHNS,0.84,False,,
+Pt-NSC2_DV_CNCS,H_S,4,CCNS,-0.01,False,Xover,S40:4(CCHPt)
+Pt-NSC2_DV_CNCS,bare,4,CCNS,0.25,False,,
+Pt-NSC2_DV_CNSC,H_M,5,CCHNS,0.67,False,,
+Pt-NSC2_DV_CNSC,H_S,4,CCNS,0.15,False,Xover,S50:4(CCHPt)
+Pt-NSC2_DV_CNSC,bare,4,CCNS,0.57,False,,
+Pt-NSC_SV,H_M,4,CHNS,1.27,False,,
+Pt-NSC_SV,H_S,3,CNS,1.74,False,Xover,S42:4(CCHPt)
+Pt-NSC_SV,bare,3,CNS,1.11,False,,
+Pt-NSO2_DV_NOOS,H_M,4,HNOS,1.28,False,Xover,O50:3(CCPt)
+Pt-NSO2_DV_NOOS,H_S,2,NS,-1.01,False,Mlow Xover,S40:4(CCHPt)
+Pt-NSO2_DV_NOOS,bare,4,NOOS,0.49,False,Xover,O31:3(CCPt); O50:3(CCPt)
+Pt-NSO2_DV_NOSO,H_M,4,HNOS,1.48,False,Xover,O31:3(CCPt)
+Pt-NSO2_DV_NOSO,H_S,2,NS,-1.02,False,Mlow Xover,S50:4(CCHPt)
+Pt-NSO2_DV_NOSO,bare,4,NOOS,0.4,False,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-NSO2_DV_NSOO,H_M,3,HNS,1.42,False,,
+Pt-NSO2_DV_NSOO,H_S,2,NS,-0.92,False,Mlow Xover,S31:4(CCHPt)
+Pt-NSO2_DV_NSOO,bare,4,NOOS,0.45,False,Xover,O40:3(CCPt); O50:3(CCPt)
+Pt-NSOC_DV_CNOS,H_M,4,CHNS,1.59,False,,
+Pt-NSOC_DV_CNOS,H_S,4,CNOS,-0.04,False,Xover,S40:4(CCHPt); O50:3(CCPt)
+Pt-NSOC_DV_CNOS,bare,4,CNOS,0.31,False,Xover,O50:3(CCPt)
+Pt-NSOC_DV_CNSO,H_M,4,CHNS,1.65,False,,
+Pt-NSOC_DV_CNSO,H_S,4,CNOS,0.82,False,Xover,O40:3(CCPt); S50:4(CCHPt)
+Pt-NSOC_DV_CNSO,bare,4,CNOS,0.54,False,Xover,O40:3(CCPt)
+Pt-NSOC_DV_CONS,H_M,4,CHNS,1.38,False,,
+Pt-NSOC_DV_CONS,H_S,4,CNOS,0.0,False,Xover,O31:3(CCPt); S40:4(CCHPt)
+Pt-NSOC_DV_CONS,bare,4,CNOS,0.3,False,Xover,O31:3(CCPt)
+Pt-NSOC_DV_COSN,H_M,3,CHS,1.69,False,,
+Pt-NSOC_DV_COSN,H_S,4,CNOS,0.28,False,Xover,O31:3(CCPt); S50:4(CCHPt)
+Pt-NSOC_DV_COSN,bare,4,CNOS,0.47,False,Xover,O31:3(CCPt)
+Pt-NSOC_DV_CSNO,H_M,4,CHNS,1.18,False,,
+Pt-NSOC_DV_CSNO,H_S,4,CNOS,-0.04,False,Xover,S31:4(CCHPt); O40:3(CCPt)
+Pt-NSOC_DV_CSNO,bare,4,CNOS,0.48,False,Xover,O40:3(CCPt)
+Pt-NSOC_DV_CSON,H_M,5,CHNOS,1.21,False,Xover,O50:3(CCPt)
+Pt-NSOC_DV_CSON,H_S,5,CCNOS,-0.3,False,Xover,S31:4(CCHPt); O50:3(CCPt)
+Pt-NSOC_DV_CSON,bare,4,CNOS,0.41,False,Xover,O50:3(CCPt)
+Pt-NSO_SV,H_M,3,HNS,1.59,False,,
+Pt-NSO_SV,H_S,3,CNS,2.02,False,Xover,S42:4(CCHPt)
+Pt-NSO_SV,bare,3,CCS,1.18,False,,
+Pt-O2C2_DV_cis5,H_M,5,CCHOO,0.65,False,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-O2C2_DV_cis5,bare,4,CCOO,0.01,True,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-O2C2_DV_cis6,H_M,3,CCH,1.22,False,,
+Pt-O2C2_DV_cis6,bare,4,CCOO,0.03,True,Xover,O40:3(CCPt); O50:3(CCPt)
+Pt-O2C2_DV_trans,H_M,4,CCHO,1.09,False,Xover,O50:3(CCPt)
+Pt-O2C2_DV_trans,bare,4,CCOO,0.02,True,Xover,O31:3(CCPt); O50:3(CCPt)
+Pt-O2C_SV,H_M,3,CHO,1.67,False,Xover,O42:3(CCPt)
+Pt-O2C_SV,bare,1,C,1.89,False,Mlow,
+Pt-O3C_DV,H_M,3,CHO,1.33,False,Xover,O31:3(CCPt)
+Pt-O3C_DV,bare,4,COOO,0.02,True,Xover,O31:3(CCPt); O40:3(CCPt); O50:3(CCPt)
+Pt-O3_SV,H_M,4,CCHO,1.52,False,Xover,O42:3(CCPt)
+Pt-O3_SV,bare,0,,1.9,True,Mlow,
+Pt-O4_DV,H_M,1,H,1.59,False,Mlow,
+Pt-O4_DV,bare,0,,1.56,True,Mlow,
+Pt-OC2_SV,H_M,3,CCH,1.7,False,,
+Pt-OC2_SV,bare,2,CC,1.82,False,Mlow,
+Pt-OC3_DV,H_M,5,CCCHO,0.89,False,Xover,O41:3(CCPt)
+Pt-OC3_DV,bare,4,CCCO,0.13,True,Xover,O41:3(CCPt)
+Pt-S2C2_DV_cis5,H_M,5,CCHSS,0.94,False,,
+Pt-S2C2_DV_cis5,H_S,4,CCSS,0.24,False,Xover,S31:4(CCHPt)
+Pt-S2C2_DV_cis5,bare,4,CCSS,0.67,False,,
+Pt-S2C2_DV_cis6,H_M,5,CCHSS,1.23,False,,
+Pt-S2C2_DV_cis6,H_S,4,CCSS,1.1,False,Xover,S50:4(CCHPt)
+Pt-S2C2_DV_cis6,bare,4,CCSS,0.97,True,,
+Pt-S2C2_DV_trans,H_M,5,CCHSS,1.18,False,,
+Pt-S2C2_DV_trans,H_S,4,CCSS,-0.26,False,Xover,S31:4(CCHPt)
+Pt-S2C2_DV_trans,bare,4,CCSS,1.08,True,,
+Pt-S2C_SV,H_M,5,CCHSS,0.67,False,,
+Pt-S2C_SV,H_S,3,CSS,1.84,False,Xover,S41:4(CCHPt)
+Pt-S2C_SV,bare,3,CSS,0.94,False,,
+Pt-S2O2_DV_cis5,H_M,3,HSS,2.19,False,,
+Pt-S2O2_DV_cis5,H_S,4,CCSS,-0.59,False,Xover,S31:4(CCHPt)
+Pt-S2O2_DV_cis5,bare,2,SS,1.76,True,Mlow,
+Pt-S2O2_DV_cis6,H_M,3,HSS,2.19,False,,
+Pt-S2O2_DV_cis6,H_S,3,CCS,-0.63,False,,
+Pt-S2O2_DV_cis6,bare,4,OOSS,1.13,False,Xover,O31:3(CCPt); O41:3(CCPt)
+Pt-S2O2_DV_trans,H_M,3,HSS,-1.18,False,,
+Pt-S2O2_DV_trans,H_S,4,CCOS,0.01,False,Xover,O41:3(CCPt)
+Pt-S2O2_DV_trans,bare,2,SS,-1.33,False,Mlow,
+Pt-S2OC_DV_COSS,H_M,3,CHS,1.75,False,,
+Pt-S2OC_DV_COSS,H_S,4,COSS,1.04,False,Xover,O31:3(CCPt); S50:4(CCHPt)
+Pt-S2OC_DV_COSS,bare,4,COSS,0.96,False,Xover,O31:3(CCPt)
+Pt-S2OC_DV_CSOS,H_M,4,CHSS,2.05,False,,
+Pt-S2OC_DV_CSOS,H_S,3,CSS,-0.55,False,Xover,S31:4(CCHPt)
+Pt-S2OC_DV_CSOS,bare,4,COSS,0.82,False,Xover,O50:3(CCPt)
+Pt-S2OC_DV_CSSO,H_M,3,CSS,-0.62,False,,
+Pt-S2OC_DV_CSSO,H_S,3,CSS,-0.89,False,Xover,S31:4(CCHPt)
+Pt-S2OC_DV_CSSO,bare,3,CSS,-1.0,False,,
+Pt-S2O_SV,H_M,3,HSS,2.26,False,,
+Pt-S2O_SV,H_S,4,CCSS,1.61,False,Xover,S41:4(CCHPt)
+Pt-S2O_SV,bare,2,CS,2.83,False,Mlow,
+Pt-S3C_DV,H_M,3,CCS,-0.83,False,,
+Pt-S3C_DV,H_S,3,CSS,-0.41,False,Xover,S31:4(CCHPt)
+Pt-S3C_DV,bare,3,CSS,-0.15,False,,
+Pt-S3O_DV,H_M,5,CHSSS,-0.49,False,,
+Pt-S3O_DV,H_S,4,CCSS,-0.66,False,Xover,S31:4(CCHPt)
+Pt-S3O_DV,bare,2,SS,-0.82,False,Mlow,
+Pt-S3_SV,H_M,2,HS,3.57,False,Mlow,
+Pt-S3_SV,H_S,5,CCSSS,1.76,False,Xover,S41:4(CCHPt)
+Pt-S3_SV,bare,5,CCSSS,1.75,False,,
+Pt-S4_DV,H_M,5,CCHSS,-0.45,False,,
+Pt-S4_DV,H_S,5,CCSSS,-0.31,False,Xover,S41:4(CCHPt)
+Pt-S4_DV,bare,4,CCSS,-0.6,False,,
+Pt-SC2_SV,H_M,4,CCHS,1.89,False,,
+Pt-SC2_SV,H_S,3,CCS,1.85,False,Xover,S41:4(CCHPt)
+Pt-SC2_SV,bare,3,CCS,1.89,False,,
+Pt-SC3_DV,H_M,5,CCCHS,0.84,False,,
+Pt-SC3_DV,H_S,4,CCCS,-0.19,False,Xover,S41:4(CCHPt)
+Pt-SC3_DV,bare,4,CCCS,0.44,False,,
+Pt-SO2C_DV_COOS,H_M,3,CHS,1.78,False,,
+Pt-SO2C_DV_COOS,H_S,4,COOS,0.0,False,Xover,O31:3(CCPt); S40:4(CCHPt); O50:3(CCPt)
+Pt-SO2C_DV_COOS,bare,4,COOS,0.32,False,Xover,O31:3(CCPt); O50:3(CCPt)
+Pt-SO2C_DV_COSO,H_M,3,CHS,1.83,False,,
+Pt-SO2C_DV_COSO,H_S,2,CS,-1.11,False,Mlow Xover,S50:4(CCHPt)
+Pt-SO2C_DV_COSO,bare,4,COOS,0.59,False,Xover,O31:3(CCPt); O40:3(CCPt)
+Pt-SO2C_DV_CSOO,H_M,3,CHS,1.48,False,,
+Pt-SO2C_DV_CSOO,H_S,2,CS,-0.99,False,Mlow Xover,S31:4(CCHPt)
+Pt-SO2C_DV_CSOO,bare,4,COOS,0.56,False,Xover,O40:3(CCPt); O50:3(CCPt)
+Pt-SO2_SV,H_M,4,CCHS,1.19,False,,
+Pt-SO2_SV,H_S,1,S,2.23,False,Mlow Xover,S41:4(CCHPt)
+Pt-SO2_SV,bare,3,CCS,1.29,False,,
+Pt-SO3_DV,H_M,3,HOS,1.51,False,Xover,O31:3(CCPt)
+Pt-SO3_DV,H_S,3,CCO,0.04,True,Xover,O31:3(CCPt)
+Pt-SO3_DV,bare,1,S,1.75,True,Mlow,
+Pt-SOC2_DV_CCOS,H_M,5,CCHOS,1.02,False,Xover,O50:3(CCPt)
+Pt-SOC2_DV_CCOS,H_S,4,CCOS,-0.15,False,Xover,S40:4(CCHPt); O50:3(CCPt)
+Pt-SOC2_DV_CCOS,bare,4,CCOS,0.46,False,Xover,O50:3(CCPt)
+Pt-SOC2_DV_COCS,H_M,5,CCHOS,0.95,False,Xover,O31:3(CCPt)
+Pt-SOC2_DV_COCS,H_S,4,CCOS,-0.13,False,Xover,O31:3(CCPt); S40:4(CCHPt)
+Pt-SOC2_DV_COCS,bare,4,CCOS,0.33,False,Xover,O31:3(CCPt)
+Pt-SOC2_DV_COSC,H_M,5,CCHOS,0.67,False,Xover,O31:3(CCPt)
+Pt-SOC2_DV_COSC,H_S,4,CCOS,0.62,False,Xover,O31:3(CCPt); S50:4(CCHPt)
+Pt-SOC2_DV_COSC,bare,4,CCOS,0.53,False,Xover,O31:3(CCPt)
+Pt-SOC_SV,H_M,5,CCCHS,1.15,False,,
+Pt-SOC_SV,H_S,2,CS,2.43,False,Mlow Xover,S41:4(CCHPt)
+Pt-SOC_SV,bare,2,CS,1.7,False,Mlow,
+Ru-C3_SV,H_M,4,CCCH,1.43,False,,
+Ru-C3_SV,bare,3,CCC,1.51,False,,
+Ru-C4_DV,H_M,7,CCCCCCH,0.44,False,C4p,C51:4p(CCCRu); C52:4p(CCCRu)
+Ru-C4_DV,bare,6,CCCCCC,0.5,False,C4p,C51:4p(CCCRu); C52:4p(CCCRu)
+Ru-N2C2_DV_cis5,H_M,7,CCCCHNN,0.43,False,C4p,C29:4p(CCNRu); C30:4p(CCNRu)
+Ru-N2C2_DV_cis5,bare,6,CCCCNN,0.03,True,C4p Mplan6 close,C51:4p(CCCRu); C52:4p(CCCRu); close C41-Ru70 1.87 A
+Ru-N2C2_DV_cis6,H_M,5,CCHNN,0.36,False,,
+Ru-N2C2_DV_cis6,bare,6,CCCCNN,-0.0,True,C4p Mplan6 close,C51:4p(CCNRu); C52:4p(CCCRu); close C41-Ru70 1.87 A
+Ru-N2C2_DV_trans,H_M,5,CCHNN,0.55,False,,
+Ru-N2C2_DV_trans,bare,6,CCCCNN,0.04,True,C4p Mplan6 close,C29:4p(CCCRu); C30:4p(CCNRu); close N31-Ru70 1.83 A
+Ru-N2C_SV,H_M,4,CHNN,1.34,False,,
+Ru-N2C_SV,bare,3,CNN,1.36,False,,
+Ru-N2O2_DV_cis5,H_M,5,HNNOO,0.18,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-N2O2_DV_cis5,bare,4,NNOO,-0.01,True,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-N2O2_DV_cis6,H_M,5,HNNOO,0.19,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-N2O2_DV_cis6,bare,6,CCNNOO,-0.0,True,C4p Mplan6 Xover,C30:4p(CCNRu); O40:3(CCRu); O50:3(CCRu); C52:4p(CCNRu)
+Ru-N2O2_DV_trans,H_M,5,HNNOO,0.19,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-N2O2_DV_trans,bare,4,NNOO,-0.0,True,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-N2OC_DV_CNNO,H_M,5,CHNNO,0.25,False,Xover,O40:3(CCRu)
+Ru-N2OC_DV_CNNO,bare,5,CCNNO,-0.0,True,C4p Mplan5 Xover,C30:4p(CCNRu); O40:3(CCRu)
+Ru-N2OC_DV_CNON,H_M,6,CCHNNO,0.27,False,C4p Xover,C30:4p(CCNRu); O50:3(CCRu)
+Ru-N2OC_DV_CNON,bare,6,CCCNNO,-0.0,True,C4p Mplan6 Xover,C29:4p(CCNRu); C30:4p(CCNRu); O50:3(CCRu)
+Ru-N2OC_DV_CONN,H_M,5,CHNNO,0.27,False,Xover,O31:3(CCRu)
+Ru-N2OC_DV_CONN,bare,6,CCCNNO,0.02,True,C4p Mplan6 Xover,O31:3(CCRu); C51:4p(CCNRu); C52:4p(CCCRu)
+Ru-N2O_SV,H_M,4,HNNO,1.34,False,Xover,O31:3(CCRu)
+Ru-N2O_SV,bare,3,NNO,1.32,False,Xover,O31:3(CCRu)
+Ru-N2S2_DV_cis5,H_M,5,HNNSS,0.94,False,,
+Ru-N2S2_DV_cis5,H_S,5,CNNSS,0.92,False,Xover close,S31:4(CCHRu); close S31-Ru70 2.12 A
+Ru-N2S2_DV_cis5,bare,6,CCNNSS,0.75,False,,
+Ru-N2S2_DV_cis6,H_M,5,HNNSS,1.0,False,,
+Ru-N2S2_DV_cis6,H_S,4,NNSS,0.98,False,Xover,S50:4(CCHRu)
+Ru-N2S2_DV_cis6,bare,4,NNSS,0.84,True,,
+Ru-N2S2_DV_trans,H_M,5,HNNSS,1.16,False,,
+Ru-N2S2_DV_trans,H_S,6,CCNNSS,0.01,False,C4p Xover,C29:4p(CCNRu); S31:4(CCHRu)
+Ru-N2S2_DV_trans,bare,4,NNSS,0.06,False,,
+Ru-N2SC_DV_CNNS,H_M,5,CHNNS,0.53,False,,
+Ru-N2SC_DV_CNNS,H_S,6,CCCNNS,-0.05,False,C4p Xover,C30:4p(CCNRu); S40:4(CCHRu)
+Ru-N2SC_DV_CNNS,bare,5,CCNNS,0.04,False,C4p,C30:4p(CCNRu)
+Ru-N2SC_DV_CNSN,H_M,7,CCCHNNS,0.82,False,,
+Ru-N2SC_DV_CNSN,H_S,6,CCCNNS,0.79,False,Xover,S50:4(CCHRu)
+Ru-N2SC_DV_CNSN,bare,6,CCCNNS,0.46,False,C4p,C29:4p(CCNRu); C30:4p(CCNRu)
+Ru-N2SC_DV_CSNN,H_M,5,CHNNS,0.73,False,,
+Ru-N2SC_DV_CSNN,H_S,6,CCCNNS,0.74,False,Xover,S31:4(CCHRu)
+Ru-N2SC_DV_CSNN,bare,6,CCCNNS,0.35,False,C4p,C51:4p(CCNRu); C52:4p(CCCRu)
+Ru-N2SO_DV_NNOS,H_M,5,HNNOS,0.63,False,Xover,O50:3(CCRu)
+Ru-N2SO_DV_NNOS,H_S,6,CCNNOS,0.15,False,C4p Xover,C30:4p(CCNRu); S40:4(CCHRu); O50:3(CCRu)
+Ru-N2SO_DV_NNOS,bare,5,CNNOS,0.3,False,C4p Xover,C30:4p(CCNRu); O50:3(CCRu)
+Ru-N2SO_DV_NONS,H_M,5,HNNOS,0.63,False,Xover,O31:3(CCRu)
+Ru-N2SO_DV_NONS,H_S,5,CNNOS,0.71,False,Xover close,O31:3(CCRu); S40:4(CCHRu); close S40-Ru70 2.10 A
+Ru-N2SO_DV_NONS,bare,4,NNOS,0.37,False,Xover,O31:3(CCRu)
+Ru-N2SO_DV_NOSN,H_M,5,HNNOS,0.59,False,Xover,O31:3(CCRu)
+Ru-N2SO_DV_NOSN,H_S,6,CCNNOS,0.06,False,C4p Xover,O31:3(CCRu); S50:4(CCHRu); C52:4p(CCNRu)
+Ru-N2SO_DV_NOSN,bare,4,NNOS,0.3,False,Xover,O31:3(CCRu)
+Ru-N2S_SV,H_M,6,CCHNNS,1.54,False,,
+Ru-N2S_SV,H_S,5,CCNNS,1.58,False,Xover,S31:4(CCHRu)
+Ru-N2S_SV,bare,5,CCNNS,1.6,False,,
+Ru-N3C_DV,H_M,5,CHNNN,0.26,False,,
+Ru-N3C_DV,bare,6,CCCNNN,0.02,True,C4p Mplan6 close,C51:4p(CCNRu); C52:4p(CCCRu); close C41-Ru70 1.89 A
+Ru-N3O_DV,H_M,5,HNNNO,0.19,False,Xover,O41:3(CCRu)
+Ru-N3O_DV,bare,5,CNNNO,-0.01,True,C4p Mplan5 Xover,C29:4p(CCNRu); O41:3(CCRu)
+Ru-N3S_DV,H_M,5,HNNNS,0.57,False,,
+Ru-N3S_DV,H_S,5,CNNNS,0.56,False,Xover close,S41:4(CCHRu); close S41-Ru70 2.13 A
+Ru-N3S_DV,bare,4,NNNS,0.29,False,,
+Ru-N3_SV,H_M,4,HNNN,1.3,False,,
+Ru-N3_SV,bare,3,NNN,1.29,False,,
+Ru-N4_DV,H_M,5,HNNNN,0.19,False,,
+Ru-N4_DV,bare,4,NNNN,-0.01,True,,
+Ru-NC2_SV,H_M,4,CCHN,1.38,False,,
+Ru-NC2_SV,bare,3,CCN,1.44,False,,
+Ru-NC3_DV,H_M,7,CCCCCHN,0.3,False,C4p,C51:4p(CCCRu); C52:4p(CCNRu)
+Ru-NC3_DV,bare,6,CCCCCN,0.0,True,C4p Mplan6 close,C51:4p(CCCRu); C52:4p(CCNRu); close N41-Ru70 1.82 A
+Ru-NO2C_DV_CNOO,H_M,6,CCHNOO,0.27,False,C4p Xover,C30:4p(CCNRu); O40:3(CCRu); O50:3(CCRu)
+Ru-NO2C_DV_CNOO,bare,5,CCNOO,0.01,True,C4p Mplan5 Xover,C30:4p(CCNRu); O40:3(CCRu); O50:3(CCRu)
+Ru-NO2C_DV_CONO,H_M,5,CHNOO,0.23,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-NO2C_DV_CONO,bare,4,CNOO,-0.0,True,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-NO2C_DV_COON,H_M,5,CHNOO,0.27,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-NO2C_DV_COON,bare,5,CCNOO,0.02,True,C4p Mplan5 Xover,C29:4p(CCNRu); O31:3(CCRu); O50:3(CCRu)
+Ru-NO2_SV,H_M,6,CCHNOO,1.11,False,Xover,O31:3(CCRu); O42:3(CCRu)
+Ru-NO2_SV,bare,3,NOO,1.57,False,Xover,O31:3(CCRu); O42:3(CCRu)
+Ru-NO3_DV,H_M,5,HNOOO,0.19,False,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-NO3_DV,bare,4,NOOO,0.0,True,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-NOC2_DV_CCNO,H_M,5,CCHNO,0.4,False,Xover,O40:3(CCRu)
+Ru-NOC2_DV_CCNO,bare,6,CCCCNO,0.03,True,C4p Mplan6 Xover close,O40:3(CCRu); C51:4p(CCNRu); C52:4p(CCCRu); close C41-Ru70 1.86 A
+Ru-NOC2_DV_CNCO,H_M,5,CCHNO,0.4,False,Xover,O40:3(CCRu)
+Ru-NOC2_DV_CNCO,bare,6,CCCCNO,0.0,True,C4p Mplan6 Xover close,O40:3(CCRu); C51:4p(CCCRu); C52:4p(CCCRu); close C41-Ru70 1.87 A
+Ru-NOC2_DV_CNOC,H_M,5,CCHNO,0.61,False,Xover,O50:3(CCRu)
+Ru-NOC2_DV_CNOC,bare,6,CCCCNO,0.04,True,C4p Mplan6 Xover close,C29:4p(CCCRu); C30:4p(CCNRu); O50:3(CCRu); close N31-Ru70 1.83 A
+Ru-NOC_SV,H_M,6,CCCHNO,1.15,False,Xover,O42:3(CCRu)
+Ru-NOC_SV,bare,3,CNO,1.37,False,Xover,O42:3(CCRu)
+Ru-NS2C_DV_CNSS,H_M,5,CHNSS,1.15,False,,
+Ru-NS2C_DV_CNSS,H_S,4,CNSS,1.05,False,Xover,S50:4(CCHRu)
+Ru-NS2C_DV_CNSS,bare,4,CNSS,0.94,True,,
+Ru-NS2C_DV_CSNS,H_M,5,CHNSS,0.98,False,,
+Ru-NS2C_DV_CSNS,H_S,5,CCNSS,1.0,False,Xover close,S31:4(CCHRu); close S31-Ru70 2.13 A
+Ru-NS2C_DV_CSNS,bare,6,CCCNSS,0.69,False,,
+Ru-NS2C_DV_CSSN,H_M,5,CHNSS,1.38,False,,
+Ru-NS2C_DV_CSSN,H_S,6,CCCNSS,-0.11,False,C4p Xover,C29:4p(CCNRu); S31:4(CCHRu)
+Ru-NS2C_DV_CSSN,bare,4,CNSS,-0.03,False,,
+Ru-NS2O_DV_NOSS,H_M,5,HNOSS,1.01,False,Xover,O31:3(CCRu)
+Ru-NS2O_DV_NOSS,H_S,4,NOSS,1.09,False,Xover close,O31:3(CCRu); S50:4(CCHRu); close S50-Ru70 2.12 A
+Ru-NS2O_DV_NOSS,bare,4,NOSS,0.91,False,Xover,O31:3(CCRu)
+Ru-NS2O_DV_NSOS,H_M,5,HNOSS,0.98,False,Xover,O50:3(CCRu)
+Ru-NS2O_DV_NSOS,H_S,4,NOSS,1.0,False,Xover close,S31:4(CCHRu); O50:3(CCRu); close S31-Ru70 2.11 A
+Ru-NS2O_DV_NSOS,bare,4,NOSS,0.8,False,Xover,O50:3(CCRu)
+Ru-NS2O_DV_NSSO,H_M,5,HNOSS,1.43,False,Xover,O40:3(CCRu)
+Ru-NS2O_DV_NSSO,H_S,4,NOSS,-0.12,False,Xover,S31:4(CCHRu); O40:3(CCRu)
+Ru-NS2O_DV_NSSO,bare,4,NOSS,-0.06,False,Xover,O40:3(CCRu)
+Ru-NS2_SV,H_M,8,CCCCHNSS,0.99,False,,
+Ru-NS2_SV,H_S,5,CCNSS,1.86,False,Xover,S42:4(CCHRu)
+Ru-NS2_SV,bare,7,CCCCNSS,0.87,False,,
+Ru-NS3_DV,H_M,5,HNSSS,1.43,False,,
+Ru-NS3_DV,H_S,6,CCNSSS,-0.25,False,Xover,S31:4(CCHRu)
+Ru-NS3_DV,bare,4,NSSS,0.47,False,,
+Ru-NSC2_DV_CCNS,H_M,5,CCHNS,0.91,False,,
+Ru-NSC2_DV_CCNS,H_S,6,CCCCNS,0.48,False,C4p Xover,S40:4(CCHRu); C51:4p(CCNRu); C52:4p(CCCRu)
+Ru-NSC2_DV_CCNS,bare,6,CCCCNS,0.23,False,C4p close,C51:4p(CCNRu); C52:4p(CCCRu); close C41-Ru70 1.88 A
+Ru-NSC2_DV_CNCS,H_M,5,CCHNS,0.68,False,,
+Ru-NSC2_DV_CNCS,H_S,6,CCCCNS,0.47,False,C4p Xover,S40:4(CCHRu); C51:4p(CCCRu); C52:4p(CCCRu)
+Ru-NSC2_DV_CNCS,bare,6,CCCCNS,0.25,False,C4p close,C51:4p(CCCRu); C52:4p(CCCRu); close C41-Ru70 1.87 A
+Ru-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.82,False,,
+Ru-NSC2_DV_CNSC,H_S,6,CCCCNS,0.83,False,Xover,S50:4(CCHRu)
+Ru-NSC2_DV_CNSC,bare,6,CCCCNS,0.68,False,,
+Ru-NSC_SV,H_M,6,CCCHNS,1.59,False,,
+Ru-NSC_SV,H_S,5,CCCNS,1.64,False,Xover,S42:4(CCHRu)
+Ru-NSC_SV,bare,5,CCCNS,1.68,False,,
+Ru-NSO2_DV_NOOS,H_M,5,HNOOS,0.66,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-NSO2_DV_NOOS,H_S,6,CCNOOS,0.02,False,C4p Xover,C30:4p(CCORu); O31:3(CCRu); S40:4(CCHRu); O50:3(CCRu)
+Ru-NSO2_DV_NOOS,bare,4,NOOS,0.4,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-NSO2_DV_NOSO,H_M,5,HNOOS,0.61,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-NSO2_DV_NOSO,H_S,6,CCNOOS,0.02,False,C4p Xover,O31:3(CCRu); O40:3(CCRu); S50:4(CCHRu); C52:4p(CCNRu)
+Ru-NSO2_DV_NOSO,bare,4,NOOS,0.27,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-NSO2_DV_NSOO,H_M,5,HNOOS,0.64,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-NSO2_DV_NSOO,H_S,6,CCNOOS,-0.12,False,C4p Xover,C29:4p(CCORu); S31:4(CCHRu); O40:3(CCRu); O50:3(CCRu)
+Ru-NSO2_DV_NSOO,bare,4,NOOS,0.36,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-NSOC_DV_CNOS,H_M,6,CCHNOS,0.59,False,C4p Xover,C30:4p(CCNRu); O50:3(CCRu)
+Ru-NSOC_DV_CNOS,H_S,6,CCCNOS,-0.1,False,C4p Xover,C30:4p(CCNRu); S40:4(CCHRu); O50:3(CCRu)
+Ru-NSOC_DV_CNOS,bare,6,CCCNOS,-0.16,False,C4p Xover,C30:4p(CCNRu); O50:3(CCRu)
+Ru-NSOC_DV_CNSO,H_M,5,CHNOS,0.86,False,Xover,O40:3(CCRu)
+Ru-NSOC_DV_CNSO,H_S,5,CCNOS,0.86,False,Xover,O40:3(CCRu); S50:4(CCHRu)
+Ru-NSOC_DV_CNSO,bare,5,CCNOS,0.47,False,C4p Xover,C30:4p(CCNRu); O40:3(CCRu)
+Ru-NSOC_DV_CONS,H_M,5,CHNOS,0.59,False,Xover,O31:3(CCRu)
+Ru-NSOC_DV_CONS,H_S,5,CCNOS,-0.11,False,Xover,O31:3(CCRu); S40:4(CCHRu)
+Ru-NSOC_DV_CONS,bare,4,CNOS,-0.16,False,Xover,O31:3(CCRu)
+Ru-NSOC_DV_COSN,H_M,5,CHNOS,0.84,False,Xover,O31:3(CCRu)
+Ru-NSOC_DV_COSN,H_S,4,CNOS,0.84,False,Xover close,O31:3(CCRu); S50:4(CCHRu); close S50-Ru70 2.13 A
+Ru-NSOC_DV_COSN,bare,4,CNOS,0.49,False,Xover,O31:3(CCRu)
+Ru-NSOC_DV_CSNO,H_M,5,CHNOS,0.79,False,Xover,O40:3(CCRu)
+Ru-NSOC_DV_CSNO,H_S,4,CNOS,0.85,False,Xover close,S31:4(CCHRu); O40:3(CCRu); close S31-Ru70 2.11 A
+Ru-NSOC_DV_CSNO,bare,6,CCCNOS,0.48,False,C4p Xover,O40:3(CCRu); C51:4p(CCNRu); C52:4p(CCCRu)
+Ru-NSOC_DV_CSON,H_M,5,CHNOS,0.74,False,Xover,O50:3(CCRu)
+Ru-NSOC_DV_CSON,H_S,6,CCCNOS,-0.13,False,C4p Xover,C29:4p(CCNRu); S31:4(CCHRu); O50:3(CCRu)
+Ru-NSOC_DV_CSON,bare,6,CCCNOS,0.19,False,C4p Xover,C29:4p(CCNRu); O50:3(CCRu)
+Ru-NSO_SV,H_M,7,CCCHNOS,1.36,False,Xover,O31:3(CCRu)
+Ru-NSO_SV,H_S,5,CCNOS,1.68,False,Xover,O31:3(CCRu); S42:4(CCHRu)
+Ru-NSO_SV,bare,5,CCNOS,1.64,False,Xover,O31:3(CCRu)
+Ru-O2C2_DV_cis5,H_M,5,CCHOO,0.35,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-O2C2_DV_cis5,bare,6,CCCCOO,0.02,True,C4p Mplan6 Xover,O31:3(CCRu); O40:3(CCRu); C51:4p(CCCRu); C52:4p(CCCRu)
+Ru-O2C2_DV_cis6,H_M,5,CCHOO,0.44,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-O2C2_DV_cis6,bare,6,CCCCOO,0.08,True,C4p Mplan6 Xover,C30:4p(CCCRu); O40:3(CCRu); O50:3(CCRu); C52:4p(CCCRu)
+Ru-O2C2_DV_trans,H_M,5,CCHOO,0.67,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-O2C2_DV_trans,bare,4,CCOO,0.65,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-O2C_SV,H_M,4,CHOO,1.32,False,Xover,O41:3(CCRu); O42:3(CCRu)
+Ru-O2C_SV,bare,3,COO,1.57,False,Xover,O41:3(CCRu); O42:3(CCRu)
+Ru-O3C_DV,H_M,5,CHOOO,0.26,False,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-O3C_DV,bare,4,COOO,0.04,True,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-O3_SV,H_M,4,CCHO,1.28,False,Xover,O42:3(CCRu)
+Ru-O3_SV,bare,3,OOO,1.74,False,Xover,O31:3(CCRu); O41:3(CCRu); O42:3(CCRu)
+Ru-O4_DV,H_M,5,HOOOO,0.22,False,Xover,O31:3(CCRu); O40:3(CCRu); O41:3(CCRu); O50:3(CCRu)
+Ru-O4_DV,bare,4,OOOO,0.02,True,Xover,O31:3(CCRu); O40:3(CCRu); O41:3(CCRu); O50:3(CCRu)
+Ru-OC2_SV,H_M,6,CCCCHO,1.16,False,Xover,O41:3(CCRu)
+Ru-OC2_SV,bare,3,CCO,1.4,False,Xover,O41:3(CCRu)
+Ru-OC3_DV,H_M,5,CCCHO,0.76,False,Xover,O41:3(CCRu)
+Ru-OC3_DV,bare,6,CCCCCO,0.07,True,C4p Mplan6 Xover close,C29:4p(CCCRu); C30:4p(CCCRu); O41:3(CCRu); close C40-Ru70 1.85 A
+Ru-S2C2_DV_cis5,H_M,5,CCHSS,1.06,False,,
+Ru-S2C2_DV_cis5,H_S,6,CCCCSS,0.89,False,Xover,S31:4(CCHRu)
+Ru-S2C2_DV_cis5,bare,6,CCCCSS,0.7,False,,
+Ru-S2C2_DV_cis6,H_M,5,CCHSS,1.45,False,,
+Ru-S2C2_DV_cis6,H_S,5,CCCSS,-0.18,False,C4p Xover,S50:4(CCHRu); C52:4p(CCCRu)
+Ru-S2C2_DV_cis6,bare,4,CCSS,0.06,False,,
+Ru-S2C2_DV_trans,H_M,5,CCHSS,1.38,False,,
+Ru-S2C2_DV_trans,H_S,4,CCSS,-0.47,False,Xover,S31:4(CCHRu)
+Ru-S2C2_DV_trans,bare,6,CCCCSS,-0.04,False,C4p,C29:4p(CCCRu)
+Ru-S2C_SV,H_M,8,CCCCCHSS,1.04,False,,
+Ru-S2C_SV,H_S,7,CCCCCSS,0.95,False,Xover,S41:4(CCHRu)
+Ru-S2C_SV,bare,7,CCCCCSS,0.85,False,,
+Ru-S2O2_DV_cis5,H_M,5,HOOSS,1.0,False,Xover,O41:3(CCRu); O50:3(CCRu)
+Ru-S2O2_DV_cis5,H_S,5,CCOSS,-0.39,False,Xover,S31:4(CCHRu); O41:3(CCRu)
+Ru-S2O2_DV_cis5,bare,4,OOSS,0.85,False,Xover,O41:3(CCRu); O50:3(CCRu)
+Ru-S2O2_DV_cis6,H_M,5,HOOSS,1.05,False,Xover,O31:3(CCRu); O41:3(CCRu)
+Ru-S2O2_DV_cis6,H_S,4,OOSS,1.22,False,Xover close,O31:3(CCRu); O41:3(CCRu); S50:4(CCHRu); close S50-Ru70 2.11 A
+Ru-S2O2_DV_cis6,bare,4,OOSS,1.0,False,Xover,O31:3(CCRu); O41:3(CCRu)
+Ru-S2O2_DV_trans,H_M,5,HOOSS,1.66,False,Xover,O40:3(CCRu); O41:3(CCRu)
+Ru-S2O2_DV_trans,H_S,5,COOSS,-0.17,False,Xover,S31:4(CCHRu); O40:3(CCRu); O41:3(CCRu)
+Ru-S2O2_DV_trans,bare,4,OOSS,-0.18,False,Xover,O40:3(CCRu); O41:3(CCRu)
+Ru-S2OC_DV_COSS,H_M,5,CHOSS,1.18,False,Xover,O31:3(CCRu)
+Ru-S2OC_DV_COSS,H_S,4,COSS,1.21,False,Xover,O31:3(CCRu); S50:4(CCHRu)
+Ru-S2OC_DV_COSS,bare,6,CCCOSS,0.12,False,C4p Xover,O31:3(CCRu); C52:4p(CCCRu)
+Ru-S2OC_DV_CSOS,H_M,5,CHOSS,1.03,False,Xover,O50:3(CCRu)
+Ru-S2OC_DV_CSOS,H_S,4,CCSS,-0.26,False,Xover,S31:4(CCHRu)
+Ru-S2OC_DV_CSOS,bare,6,CCCOSS,0.01,False,Xover,O50:3(CCRu)
+Ru-S2OC_DV_CSSO,H_M,5,CHOSS,1.49,False,Xover,O40:3(CCRu)
+Ru-S2OC_DV_CSSO,H_S,5,CCOSS,-0.26,False,Xover,S31:4(CCHRu); O40:3(CCRu)
+Ru-S2OC_DV_CSSO,bare,4,COSS,-0.26,False,Xover,O40:3(CCRu)
+Ru-S2O_SV,H_M,6,CCHOSS,1.65,False,Xover,O31:3(CCRu)
+Ru-S2O_SV,H_S,5,CCOSS,1.17,False,Xover,O31:3(CCRu); S41:4(CCHRu)
+Ru-S2O_SV,bare,5,CCOSS,1.84,False,Xover,O31:3(CCRu)
+Ru-S3C_DV,H_M,5,CHSSS,1.72,False,,
+Ru-S3C_DV,H_S,6,CCCSSS,-0.3,False,Xover,S31:4(CCHRu)
+Ru-S3C_DV,bare,4,CSSS,-0.08,False,,
+Ru-S3O_DV,H_M,5,HOSSS,1.47,False,Xover,O41:3(CCRu)
+Ru-S3O_DV,H_S,6,CCOSSS,0.21,False,Xover,S31:4(CCHRu); O41:3(CCRu)
+Ru-S3O_DV,bare,5,CCSSS,-0.09,False,,
+Ru-S3_SV,H_M,4,HSSS,2.95,False,,
+Ru-S3_SV,H_S,6,CCHSSS,1.46,False,,
+Ru-S3_SV,bare,5,CCSSS,1.35,False,,
+Ru-S4_DV,H_M,5,HSSSS,1.78,False,,
+Ru-S4_DV,H_S,6,CCSSSS,0.27,False,Xover,S41:4(CCHRu)
+Ru-S4_DV,bare,4,SSSS,1.72,True,,
+Ru-SC2_SV,H_M,6,CCCCHS,1.75,False,,
+Ru-SC2_SV,H_S,5,CCCCS,1.74,False,Xover close,S41:4(CCHRu); close S41-Ru71 2.12 A
+Ru-SC2_SV,bare,5,CCCCS,1.79,False,,
+Ru-SC3_DV,H_M,7,CCCCCHS,0.89,False,,
+Ru-SC3_DV,H_S,6,CCCCCS,0.83,False,Xover,S41:4(CCHRu)
+Ru-SC3_DV,bare,6,CCCCCS,0.58,False,close,close C40-Ru70 1.88 A
+Ru-SO2C_DV_COOS,H_M,5,CHOOS,0.65,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-SO2C_DV_COOS,H_S,6,CCCOOS,-0.17,False,C4p Xover,C30:4p(CCORu); O31:3(CCRu); S40:4(CCHRu); O50:3(CCRu)
+Ru-SO2C_DV_COOS,bare,4,COOS,-0.29,False,Xover,O31:3(CCRu); O50:3(CCRu)
+Ru-SO2C_DV_COSO,H_M,5,CHOOS,0.79,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-SO2C_DV_COSO,H_S,6,CCCOOS,0.09,False,C4p Xover,O31:3(CCRu); O40:3(CCRu); S50:4(CCHRu); C52:4p(CCCRu)
+Ru-SO2C_DV_COSO,bare,4,COOS,0.48,False,Xover,O31:3(CCRu); O40:3(CCRu)
+Ru-SO2C_DV_CSOO,H_M,5,CHOOS,0.82,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-SO2C_DV_CSOO,H_S,4,CCOS,-0.78,False,Xover,S31:4(CCHRu); O40:3(CCRu)
+Ru-SO2C_DV_CSOO,bare,4,COOS,0.27,False,Xover,O40:3(CCRu); O50:3(CCRu)
+Ru-SO2_SV,H_M,5,CCHOS,1.06,False,Xover,O42:3(CCRu)
+Ru-SO2_SV,H_S,3,OOS,1.82,False,Xover,O31:3(CCRu); S41:4(CCHRu); O42:3(CCRu)
+Ru-SO2_SV,bare,5,CCOOS,1.72,False,Xover,O31:3(CCRu); O42:3(CCRu)
+Ru-SO3_DV,H_M,5,HOOOS,0.68,False,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-SO3_DV,H_S,6,CCOOOS,-0.28,False,C4p Xover,O31:3(CCRu); O40:3(CCRu); S41:4(CCHRu); O50:3(CCRu); C51:4p(CCORu)
+Ru-SO3_DV,bare,4,OOOS,0.29,False,Xover,O31:3(CCRu); O40:3(CCRu); O50:3(CCRu)
+Ru-SOC2_DV_CCOS,H_M,5,CCHOS,0.83,False,Xover,O50:3(CCRu)
+Ru-SOC2_DV_CCOS,H_S,5,CCCOS,-0.38,False,C4p Xover,C30:4p(CCCRu); S40:4(CCHRu); O50:3(CCRu)
+Ru-SOC2_DV_CCOS,bare,4,CCOS,-0.39,False,Xover,O50:3(CCRu)
+Ru-SOC2_DV_COCS,H_M,5,CCHOS,0.83,False,Xover,O31:3(CCRu)
+Ru-SOC2_DV_COCS,H_S,6,CCCCOS,0.75,False,Xover,O31:3(CCRu); S40:4(CCHRu)
+Ru-SOC2_DV_COCS,bare,6,CCCCOS,0.29,False,C4p Xover,O31:3(CCRu); C51:4p(CCCRu); C52:4p(CCCRu)
+Ru-SOC2_DV_COSC,H_M,7,CCCCHOS,0.85,False,Xover,O31:3(CCRu)
+Ru-SOC2_DV_COSC,H_S,6,CCCCOS,-0.3,False,C4p Xover,O31:3(CCRu); S50:4(CCHRu); C52:4p(CCCRu)
+Ru-SOC2_DV_COSC,bare,6,CCCCOS,-0.18,False,C4p Xover,O31:3(CCRu); C52:4p(CCCRu)
+Ru-SOC_SV,H_M,7,CCCCHOS,1.38,False,Xover,O42:3(CCRu)
+Ru-SOC_SV,H_S,5,CCCOS,1.69,False,Xover,S41:4(CCHRu); O42:3(CCRu)
+Ru-SOC_SV,bare,5,CCCOS,1.66,False,Xover,O42:3(CCRu)
+V-C3_SV,H_M,4,CCCH,1.36,False,close,close C31-V71 1.86 A
+V-C3_SV,bare,3,CCC,1.39,False,close,close C41-V71 1.85 A
+V-C4_DV,H_M,6,CCCCCH,0.72,False,close,close V70-H71 1.53 A
+V-C4_DV,bare,4,CCCC,0.76,False,,
+V-N2C2_DV_cis5,H_M,7,CCCCHNN,0.58,False,close,close V70-H71 1.53 A
+V-N2C2_DV_cis5,bare,6,CCCCNN,0.55,True,C4p Mplan6 close,C29:4p(CCNV); C30:4p(CCNV); close N40-V70 1.88 A
+V-N2C2_DV_cis6,H_M,7,CCCCHNN,0.64,False,close,close V70-H71 1.52 A
+V-N2C2_DV_cis6,bare,6,CCCCNN,0.63,False,,
+V-N2C2_DV_trans,H_M,7,CCCCHNN,0.52,False,C4p close,C29:4p(CCCV); C30:4p(CCNV); close N31-V70 1.85 A
+V-N2C2_DV_trans,bare,8,CCCCCCNN,0.54,False,C4p,C29:4p(CCCV); C30:4p(CCNV); C51:4p(CCNV); C52:4p(CCCV)
+V-N2C_SV,H_M,6,CCCHNN,1.16,False,close,close N41-V71 1.76 A
+V-N2C_SV,bare,5,CCCNN,1.18,False,close,close N42-V71 1.75 A
+V-N2O2_DV_cis5,H_M,7,CCHNNOO,0.16,False,C4p Xover close,O31:3(CCV); O40:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close V70-H71 1.50 A
+V-N2O2_DV_cis5,bare,7,CCCNNOO,0.02,True,C4p Mplan7 Xover close,C29:4p(CCOV); O31:3(CCV); O40:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N41-V70 1.84 A
+V-N2O2_DV_cis6,H_M,9,CCCCHNNOO,0.18,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close N31-V70 1.82 A
+V-N2O2_DV_cis6,bare,8,CCCCNNOO,0.03,True,C4p Mplan8 Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close N31-V70 1.81 A
+V-N2O2_DV_trans,H_M,9,CCCCHNNOO,0.16,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close V70-H71 1.50 A
+V-N2O2_DV_trans,bare,8,CCCCNNOO,-0.01,True,C4p Mplan8 Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close N40-V70 1.90 A
+V-N2OC_DV_CNNO,H_M,7,CCCHNNO,0.22,False,C4p Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close C41-V70 1.84 A
+V-N2OC_DV_CNNO,bare,6,CCCNNO,0.01,True,C4p Mplan6 Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close C41-V70 1.84 A
+V-N2OC_DV_CONN,H_M,7,CCCHNNO,0.24,False,C4p Xover close,O31:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.74 A
+V-N2OC_DV_CONN,bare,6,CCCNNO,0.14,True,C4p Mplan6 Xover close,O31:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.75 A
+V-N2OC_DV_NONC,H_M,7,CCCHNNO,0.29,False,C4p Xover close,O31:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.74 A
+V-N2OC_DV_NONC,bare,6,CCCNNO,0.11,True,C4p Mplan6 Xover close,O31:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.74 A
+V-N2O_SV,H_M,8,CCCCHNNO,1.08,False,Xover close,O31:3(CCV); close N42-V71 1.78 A
+V-N2O_SV,bare,9,CCCCCCNNO,0.99,False,Xover close,O31:3(CCV); close O31-V71 1.70 A
+V-N2S2_DV_cis5,H_M,7,CCHNNSS,0.87,False,close,close N50-V70 1.82 A
+V-N2S2_DV_cis5,H_S,6,CCNNSS,0.72,False,Xover close,S31:4(CCHV); close N41-V70 1.80 A
+V-N2S2_DV_cis5,bare,6,CCNNSS,0.69,False,close,close N50-V70 1.80 A
+V-N2S2_DV_cis6,H_M,7,CCHNNSS,0.96,False,close,close N31-V70 1.80 A
+V-N2S2_DV_cis6,H_S,6,CCNNSS,0.72,False,C4p Xover close,C30:4p(CCNV); S50:4(CCHV); C52:4p(CCNV); close N41-V70 1.78 A
+V-N2S2_DV_cis6,bare,6,CCNNSS,0.66,False,C4p close,C30:4p(CCNV); C52:4p(CCNV); close N41-V70 1.78 A
+V-N2S2_DV_trans,H_M,7,CCHNNSS,0.71,False,C4p close,C29:4p(CCNV); C52:4p(CCNV); close V70-H71 1.50 A
+V-N2S2_DV_trans,H_S,6,CCNNSS,0.11,False,C4p Xover close,S31:4(CCHV); C52:4p(CCNV); close S31-V70 2.17 A
+V-N2S2_DV_trans,bare,8,CCCCNNSS,0.06,False,C4p,C29:4p(CCNV); C52:4p(CCNV)
+V-N2SC_DV_CNNS,H_M,8,CCCCHNNS,0.5,False,C4p close,C30:4p(CCNV); C52:4p(CCCV); close N31-V70 1.78 A
+V-N2SC_DV_CNNS,H_S,7,CCCCNNS,-0.22,False,C4p Xover close,C30:4p(CCNV); S40:4(CCHV); C52:4p(CCCV); close N31-V70 1.84 A
+V-N2SC_DV_CNNS,bare,7,CCCCNNS,-0.22,False,C4p close,C30:4p(CCNV); C52:4p(CCCV); close N31-V70 1.85 A
+V-N2SC_DV_CNSN,H_M,7,CCCHNNS,0.69,False,close,close N31-V70 1.75 A
+V-N2SC_DV_CNSN,H_S,6,CCCNNS,0.55,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCNV); S50:4(CCHV); close N31-V70 1.75 A
+V-N2SC_DV_CNSN,bare,6,CCCNNS,0.51,False,C4p close,C29:4p(CCNV); C30:4p(CCNV); close N31-V70 1.74 A
+V-N2SC_DV_CSNN,H_M,7,CCCHNNS,0.55,False,C4p close,C52:4p(CCCV); close N50-V70 1.75 A
+V-N2SC_DV_CSNN,H_S,6,CCCNNS,0.48,False,C4p Xover close,S31:4(CCHV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.75 A
+V-N2SC_DV_CSNN,bare,6,CCCNNS,0.4,False,C4p close,C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.75 A
+V-N2SO_DV_NNOS,H_M,7,CCHNNOS,0.57,False,C4p Xover close,C30:4p(CCNV); O50:3(CCV); close N31-V70 1.78 A
+V-N2SO_DV_NNOS,H_S,6,CCNNOS,0.33,False,C4p Xover close,C30:4p(CCNV); S40:4(CCHV); O50:3(CCV); C52:4p(CCNV); close N31-V70 1.78 A
+V-N2SO_DV_NNOS,bare,7,CCCNNOS,0.1,False,C4p Xover close,C30:4p(CCNV); O50:3(CCV); C52:4p(CCNV); close N31-V70 1.77 A
+V-N2SO_DV_NSNO,H_M,7,CCHNNOS,0.52,False,C4p Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.78 A
+V-N2SO_DV_NSNO,H_S,6,CCNNOS,0.36,False,C4p Xover close,S31:4(CCHV); O40:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.78 A
+V-N2SO_DV_NSNO,bare,6,CCNNOS,0.23,False,C4p Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.78 A
+V-N2SO_DV_NSON,H_M,7,CCHNNOS,0.49,False,C4p Xover close,O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close O50-V70 1.78 A
+V-N2SO_DV_NSON,H_S,6,CCNNOS,0.3,False,C4p Xover close,S31:4(CCHV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close O50-V70 1.74 A
+V-N2SO_DV_NSON,bare,6,CCNNOS,0.23,False,C4p Xover close,O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close O50-V70 1.74 A
+V-N2S_SV,H_M,7,CCCHNNS,1.39,False,close,close N41-V71 1.81 A
+V-N2S_SV,H_S,6,CCCNNS,1.37,False,Xover close,S31:4(CCHV); close N42-V71 1.78 A
+V-N2S_SV,bare,6,CCCNNS,1.37,False,close,close N41-V71 1.77 A
+V-N3C_DV,H_M,7,CCCHNNN,0.29,False,C4p close,C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.80 A
+V-N3C_DV,bare,6,CCCNNN,0.34,True,C4p Mplan6 close,C29:4p(CCNV); C30:4p(CCNV); close N31-V70 1.82 A
+V-N3O_DV,H_M,8,CCCHNNNO,0.17,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCNV); O41:3(CCV); C51:4p(CCNV); close N40-V70 1.80 A
+V-N3O_DV,bare,7,CCCNNNO,-0.01,True,C4p Mplan7 Xover close,C29:4p(CCNV); C30:4p(CCNV); O41:3(CCV); C51:4p(CCNV); close N40-V70 1.79 A
+V-N3S_DV,H_M,7,CCHNNNS,0.49,False,C4p close,C29:4p(CCNV); C30:4p(CCNV); close N40-V70 1.76 A
+V-N3S_DV,H_S,6,CCNNNS,0.32,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCNV); S41:4(CCHV); close N40-V70 1.76 A
+V-N3S_DV,bare,6,CCNNNS,0.13,False,C4p close,C29:4p(CCNV); C30:4p(CCNV); close N40-V70 1.76 A
+V-N3_SV,H_M,10,CCCCCCHNNN,1.08,False,close,close N31-V71 1.76 A
+V-N3_SV,bare,9,CCCCCCNNN,1.03,False,close,close N31-V71 1.75 A
+V-N4_DV,H_M,9,CCCCHNNNN,0.16,False,C4p close,C29:4p(CCNV); C30:4p(CCNV); C51:4p(CCNV); C52:4p(CCNV); close V70-H71 1.50 A
+V-N4_DV,bare,8,CCCCNNNN,-0.01,True,C4p Mplan8 close,C29:4p(CCNV); C30:4p(CCNV); C51:4p(CCNV); C52:4p(CCNV); close N50-V70 1.89 A
+V-NC2_SV,H_M,6,CCCCHN,1.26,False,close,close N41-V71 1.77 A
+V-NC2_SV,bare,5,CCCCN,1.28,False,close,close N41-V71 1.75 A
+V-NC3_DV,H_M,7,CCCCCHN,0.68,False,close,close V70-H71 1.53 A
+V-NC3_DV,bare,6,CCCCCN,0.7,False,,
+V-NO2C_DV_CNOO,H_M,7,CCCHNOO,0.29,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); O50:3(CCV); close N31-V70 1.75 A
+V-NO2C_DV_CNOO,bare,6,CCCNOO,0.03,True,C4p Mplan6 Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); O50:3(CCV); close N31-V70 1.75 A
+V-NO2C_DV_COON,H_M,7,CCCHNOO,0.28,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.72 A
+V-NO2C_DV_COON,bare,6,CCCNOO,0.04,True,C4p Mplan6 Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.71 A
+V-NO2C_DV_ONOC,H_M,7,CCCHNOO,0.22,False,C4p Xover close,C29:4p(CCCV); C30:4p(CCNV); O41:3(CCV); O50:3(CCV); close N31-V70 1.79 A
+V-NO2C_DV_ONOC,bare,6,CCCNOO,0.02,True,C4p Mplan6 Xover close,C29:4p(CCCV); C30:4p(CCNV); O41:3(CCV); O50:3(CCV); close N31-V70 1.78 A
+V-NO2_SV,H_M,6,CCHNOO,1.12,False,Xover close,O31:3(CCV); O42:3(CCV); close N41-V71 1.82 A
+V-NO2_SV,bare,10,CCCCCCCNOO,0.29,True,C4p Mplan10 Xover close,C30:4p(CCOV); O31:3(CCV); C32:4p(CCOV); C33:4p(CCCV); C40:4p(CCNV); O42:3(CCV); C43:4p(CCOV); C51:4p(CCNV); C53:4p(CCOV); close O31-V71 1.60 A
+V-NO3_DV,H_M,9,CCCCHNOOO,0.18,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close V70-H71 1.50 A
+V-NO3_DV,bare,8,CCCCNOOO,-0.01,True,C4p Mplan8 Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close N41-V70 1.84 A
+V-NOC2_DV_CCNO,H_M,7,CCCCHNO,0.72,False,Xover close,O40:3(CCV); close C41-V70 1.88 A
+V-NOC2_DV_CCNO,bare,6,CCCCNO,0.54,False,C4p Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close C41-V70 1.85 A
+V-NOC2_DV_CNCO,H_M,7,CCCCHNO,0.72,False,Xover close,O40:3(CCV); close V70-H71 1.51 A
+V-NOC2_DV_CNCO,bare,7,CCCCCNO,0.62,False,C4p Xover close,C30:4p(CCNV); O40:3(CCV); close C41-V70 1.87 A
+V-NOC2_DV_CNOC,H_M,7,CCCCHNO,0.49,False,C4p Xover close,C29:4p(CCCV); C30:4p(CCNV); O50:3(CCV); close N31-V70 1.76 A
+V-NOC2_DV_CNOC,bare,6,CCCCNO,0.53,False,C4p Xover close,C29:4p(CCCV); C30:4p(CCNV); O50:3(CCV); close N31-V70 1.77 A
+V-NOC_SV,H_M,7,CCCCHNO,1.15,False,Xover close,O42:3(CCV); close N41-V71 1.77 A
+V-NOC_SV,bare,6,CCCCNO,1.14,False,Xover close,O42:3(CCV); close O42-V71 1.71 A
+V-NS2C_DV_CNSS,H_M,6,CCHNSS,1.22,False,close,close N31-V70 1.78 A
+V-NS2C_DV_CNSS,H_S,7,CCCCNSS,-0.28,False,C4p Xover close,C30:4p(CCNV); S50:4(CCHV); C52:4p(CCCV); close N31-V70 1.80 A
+V-NS2C_DV_CNSS,bare,6,CCCNSS,0.15,False,C4p close,C30:4p(CCNV); close N31-V70 1.77 A
+V-NS2C_DV_CSNS,H_M,7,CCCHNSS,0.96,False,close,close N50-V70 1.82 A
+V-NS2C_DV_CSNS,H_S,6,CCCNSS,0.85,False,Xover close,S31:4(CCHV); close N50-V70 1.80 A
+V-NS2C_DV_CSNS,bare,6,CCCNSS,0.01,False,C4p close,C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.85 A
+V-NS2C_DV_SNCS,H_M,5,CHNSS,1.43,False,close,close V70-H71 1.51 A
+V-NS2C_DV_SNCS,H_S,6,CCCNSS,-0.35,False,C4p Xover,C30:4p(CCNV); S41:4(CCHV)
+V-NS2C_DV_SNCS,bare,6,CCCNSS,-0.07,False,C4p close,C51:4p(CCCV); close C50-V70 1.95 A
+V-NS2O_DV_NOSS,H_M,6,CHNOSS,0.91,False,Xover close,O31:3(CCV); close V70-H71 1.50 A
+V-NS2O_DV_NOSS,H_S,6,CCNOSS,0.7,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); S50:4(CCHV); C52:4p(CCNV); close N41-V70 1.82 A
+V-NS2O_DV_NOSS,bare,6,CCNOSS,0.64,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); C52:4p(CCNV); close O31-V70 1.73 A
+V-NS2O_DV_SNOS,H_M,7,CCHNOSS,1.16,False,Xover close,O50:3(CCV); close N31-V70 1.76 A
+V-NS2O_DV_SNOS,H_S,6,CCNOSS,0.05,False,C4p Xover close,C30:4p(CCNV); S41:4(CCHV); O50:3(CCV); close S41-V70 2.13 A
+V-NS2O_DV_SNOS,bare,7,CCCNOSS,0.05,False,C4p Xover close,C30:4p(CCNV); O50:3(CCV); close N31-V70 1.83 A
+V-NS2O_DV_SNSO,H_M,7,CCHNOSS,0.98,False,Xover close,O40:3(CCV); close N31-V70 1.82 A
+V-NS2O_DV_SNSO,H_S,6,CCNOSS,0.71,False,Xover close,O40:3(CCV); S41:4(CCHV); close N31-V70 1.81 A
+V-NS2O_DV_SNSO,bare,6,CCNOSS,0.67,False,Xover close,O40:3(CCV); close N31-V70 1.80 A
+V-NS2_SV,H_M,8,CCCCHNSS,1.04,False,close,close N41-V71 1.82 A
+V-NS2_SV,H_S,5,CCNSS,1.96,False,Xover close,S42:4(CCHV); close N41-V71 1.77 A
+V-NS2_SV,bare,5,CCNSS,1.97,False,close,close N41-V71 1.75 A
+V-NS3_DV,H_M,7,CCHNSSS,1.28,False,close,close N41-V70 1.77 A
+V-NS3_DV,H_S,6,CCNSSS,1.01,False,Xover close,S31:4(CCHV); close N41-V70 1.76 A
+V-NS3_DV,bare,6,CCNSSS,0.34,False,C4p close,C52:4p(CCNV); close N41-V70 1.86 A
+V-NSC2_DV_CCNS,H_M,7,CCCCHNS,0.85,False,close,close C41-V70 1.84 A
+V-NSC2_DV_CCNS,H_S,7,CCCCCNS,-0.6,False,C4p Xover close,S40:4(CCHV); C51:4p(CCNV); C52:4p(CCCV); close C41-V70 1.89 A
+V-NSC2_DV_CCNS,bare,6,CCCCNS,-0.43,False,C4p close,C30:4p(CCCV); close C31-V70 1.91 A
+V-NSC2_DV_CNCS,H_M,7,CCCCHNS,0.8,False,close,close C41-V70 1.86 A
+V-NSC2_DV_CNCS,H_S,5,CCCNS,-0.57,False,Xover close,S40:4(CCHV); close C41-V70 1.90 A
+V-NSC2_DV_CNCS,bare,6,CCCCNS,-0.5,False,,
+V-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.73,False,close,close N31-V70 1.75 A
+V-NSC2_DV_CNSC,H_S,6,CCCCNS,0.69,False,Xover close,S50:4(CCHV); close N31-V70 1.76 A
+V-NSC2_DV_CNSC,bare,6,CCCCNS,-0.47,False,C4p close,C29:4p(CCCV); C30:4p(CCNV); close N31-V70 1.79 A
+V-NSC_SV,H_M,6,CCCHNS,1.61,False,close,close N41-V71 1.79 A
+V-NSC_SV,H_S,6,CCCCNS,1.5,False,Xover close,S42:4(CCHV); close N41-V71 1.76 A
+V-NSC_SV,bare,5,CCCNS,1.52,False,close,close N41-V71 1.76 A
+V-NSO2_DV_NSOO,H_M,7,CCHNOOS,0.56,False,C4p Xover close,O40:3(CCV); O50:3(CCV); C52:4p(CCNV); close V70-H71 1.51 A
+V-NSO2_DV_NSOO,H_S,6,CCNOOS,0.36,False,C4p Xover close,S31:4(CCHV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close O50-V70 1.79 A
+V-NSO2_DV_NSOO,bare,6,CCNOOS,0.27,False,C4p Xover close,O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCNV); close O50-V70 1.76 A
+V-NSO2_DV_ONOS,H_M,7,CCHNOOS,0.55,False,C4p Xover close,C30:4p(CCNV); O41:3(CCV); O50:3(CCV); close N31-V70 1.81 A
+V-NSO2_DV_ONOS,H_S,7,CCCNOOS,0.33,False,C4p Xover close,C30:4p(CCNV); S40:4(CCHV); O41:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCOV); close N31-V70 1.80 A
+V-NSO2_DV_ONOS,bare,7,CCCNOOS,0.2,False,C4p Xover close,C30:4p(CCNV); O41:3(CCV); O50:3(CCV); C52:4p(CCOV); close N31-V70 1.79 A
+V-NSO2_DV_ONSO,H_M,7,CCHNOOS,0.51,False,C4p Xover close,C30:4p(CCNV); O40:3(CCV); O41:3(CCV); C52:4p(CCOV); close V70-H71 1.50 A
+V-NSO2_DV_ONSO,H_S,7,CCCNOOS,0.29,False,C4p Xover close,C30:4p(CCNV); O40:3(CCV); O41:3(CCV); S50:4(CCHV); C52:4p(CCOV); close O41-V70 1.76 A
+V-NSO2_DV_ONSO,bare,7,CCCNOOS,0.14,False,C4p Xover close,C30:4p(CCNV); O40:3(CCV); O41:3(CCV); C52:4p(CCOV); close O41-V70 1.75 A
+V-NSOC_DV_CNOS,H_M,7,CCCHNOS,0.62,False,C4p Xover close,C30:4p(CCNV); O50:3(CCV); close N31-V70 1.74 A
+V-NSOC_DV_CNOS,H_S,6,CCCNOS,-0.24,False,C4p Xover close,C30:4p(CCNV); S40:4(CCHV); O50:3(CCV); close N31-V70 1.78 A
+V-NSOC_DV_CNOS,bare,6,CCCNOS,-0.28,False,C4p Xover close,C30:4p(CCNV); O50:3(CCV); close N31-V70 1.77 A
+V-NSOC_DV_CNSO,H_M,6,CCHNOS,0.97,False,Xover close,O40:3(CCV); close N31-V70 1.77 A
+V-NSOC_DV_CNSO,H_S,6,CCCNOS,0.58,True,C4p Mplan6 Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); S50:4(CCHV); close N31-V70 1.75 A
+V-NSOC_DV_CNSO,bare,6,CCCNOS,0.22,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCNV); O40:3(CCV); close N31-V70 1.73 A
+V-NSOC_DV_CONS,H_M,7,CCCHNOS,0.62,False,Xover close,O31:3(CCV); close C41-V70 1.85 A
+V-NSOC_DV_CONS,H_S,8,CCCCCNOS,-0.13,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); S40:4(CCHV); C51:4p(CCNV); C52:4p(CCCV); close C41-V70 1.91 A
+V-NSOC_DV_CONS,bare,7,CCCCNOS,-0.19,False,C4p Xover close,O31:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.86 A
+V-NSOC_DV_COSN,H_M,7,CCCHNOS,0.65,False,Xover close,O31:3(CCV); close O31-V70 1.73 A
+V-NSOC_DV_COSN,H_S,6,CCCNOS,0.45,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); S50:4(CCHV); close O31-V70 1.72 A
+V-NSOC_DV_COSN,bare,6,CCCNOS,0.37,False,C4p Xover close,C29:4p(CCNV); C30:4p(CCOV); O31:3(CCV); close O31-V70 1.70 A
+V-NSOC_DV_CSNO,H_M,7,CCCHNOS,0.58,False,C4p Xover close,O40:3(CCV); C52:4p(CCCV); close N50-V70 1.77 A
+V-NSOC_DV_CSNO,H_S,6,CCCNOS,0.47,False,C4p Xover close,S31:4(CCHV); O40:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.77 A
+V-NSOC_DV_CSNO,bare,6,CCCNOS,0.38,False,C4p Xover close,O40:3(CCV); C51:4p(CCNV); C52:4p(CCCV); close N50-V70 1.76 A
+V-NSOC_DV_CSON,H_M,7,CCCHNOS,0.52,False,C4p Xover close,O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.73 A
+V-NSOC_DV_CSON,H_S,6,CCCNOS,0.41,False,C4p Xover close,S31:4(CCHV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.73 A
+V-NSOC_DV_CSON,bare,6,CCCNOS,0.35,False,C4p Xover close,O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.71 A
+V-NSO_SV,H_M,7,CCCHNOS,1.32,False,Xover close,O31:3(CCV); close N41-V71 1.82 A
+V-NSO_SV,H_S,6,CCCNOS,1.17,False,Xover close,O31:3(CCV); S42:4(CCHV); close N41-V71 1.79 A
+V-NSO_SV,bare,7,CCCCNOS,1.1,False,Xover close,O31:3(CCV); close N41-V71 1.77 A
+V-O2C2_DV_cis5,H_M,7,CCCCHOO,0.37,False,C4p Xover close,O31:3(CCV); O40:3(CCV); C51:4p(CCCV); C52:4p(CCCV); close C50-V70 1.86 A
+V-O2C2_DV_cis5,bare,6,CCCCOO,0.29,True,C4p Mplan6 Xover close,O31:3(CCV); O40:3(CCV); C51:4p(CCCV); C52:4p(CCCV); close C50-V70 1.86 A
+V-O2C2_DV_cis6,H_M,7,CCCCHOO,0.87,False,Xover close,O40:3(CCV); O50:3(CCV); close V70-H71 1.50 A
+V-O2C2_DV_cis6,bare,6,CCCCOO,0.71,False,Xover close,O40:3(CCV); O50:3(CCV); close C41-V70 1.87 A
+V-O2C2_DV_trans,H_M,7,CCCCHOO,0.39,False,C4p Xover close,C29:4p(CCCV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.71 A
+V-O2C2_DV_trans,bare,6,CCCCOO,0.41,True,C4p Mplan6 Xover close,C29:4p(CCCV); C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.74 A
+V-O2C_SV,H_M,6,CCCHOO,1.17,False,Xover close,O41:3(CCV); O42:3(CCV); close O41-V71 1.76 A
+V-O2C_SV,bare,7,CCCCCOO,1.13,False,Xover close,O41:3(CCV); O42:3(CCV); close O42-V71 1.73 A
+V-O3C_DV,H_M,8,CCCCHOOO,0.25,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); C52:4p(CCCV); close V70-H71 1.50 A
+V-O3C_DV,bare,6,CCCOOO,0.03,True,C4p Mplan6 Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); close O31-V70 1.72 A
+V-O3_SV,H_M,4,HOOO,1.3,False,Xover close,O31:3(CCV); O41:3(CCV); O42:3(CCV); close V71-H72 1.52 A
+V-O3_SV,bare,9,CCCCCCOOO,0.13,True,C4p Mplan9 Xover close,C30:4p(CCOV); O31:3(CCV); C32:4p(CCOV); C40:4p(CCOV); O41:3(CCV); O42:3(CCV); C43:4p(CCOV); C51:4p(CCOV); C53:4p(CCOV); close O31-V71 1.62 A
+V-O4_DV,H_M,9,CCCCHOOOO,0.2,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O41:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCOV); close V70-H71 1.50 A
+V-O4_DV,bare,8,CCCCOOOO,0.03,True,C4p Mplan8 Xover,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); O41:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCOV)
+V-OC2_SV,H_M,6,CCCCHO,1.24,False,Xover close,O41:3(CCV); close O41-V71 1.73 A
+V-OC2_SV,bare,5,CCCCO,1.27,False,Xover close,O41:3(CCV); close O41-V71 1.71 A
+V-OC3_DV,H_M,6,CCCCHO,0.75,False,Xover close,O41:3(CCV); close V70-H71 1.51 A
+V-OC3_DV,bare,6,CCCCCO,0.74,False,Xover close,O41:3(CCV); close C40-V70 1.89 A
+V-S2C2_DV_cis5,H_M,7,CCCCHSS,1.09,False,close,close C50-V70 1.89 A
+V-S2C2_DV_cis5,H_S,4,CCSS,-0.27,False,Xover close,S31:4(CCHV); close C50-V70 1.94 A
+V-S2C2_DV_cis5,bare,4,CCSS,-0.21,False,,
+V-S2C2_DV_cis6,H_M,5,CCHSS,1.43,False,close,close V70-H71 1.50 A
+V-S2C2_DV_cis6,H_S,6,CCCCSS,-0.34,False,C4p Xover close,C30:4p(CCCV); S50:4(CCHV); C52:4p(CCCV); close C41-V70 1.89 A
+V-S2C2_DV_cis6,bare,6,CCCCSS,-0.07,False,C4p close,C30:4p(CCCV); C52:4p(CCCV); close C31-V70 1.92 A
+V-S2C2_DV_trans,H_M,7,CCCCHSS,0.86,False,C4p close,C29:4p(CCCV); close V70-H71 1.50 A
+V-S2C2_DV_trans,H_S,6,CCCCSS,-0.38,False,C4p Xover,C29:4p(CCCV); S31:4(CCHV)
+V-S2C2_DV_trans,bare,6,CCCCSS,-0.21,False,C4p,C29:4p(CCCV)
+V-S2C_SV,H_M,8,CCCCCHSS,1.11,False,close,close V71-H72 1.52 A
+V-S2C_SV,H_S,3,CSS,2.22,False,Xover close,S41:4(CCHV); close S41-V71 2.10 A
+V-S2C_SV,bare,3,CSS,2.22,False,close,close C31-V71 1.86 A
+V-S2O2_DV_cis5,H_M,7,CCHOOSS,1.05,False,Xover close,O41:3(CCV); O50:3(CCV); close V70-H71 1.51 A
+V-S2O2_DV_cis5,H_S,6,CCOOSS,0.75,False,Xover close,S31:4(CCHV); O41:3(CCV); O50:3(CCV); close S31-V70 2.14 A
+V-S2O2_DV_cis5,bare,6,CCOOSS,0.68,False,Xover close,O41:3(CCV); O50:3(CCV); close O41-V70 1.83 A
+V-S2O2_DV_cis6,H_M,6,CHOOSS,0.92,False,Xover close,O31:3(CCV); O41:3(CCV); close V70-H71 1.50 A
+V-S2O2_DV_cis6,H_S,6,CCOOSS,0.7,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); O41:3(CCV); S50:4(CCHV); close O41-V70 1.81 A
+V-S2O2_DV_cis6,bare,6,CCOOSS,0.65,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); O41:3(CCV); C52:4p(CCOV); close O31-V70 1.81 A
+V-S2O2_DV_trans,H_M,5,HOOSS,0.84,False,Xover close,O40:3(CCV); O41:3(CCV); close V70-H71 1.50 A
+V-S2O2_DV_trans,H_S,7,CCCOOSS,0.07,False,C4p Xover close,C29:4p(CCOV); S31:4(CCHV); O40:3(CCV); O41:3(CCV); C52:4p(CCOV); close S31-V70 2.13 A
+V-S2O2_DV_trans,bare,8,CCCCOOSS,0.03,False,C4p Xover,C29:4p(CCOV); O40:3(CCV); O41:3(CCV); C52:4p(CCOV)
+V-S2OC_DV_COSS,H_M,6,CCHOSS,0.99,False,Xover close,O31:3(CCV); close O31-V70 1.71 A
+V-S2OC_DV_COSS,H_S,6,CCCOSS,0.58,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); S50:4(CCHV); close O31-V70 1.68 A
+V-S2OC_DV_COSS,bare,6,CCCOSS,0.55,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); close O31-V70 1.68 A
+V-S2OC_DV_CSOS,H_M,7,CCCHOSS,1.01,False,Xover close,O50:3(CCV); close C41-V70 1.88 A
+V-S2OC_DV_CSOS,H_S,6,CCCOSS,0.78,False,Xover close,S31:4(CCHV); O50:3(CCV); close C41-V70 1.87 A
+V-S2OC_DV_CSOS,bare,6,CCCOSS,0.75,False,Xover close,O50:3(CCV); close C41-V70 1.86 A
+V-S2OC_DV_CSSO,H_M,4,CHSS,1.78,False,close,close S31-V70 2.11 A
+V-S2OC_DV_CSSO,H_S,6,CCCOSS,-0.11,False,C4p Xover close,S31:4(CCHV); O40:3(CCV); C52:4p(CCCV); close S31-V70 2.14 A
+V-S2OC_DV_CSSO,bare,6,CCCOSS,-0.19,False,C4p Xover close,O40:3(CCV); C52:4p(CCCV); close C41-V70 1.88 A
+V-S2O_SV,H_M,6,CCHOSS,1.73,False,Xover close,O31:3(CCV); close V71-H72 1.52 A
+V-S2O_SV,H_S,5,CCOSS,1.57,False,Xover close,O31:3(CCV); S41:4(CCHV); close S41-V71 2.15 A
+V-S2O_SV,bare,5,CCOSS,1.57,False,Xover,O31:3(CCV)
+V-S3C_DV,H_M,5,CHSSS,1.85,False,close,close V70-H71 1.51 A
+V-S3C_DV,H_S,6,CCCSSS,0.07,False,Xover,S31:4(CCHV)
+V-S3C_DV,bare,6,CCCSSS,0.16,False,close,close C41-V70 1.94 A
+V-S3O_DV,H_M,7,CCHOSSS,1.3,False,Xover close,O41:3(CCV); close V70-H71 1.50 A
+V-S3O_DV,H_S,6,CCOSSS,0.51,False,Xover close,S31:4(CCHV); O41:3(CCV); close S31-V70 2.15 A
+V-S3O_DV,bare,6,CCOSSS,0.3,False,Xover,O41:3(CCV)
+V-S3_SV,H_M,6,CCHSSS,1.52,False,close,close V71-H72 1.52 A
+V-S3_SV,H_S,5,CCSSS,1.36,False,Xover,S41:4(CCHV)
+V-S3_SV,bare,5,CCSSS,1.39,False,,
+V-S4_DV,H_M,5,HSSSS,2.12,False,close,close V70-H71 1.51 A
+V-S4_DV,H_S,6,CCSSSS,0.57,False,Xover close,S41:4(CCHV); close S41-V70 2.16 A
+V-S4_DV,bare,4,SSSS,0.58,False,,
+V-SC2_SV,H_M,7,CCCCCHS,1.6,False,close,close C31-V71 1.87 A
+V-SC2_SV,H_S,5,CCCCS,1.65,False,Xover close,S41:4(CCHV); close C42-V71 1.86 A
+V-SC2_SV,bare,5,CCCCS,1.68,False,close,close C42-V71 1.86 A
+V-SC3_DV,H_M,7,CCCCCHS,0.87,False,close,close C40-V70 1.86 A
+V-SC3_DV,H_S,5,CCCCS,-0.71,False,Xover close,S41:4(CCHV); close C40-V70 1.89 A
+V-SC3_DV,bare,5,CCCCS,-0.61,False,C4p close,C29:4p(CCCV); close C40-V70 1.94 A
+V-SO2C_DV_COOS,H_M,7,CCCHOOS,0.5,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.70 A
+V-SO2C_DV_COOS,H_S,7,CCCCOOS,-0.13,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); S40:4(CCHV); O50:3(CCV); C52:4p(CCCV); close O31-V70 1.80 A
+V-SO2C_DV_COOS,bare,6,CCCOOS,-0.2,False,C4p Xover close,C30:4p(CCOV); O31:3(CCV); O50:3(CCV); close O31-V70 1.78 A
+V-SO2C_DV_COSO,H_M,7,CCCHOOS,0.95,False,Xover close,O31:3(CCV); O40:3(CCV); close O31-V70 1.76 A
+V-SO2C_DV_COSO,H_S,6,CCCOOS,0.44,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); S50:4(CCHV); close O31-V70 1.71 A
+V-SO2C_DV_COSO,bare,6,CCCOOS,0.32,False,C4p Xover close,C29:4p(CCOV); C30:4p(CCOV); O31:3(CCV); O40:3(CCV); close O31-V70 1.69 A
+V-SO2C_DV_CSOO,H_M,7,CCCHOOS,0.56,False,C4p Xover close,O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.75 A
+V-SO2C_DV_CSOO,H_S,6,CCCOOS,0.45,True,C4p Mplan6 Xover close,S31:4(CCHV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.77 A
+V-SO2C_DV_CSOO,bare,6,CCCOOS,0.36,False,C4p Xover close,O40:3(CCV); O50:3(CCV); C51:4p(CCOV); C52:4p(CCCV); close O50-V70 1.74 A
+V-SO2_SV,H_M,7,CCCHOOS,1.36,False,Xover close,O31:3(CCV); O42:3(CCV); close V71-H72 1.52 A
+V-SO2_SV,H_S,6,CCCOOS,1.18,False,Xover close,O31:3(CCV); S41:4(CCHV); O42:3(CCV); close S41-V71 2.12 A
+V-SO2_SV,bare,6,CCCOOS,1.14,False,Xover,O31:3(CCV); O42:3(CCV)
+V-SO3_DV,H_M,7,CCHOOOS,0.52,False,C4p Xover close,C29:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); close V70-H71 1.50 A
+V-SO3_DV,H_S,7,CCCOOOS,0.27,False,C4p Xover close,C29:4p(CCOV); O31:3(CCV); O40:3(CCV); S41:4(CCHV); O50:3(CCV); C51:4p(CCOV); close O50-V70 1.79 A
+V-SO3_DV,bare,7,CCCOOOS,0.17,False,C4p Xover close,C29:4p(CCOV); O31:3(CCV); O40:3(CCV); O50:3(CCV); C51:4p(CCOV); close O50-V70 1.80 A
+V-SOC2_DV_CCOS,H_M,6,CCCHOS,1.19,False,Xover close,O50:3(CCV); close C41-V70 1.86 A
+V-SOC2_DV_CCOS,H_S,6,CCCCOS,-0.59,False,C4p Xover close,S40:4(CCHV); O50:3(CCV); C52:4p(CCCV); close C31-V70 1.87 A
+V-SOC2_DV_CCOS,bare,6,CCCCOS,-0.49,False,Xover close,O50:3(CCV); close C31-V70 1.85 A
+V-SOC2_DV_COSC,H_M,7,CCCCHOS,0.65,False,Xover close,O31:3(CCV); close O31-V70 1.72 A
+V-SOC2_DV_COSC,H_S,6,CCCCOS,0.61,False,Xover close,O31:3(CCV); S50:4(CCHV); close O31-V70 1.74 A
+V-SOC2_DV_COSC,bare,6,CCCCOS,0.6,False,Xover close,O31:3(CCV); close O31-V70 1.73 A
+V-SOC2_DV_CSCO,H_M,7,CCCCHOS,0.86,False,Xover close,O40:3(CCV); close C50-V70 1.86 A
+V-SOC2_DV_CSCO,H_S,6,CCCCOS,-0.52,False,Xover close,S31:4(CCHV); O40:3(CCV); close C50-V70 1.93 A
+V-SOC2_DV_CSCO,bare,6,CCCCOS,-0.46,False,C4p Xover close,O40:3(CCV); C51:4p(CCCV); C52:4p(CCCV); close C41-V70 1.92 A
+V-SOC_SV,H_M,7,CCCCHOS,1.4,False,Xover close,O42:3(CCV); close C31-V71 1.89 A
+V-SOC_SV,H_S,7,CCCCCOS,1.22,False,Xover close,S41:4(CCHV); O42:3(CCV); close C31-V71 1.86 A
+V-SOC_SV,bare,7,CCCCCOS,1.22,False,Xover close,O42:3(CCV); close C31-V71 1.86 A
+W-C3_SV,H_M,4,CCCH,1.68,False,close,close C41-W71 2.00 A
+W-C3_SV,bare,3,CCC,1.79,False,close,close C42-W71 2.02 A
+W-C4_DV,H_M,7,CCCCCCH,0.91,False,,
+W-C4_DV,bare,6,CCCCCC,0.99,False,,
+W-N2C2_DV_cis5,H_M,7,CCCCHNN,0.83,False,,
+W-N2C2_DV_cis5,bare,6,CCCCNN,0.6,False,close,close N40-W70 1.96 A
+W-N2C2_DV_cis6,H_M,7,CCCCHNN,0.76,False,,
+W-N2C2_DV_cis6,bare,6,CCCCNN,0.57,False,close,close N50-W70 1.96 A
+W-N2C2_DV_trans,H_M,9,CCCCCCHNN,0.78,False,,
+W-N2C2_DV_trans,bare,6,CCCCNN,0.53,False,C4p close,C51:4p(CCNW); close N50-W70 1.94 A
+W-N2C_SV,H_M,6,CCCHNN,1.55,False,close,close N42-W71 1.94 A
+W-N2C_SV,bare,3,CNN,1.64,False,close,close C31-W71 2.00 A
+W-N2O2_DV_cis5,H_M,9,CCCCHNNOO,0.27,False,C4p Xover close,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); C51:4p(CCNW); C52:4p(CCNW); close W70-H71 1.61 A
+W-N2O2_DV_cis5,bare,8,CCCCNNOO,-0.0,True,C4p Mplan8 Xover close,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); C51:4p(CCNW); C52:4p(CCNW); close N50-W70 1.95 A
+W-N2O2_DV_cis6,H_M,9,CCCCHNNOO,0.28,False,C4p Xover close,C29:4p(CCOW); C30:4p(CCNW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close W70-H71 1.61 A
+W-N2O2_DV_cis6,bare,8,CCCCNNOO,-0.0,True,C4p Mplan8 Xover close,C29:4p(CCOW); C30:4p(CCNW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close N41-W70 1.94 A
+W-N2O2_DV_trans,H_M,9,CCCCHNNOO,0.31,False,C4p Xover close,C29:4p(CCNW); C30:4p(CCOW); O31:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close W70-H71 1.61 A
+W-N2O2_DV_trans,bare,8,CCCCNNOO,-0.0,True,C4p Mplan8 Xover close,C29:4p(CCNW); C30:4p(CCOW); O31:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close N40-W70 1.96 A
+W-N2OC_DV_CNNO,H_M,7,CCCHNNO,0.33,False,C4p Xover close,O40:3(CCW); C51:4p(CCNW); C52:4p(CCCW); close N50-W70 1.90 A
+W-N2OC_DV_CNNO,bare,7,CCCCNNO,0.01,True,C4p Mplan7 Xover close,C30:4p(CCNW); O40:3(CCW); C51:4p(CCNW); C52:4p(CCCW); close C41-W70 1.94 A
+W-N2OC_DV_CONN,H_M,8,CCCCHNNO,0.44,False,C4p Xover close,C29:4p(CCNW); O31:3(CCW); C51:4p(CCNW); C52:4p(CCCW); close N50-W70 1.88 A
+W-N2OC_DV_CONN,bare,7,CCCCNNO,0.07,True,C4p Mplan7 Xover close,C29:4p(CCNW); O31:3(CCW); C51:4p(CCNW); C52:4p(CCCW); close N50-W70 1.86 A
+W-N2OC_DV_NONC,H_M,7,CCCHNNO,0.72,False,Xover close,O31:3(CCW); close N50-W70 1.92 A
+W-N2OC_DV_NONC,bare,6,CCCNNO,0.06,True,C4p Mplan6 Xover close,O31:3(CCW); C51:4p(CCNW); C52:4p(CCNW); close N50-W70 1.86 A
+W-N2O_SV,H_M,6,CCHNNO,1.18,False,Xover,O31:3(CCW)
+W-N2O_SV,bare,5,CCNNO,1.39,False,Xover close,O31:3(CCW); close N42-W71 1.97 A
+W-N2S2_DV_cis5,H_M,7,CCHNNSS,1.12,False,close,close W70-H71 1.61 A
+W-N2S2_DV_cis5,H_S,6,CCNNSS,-0.02,False,Xover,S31:4(CCHW)
+W-N2S2_DV_cis5,bare,6,CCNNSS,0.1,False,,
+W-N2S2_DV_cis6,H_M,7,CCHNNSS,1.27,False,close,close W70-H71 1.60 A
+W-N2S2_DV_cis6,H_S,7,CCCNNSS,-0.33,False,C4p Xover,C30:4p(CCNW); S50:4(CCHW); C52:4p(CCNW)
+W-N2S2_DV_cis6,bare,8,CCCCNNSS,-0.06,False,C4p,C30:4p(CCNW); C52:4p(CCNW)
+W-N2S2_DV_trans,H_M,9,CCCCHNNSS,0.85,False,C4p close,C29:4p(CCNW); C52:4p(CCNW); close W70-H71 1.60 A
+W-N2S2_DV_trans,H_S,6,CCNNSS,-0.32,False,C4p Xover,S31:4(CCHW); C52:4p(CCNW)
+W-N2S2_DV_trans,bare,8,CCCCNNSS,-0.12,False,C4p,C29:4p(CCNW); C52:4p(CCNW)
+W-N2SC_DV_CNNS,H_M,7,CCCHNNS,0.39,False,C4p close,C30:4p(CCNW); close W70-H71 1.61 A
+W-N2SC_DV_CNNS,H_S,6,CCCNNS,-0.23,False,C4p Xover,C30:4p(CCNW); S40:4(CCHW)
+W-N2SC_DV_CNNS,bare,6,CCCNNS,-0.18,False,C4p close,C30:4p(CCNW); close N31-W70 1.98 A
+W-N2SC_DV_CNSN,H_M,7,CCCHNNS,0.96,False,close,close N31-W70 1.96 A
+W-N2SC_DV_CNSN,H_S,6,CCCNNS,0.97,False,Xover close,S50:4(CCHW); close N31-W70 1.96 A
+W-N2SC_DV_CNSN,bare,6,CCCNNS,0.78,False,close,close N31-W70 1.92 A
+W-N2SC_DV_CSNN,H_M,7,CCCHNNS,0.87,False,close,close N50-W70 1.93 A
+W-N2SC_DV_CSNN,H_S,6,CCCNNS,0.77,False,Xover close,S31:4(CCHW); close N50-W70 1.93 A
+W-N2SC_DV_CSNN,bare,6,CCCNNS,0.61,False,close,close N50-W70 1.90 A
+W-N2SO_DV_NNOS,H_M,9,CCCCHNNOS,0.68,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); close N31-W70 1.94 A
+W-N2SO_DV_NNOS,H_S,7,CCCNNOS,-0.19,False,C4p Xover close,C30:4p(CCNW); S40:4(CCHW); O50:3(CCW); C52:4p(CCNW); close N31-W70 1.93 A
+W-N2SO_DV_NNOS,bare,7,CCCNNOS,-0.26,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); C52:4p(CCNW); close N31-W70 1.93 A
+W-N2SO_DV_NSNO,H_M,8,CCCHNNOS,0.74,False,C4p Xover close,C29:4p(CCOW); O40:3(CCW); close W70-H71 1.61 A
+W-N2SO_DV_NSNO,H_S,7,CCCNNOS,0.13,False,C4p Xover,C29:4p(CCOW); O40:3(CCW)
+W-N2SO_DV_NSNO,bare,8,CCCCNNOS,-0.12,False,C4p Xover,C29:4p(CCOW); O40:3(CCW); C51:4p(CCNW); C52:4p(CCNW)
+W-N2SO_DV_NSON,H_M,7,CCHNNOS,0.87,False,Xover close,O50:3(CCW); close W70-H71 1.63 A
+W-N2SO_DV_NSON,H_S,7,CCCNNOS,0.21,False,C4p Xover,C29:4p(CCNW); O50:3(CCW)
+W-N2SO_DV_NSON,bare,7,CCCNNOS,0.28,False,C4p Xover,C29:4p(CCNW); O50:3(CCW)
+W-N2S_SV,H_M,7,CCCHNNS,1.59,False,,
+W-N2S_SV,H_S,5,CCNNS,1.84,False,Xover close,S31:4(CCHW); close S31-W71 2.21 A
+W-N2S_SV,bare,5,CCNNS,1.84,False,,
+W-N3C_DV,H_M,7,CCCHNNN,0.64,False,close,close N31-W70 1.95 A
+W-N3C_DV,bare,6,CCCNNN,0.21,True,C4p Mplan6 close,C51:4p(CCNW); C52:4p(CCCW); close N50-W70 1.89 A
+W-N3O_DV,H_M,7,CCHNNNO,0.25,False,C4p Xover close,C29:4p(CCNW); C30:4p(CCNW); O41:3(CCW); close N40-W70 1.88 A
+W-N3O_DV,bare,7,CCCNNNO,0.02,True,C4p Mplan7 Xover close,C29:4p(CCNW); C30:4p(CCNW); O41:3(CCW); C51:4p(CCNW); close N40-W70 1.88 A
+W-N3S_DV,H_M,7,CCHNNNS,0.77,False,close,close N40-W70 1.94 A
+W-N3S_DV,H_S,6,CCNNNS,0.77,False,Xover close,S41:4(CCHW); close N40-W70 1.95 A
+W-N3S_DV,bare,6,CCNNNS,0.01,False,C4p close,C51:4p(CCNW); close N50-W70 1.96 A
+W-N3_SV,H_M,4,HNNN,1.48,False,close,close N41-W71 1.95 A
+W-N3_SV,bare,3,NNN,1.54,False,close,close N31-W71 1.95 A
+W-N4_DV,H_M,7,CCHNNNN,0.31,False,C4p close,C51:4p(CCNW); C52:4p(CCNW); close N41-W70 1.90 A
+W-N4_DV,bare,8,CCCCNNNN,0.02,True,C4p Mplan8 close,C29:4p(CCNW); C30:4p(CCNW); C51:4p(CCNW); C52:4p(CCNW); close N41-W70 1.89 A
+W-NC2_SV,H_M,6,CCCCHN,1.6,False,close,close N41-W71 1.91 A
+W-NC2_SV,bare,3,CCN,1.72,False,close,close N41-W71 1.97 A
+W-NC3_DV,H_M,7,CCCCCHN,0.81,False,,
+W-NC3_DV,bare,6,CCCCCN,0.8,False,,
+W-NO2C_DV_CNOO,H_M,6,CCHNOO,1.2,False,Xover,O40:3(CCW); O50:3(CCW)
+W-NO2C_DV_CNOO,bare,6,CCCNOO,0.07,True,C4p Mplan6 Xover close,C29:4p(CCOW); C30:4p(CCNW); O40:3(CCW); O50:3(CCW); close N31-W70 1.87 A
+W-NO2C_DV_COON,H_M,8,CCCCHNOO,0.63,False,Xover,O31:3(CCW); O50:3(CCW)
+W-NO2C_DV_COON,bare,7,CCCCNOO,0.09,True,C4p Mplan7 Xover close,C29:4p(CCNW); O31:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCCW); close O50-W70 1.86 A
+W-NO2C_DV_ONOC,H_M,7,CCCHNOO,0.32,False,C4p Xover close,C29:4p(CCCW); C30:4p(CCNW); O41:3(CCW); O50:3(CCW); close N31-W70 1.88 A
+W-NO2C_DV_ONOC,bare,7,CCCCNOO,0.05,True,C4p Mplan7 Xover close,C29:4p(CCCW); C30:4p(CCNW); O41:3(CCW); O50:3(CCW); C52:4p(CCOW); close N31-W70 1.88 A
+W-NO2_SV,H_M,7,CCCHNOO,1.28,False,Xover,O31:3(CCW); O42:3(CCW)
+W-NO2_SV,bare,3,NOO,1.48,False,Xover,O31:3(CCW); O42:3(CCW)
+W-NO3_DV,H_M,9,CCCCHNOOO,0.24,False,C4p Xover close,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close W70-H71 1.60 A
+W-NO3_DV,bare,8,CCCCNOOO,0.01,True,C4p Mplan8 Xover close,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW); close N41-W70 1.95 A
+W-NOC2_DV_CCNO,H_M,7,CCCCHNO,1.03,False,Xover,O40:3(CCW)
+W-NOC2_DV_CCNO,bare,6,CCCCNO,0.58,False,Xover close,O40:3(CCW); close C41-W70 1.97 A
+W-NOC2_DV_CNCO,H_M,7,CCCCHNO,0.94,False,Xover,O40:3(CCW)
+W-NOC2_DV_CNCO,bare,6,CCCCNO,0.5,False,C4p Xover close,O40:3(CCW); C51:4p(CCCW); C52:4p(CCCW); close C41-W70 1.97 A
+W-NOC2_DV_CNOC,H_M,7,CCCCHNO,0.78,False,Xover close,O50:3(CCW); close N31-W70 1.92 A
+W-NOC2_DV_CNOC,bare,6,CCCCNO,0.58,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); close N31-W70 1.90 A
+W-NOC_SV,H_M,8,CCCCCHNO,1.2,False,Xover,O42:3(CCW)
+W-NOC_SV,bare,4,CCNO,1.56,False,Xover close,O42:3(CCW); close C31-W71 2.02 A
+W-NS2C_DV_CNSS,H_M,5,CHNSS,1.71,False,,
+W-NS2C_DV_CNSS,H_S,7,CCCCNSS,-0.4,False,C4p Xover,C30:4p(CCNW); S50:4(CCHW)
+W-NS2C_DV_CNSS,bare,8,CCCCCNSS,-0.14,False,C4p,C30:4p(CCNW); C52:4p(CCCW)
+W-NS2C_DV_CSNS,H_M,7,CCCHNSS,0.54,False,close,close W70-H71 1.60 A
+W-NS2C_DV_CSNS,H_S,6,CCCNSS,-0.1,False,Xover,S31:4(CCHW)
+W-NS2C_DV_CSNS,bare,6,CCCNSS,0.0,False,,
+W-NS2C_DV_SNCS,H_M,8,CCCCHNSS,0.79,False,,
+W-NS2C_DV_SNCS,H_S,6,CCCNSS,-0.44,False,Xover,S41:4(CCHW)
+W-NS2C_DV_SNCS,bare,6,CCCNSS,-0.16,False,C4p,C51:4p(CCCW)
+W-NS2O_DV_NOSS,H_M,6,CHNOSS,1.32,False,Xover close,O31:3(CCW); close W70-H71 1.60 A
+W-NS2O_DV_NOSS,H_S,6,CCNOSS,-0.63,False,Xover,O31:3(CCW); S50:4(CCHW)
+W-NS2O_DV_NOSS,bare,6,CCNOSS,-0.0,False,C4p Xover close,O31:3(CCW); C52:4p(CCNW); close N41-W70 1.98 A
+W-NS2O_DV_SNOS,H_M,7,CCHNOSS,1.25,False,Xover close,O50:3(CCW); close W70-H71 1.62 A
+W-NS2O_DV_SNOS,H_S,8,CCCCNOSS,-0.36,False,C4p Xover close,C30:4p(CCNW); S41:4(CCHW); O50:3(CCW); C51:4p(CCOW); close N31-W70 1.98 A
+W-NS2O_DV_SNOS,bare,8,CCCCNOSS,-0.2,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); C51:4p(CCOW); close N31-W70 1.98 A
+W-NS2O_DV_SNSO,H_M,7,CCHNOSS,1.16,False,Xover close,O40:3(CCW); close W70-H71 1.61 A
+W-NS2O_DV_SNSO,H_S,6,CCCNSS,0.43,False,,
+W-NS2O_DV_SNSO,bare,7,CCCNOSS,0.01,False,Xover,O40:3(CCW)
+W-NS2_SV,H_M,8,CCCCHNSS,1.14,False,,
+W-NS2_SV,H_S,7,CCCCNSS,1.01,False,Xover close,S42:4(CCHW); close S42-W71 2.27 A
+W-NS2_SV,bare,7,CCCCNSS,0.94,False,,
+W-NS3_DV,H_M,8,CCCHNSSS,0.74,False,close,close W70-H71 1.62 A
+W-NS3_DV,H_S,7,CCCNSSS,0.32,False,,
+W-NS3_DV,bare,6,CCNSSS,0.16,False,,
+W-NSC2_DV_CCNS,H_M,7,CCCCHNS,0.37,False,C4p close,C30:4p(CCCW); close C31-W70 1.98 A
+W-NSC2_DV_CCNS,H_S,6,CCCCNS,-0.43,False,Xover,S40:4(CCHW)
+W-NSC2_DV_CCNS,bare,6,CCCCNS,-0.29,False,C4p close,C30:4p(CCCW); close C31-W70 2.02 A
+W-NSC2_DV_CNCS,H_M,7,CCCCHNS,0.48,False,C4p close,C30:4p(CCNW); close N31-W70 1.94 A
+W-NSC2_DV_CNCS,H_S,6,CCCCNS,-0.49,False,Xover,S40:4(CCHW)
+W-NSC2_DV_CNCS,bare,6,CCCCNS,-0.33,False,,
+W-NSC2_DV_CNSC,H_M,7,CCCCHNS,0.97,False,close,close N31-W70 1.95 A
+W-NSC2_DV_CNSC,H_S,6,CCCCNS,1.02,False,Xover close,S50:4(CCHW); close N31-W70 1.95 A
+W-NSC2_DV_CNSC,bare,6,CCCCNS,-0.29,False,,
+W-NSC_SV,H_M,7,CCCCHNS,1.63,False,,
+W-NSC_SV,H_S,5,CCCNS,1.91,False,Xover close,S42:4(CCHW); close S42-W71 2.22 A
+W-NSC_SV,bare,5,CCCNS,1.92,False,close,close C31-W71 2.02 A
+W-NSO2_DV_NSOO,H_M,8,CCCHNOOS,0.82,False,C4p Xover close,C29:4p(CCOW); O40:3(CCW); O50:3(CCW); close W70-H71 1.60 A
+W-NSO2_DV_NSOO,H_S,6,CCCNOS,0.15,False,C4p Xover,C29:4p(CCOW); O40:3(CCW)
+W-NSO2_DV_NSOO,bare,8,CCCCNOOS,0.06,False,C4p Xover,C29:4p(CCOW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCNW)
+W-NSO2_DV_ONOS,H_M,9,CCCCHNOOS,0.75,False,C4p Xover close,C30:4p(CCNW); O41:3(CCW); O50:3(CCW); close W70-H71 1.60 A
+W-NSO2_DV_ONOS,H_S,6,CCCNOS,0.19,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); close C29-W70 2.02 A
+W-NSO2_DV_ONOS,bare,7,CCCNOOS,-0.03,False,C4p Xover close,C30:4p(CCNW); O41:3(CCW); O50:3(CCW); C52:4p(CCOW); close N31-W70 1.93 A
+W-NSO2_DV_ONSO,H_M,9,CCCCHNOOS,0.73,False,C4p Xover close,O40:3(CCW); O41:3(CCW); C52:4p(CCOW); close W70-H71 1.60 A
+W-NSO2_DV_ONSO,H_S,7,CCCNOOS,-0.07,False,C4p Xover,C30:4p(CCNW); O40:3(CCW); O41:3(CCW); S50:4(CCHW); C52:4p(CCOW)
+W-NSO2_DV_ONSO,bare,8,CCCCNOOS,-0.31,False,C4p Xover,C29:4p(CCOW); C30:4p(CCNW); O40:3(CCW); O41:3(CCW); C52:4p(CCOW)
+W-NSOC_DV_CNOS,H_M,7,CCCHNOS,0.51,False,C4p Xover close,C30:4p(CCNW); O50:3(CCW); close N31-W70 1.91 A
+W-NSOC_DV_CNOS,H_S,6,CCCNOS,-0.5,False,Xover close,S40:4(CCHW); O50:3(CCW); close N31-W70 1.95 A
+W-NSOC_DV_CNOS,bare,6,CCCNOS,-0.45,False,Xover close,O50:3(CCW); close N31-W70 1.95 A
+W-NSOC_DV_CNSO,H_M,6,CCHNOS,1.32,False,Xover close,O40:3(CCW); close W70-H71 1.64 A
+W-NSOC_DV_CNSO,H_S,6,CCCNOS,1.14,False,Xover close,O40:3(CCW); S50:4(CCHW); close N31-W70 1.96 A
+W-NSOC_DV_CNSO,bare,6,CCCNOS,-0.2,False,C4p Xover close,O40:3(CCW); C52:4p(CCCW); close C41-W70 1.99 A
+W-NSOC_DV_CONS,H_M,9,CCCCCHNOS,0.34,False,C4p Xover close,C30:4p(CCOW); O31:3(CCW); C51:4p(CCNW); C52:4p(CCCW); close W70-H71 1.61 A
+W-NSOC_DV_CONS,H_S,8,CCCCCNOS,-0.19,False,C4p Xover close,C30:4p(CCOW); O31:3(CCW); S40:4(CCHW); C51:4p(CCNW); C52:4p(CCCW); close N50-W70 1.98 A
+W-NSOC_DV_CONS,bare,6,CCCNOS,-0.25,False,Xover,O31:3(CCW)
+W-NSOC_DV_COSN,H_M,7,CCCCHNS,0.7,False,,
+W-NSOC_DV_COSN,H_S,7,CCCCNOS,-0.29,False,Xover,O31:3(CCW); S50:4(CCHW)
+W-NSOC_DV_COSN,bare,6,CCCNOS,-0.12,False,C4p Xover,O31:3(CCW); C52:4p(CCCW)
+W-NSOC_DV_CSNO,H_M,7,CCCHNOS,1.27,False,Xover,O40:3(CCW)
+W-NSOC_DV_CSNO,H_S,6,CCCNOS,0.87,False,Xover close,S31:4(CCHW); O40:3(CCW); close N50-W70 1.96 A
+W-NSOC_DV_CSNO,bare,6,CCCNOS,0.66,False,Xover close,O40:3(CCW); close N50-W70 1.92 A
+W-NSOC_DV_CSON,H_M,7,CCCCHNS,0.79,False,,
+W-NSOC_DV_CSON,H_S,6,CCCNOS,0.63,False,Xover,S31:4(CCHW); O50:3(CCW)
+W-NSOC_DV_CSON,bare,6,CCCNOS,0.45,False,Xover,O50:3(CCW)
+W-NSO_SV,H_M,8,CCCCHNOS,1.45,False,Xover,O31:3(CCW)
+W-NSO_SV,H_S,6,CCCNOS,1.67,False,Xover close,O31:3(CCW); S42:4(CCHW); close S42-W71 2.24 A
+W-NSO_SV,bare,6,CCCNOS,1.53,False,Xover,O31:3(CCW)
+W-O2C2_DV_cis5,H_M,5,CCCCH,1.4,False,close,close C50-W70 2.02 A
+W-O2C2_DV_cis5,bare,6,CCCCOO,0.49,False,C4p Xover close,O31:3(CCW); O40:3(CCW); C51:4p(CCCW); C52:4p(CCCW); close C41-W70 1.98 A
+W-O2C2_DV_cis6,H_M,5,CCHOO,1.23,False,Xover close,O40:3(CCW); O50:3(CCW); close W70-H71 1.64 A
+W-O2C2_DV_cis6,bare,6,CCCCOO,1.12,False,Xover,O40:3(CCW); O50:3(CCW)
+W-O2C2_DV_trans,H_M,7,CCCCHOO,0.87,False,Xover,O31:3(CCW); O50:3(CCW)
+W-O2C2_DV_trans,bare,8,CCCCCCOO,0.8,False,Xover,O31:3(CCW); O50:3(CCW)
+W-O2C_SV,H_M,7,CCCCHOO,1.2,False,Xover,O41:3(CCW); O42:3(CCW)
+W-O2C_SV,bare,3,COO,1.56,False,Xover,O41:3(CCW); O42:3(CCW)
+W-O3C_DV,H_M,6,CCHOOO,1.33,False,Xover,O31:3(CCW); O40:3(CCW); O50:3(CCW)
+W-O3C_DV,bare,8,CCCCCOOO,0.66,False,C4p Xover,O31:3(CCW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW)
+W-O3_SV,H_M,4,HOOO,1.62,False,Xover,O31:3(CCW); O41:3(CCW); O42:3(CCW)
+W-O3_SV,bare,3,OOO,1.66,False,Xover,O31:3(CCW); O41:3(CCW); O42:3(CCW)
+W-O4_DV,H_M,9,CCCCHOOOO,0.23,False,C4p Xover close,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); O41:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCOW); close W70-H71 1.59 A
+W-O4_DV,bare,8,CCCCOOOO,0.02,True,C4p Mplan8 Xover,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); O41:3(CCW); O50:3(CCW); C51:4p(CCOW); C52:4p(CCOW)
+W-OC2_SV,H_M,6,CCCCHO,1.22,False,Xover,O41:3(CCW)
+W-OC2_SV,bare,3,CCO,1.65,False,Xover,O41:3(CCW)
+W-OC3_DV,H_M,7,CCCCCHO,0.89,False,Xover,O41:3(CCW)
+W-OC3_DV,bare,5,CCCCO,1.01,False,Xover,O41:3(CCW)
+W-S2C2_DV_cis5,H_M,7,CCCCHSS,0.44,False,close,close W70-H71 1.60 A
+W-S2C2_DV_cis5,H_S,6,CCCCSS,-0.36,False,Xover,S31:4(CCHW)
+W-S2C2_DV_cis5,bare,6,CCCCSS,-0.13,False,,
+W-S2C2_DV_cis6,H_M,5,CCHSS,1.86,False,,
+W-S2C2_DV_cis6,H_S,6,CCCCSS,-0.46,False,Xover,S50:4(CCHW)
+W-S2C2_DV_cis6,bare,8,CCCCCCSS,-0.22,False,C4p,C30:4p(CCCW); C52:4p(CCCW)
+W-S2C2_DV_trans,H_M,8,CCCCCHSS,0.85,False,,
+W-S2C2_DV_trans,H_S,6,CCCCSS,-0.52,False,Xover,S31:4(CCHW)
+W-S2C2_DV_trans,bare,6,CCCCSS,-0.33,False,C4p,C29:4p(CCCW)
+W-S2C_SV,H_M,9,CCCCCCHSS,0.4,False,,
+W-S2C_SV,H_S,7,CCCCCSS,1.05,False,Xover,S41:4(CCHW)
+W-S2C_SV,bare,7,CCCCCSS,0.31,False,,
+W-S2O2_DV_cis5,H_M,7,CCHOOSS,1.14,False,Xover close,O41:3(CCW); O50:3(CCW); close W70-H71 1.59 A
+W-S2O2_DV_cis5,H_S,6,CCCOSS,0.02,False,Xover,S31:4(CCHW); O50:3(CCW)
+W-S2O2_DV_cis5,bare,6,CCOOSS,0.04,False,Xover,O41:3(CCW); O50:3(CCW)
+W-S2O2_DV_cis6,H_M,5,HOOSS,1.28,False,Xover close,O31:3(CCW); O41:3(CCW); close W70-H71 1.59 A
+W-S2O2_DV_cis6,H_S,4,OOSS,1.28,False,Xover close,O31:3(CCW); O41:3(CCW); S50:4(CCHW); close S50-W70 2.22 A
+W-S2O2_DV_cis6,bare,8,CCCCCOSS,-0.09,False,C4p Xover,C30:4p(CCOW); O31:3(CCW); C48:4p(CCCW)
+W-S2O2_DV_trans,H_M,9,CCCCHOOSS,0.97,False,C4p Xover close,C29:4p(CCOW); O40:3(CCW); O41:3(CCW); C52:4p(CCOW); close W70-H71 1.60 A
+W-S2O2_DV_trans,H_S,8,CCCCOOSS,-0.31,False,C4p Xover,C29:4p(CCOW); S31:4(CCHW); O40:3(CCW); O41:3(CCW); C52:4p(CCOW)
+W-S2O2_DV_trans,bare,8,CCCCOOSS,-0.3,False,C4p Xover,C29:4p(CCOW); O40:3(CCW); O41:3(CCW); C52:4p(CCOW)
+W-S2OC_DV_COSS,H_M,5,CHOSS,1.62,False,Xover close,O31:3(CCW); close W70-H71 1.62 A
+W-S2OC_DV_COSS,H_S,6,CCCOSS,-0.57,False,Xover,O31:3(CCW); S50:4(CCHW)
+W-S2OC_DV_COSS,bare,6,CCCOSS,-0.05,False,C4p Xover,O31:3(CCW); C52:4p(CCCW)
+W-S2OC_DV_CSOS,H_M,7,CCCHOSS,0.53,False,Xover close,O50:3(CCW); close W70-H71 1.59 A
+W-S2OC_DV_CSOS,H_S,5,CCCCS,-0.17,False,,
+W-S2OC_DV_CSOS,bare,6,CCCOSS,-0.06,False,Xover,O50:3(CCW)
+W-S2OC_DV_CSSO,H_M,8,CCCCHOSS,1.07,False,Xover,O40:3(CCW)
+W-S2OC_DV_CSSO,H_S,6,CCCOSS,-0.48,False,C4p Xover,S31:4(CCHW); O40:3(CCW); C52:4p(CCCW)
+W-S2OC_DV_CSSO,bare,4,COSS,-0.79,False,Xover,O40:3(CCW)
+W-S2O_SV,H_M,6,CCHOSS,1.46,False,Xover close,O31:3(CCW); close W71-H72 1.64 A
+W-S2O_SV,H_S,4,CCSS,1.57,False,Xover,S41:4(CCHW)
+W-S2O_SV,bare,4,CCSS,1.49,False,,
+W-S3C_DV,H_M,8,CCCCHSSS,1.07,False,,
+W-S3C_DV,H_S,7,CCCCSSS,0.26,False,,
+W-S3C_DV,bare,5,CCSSS,-0.26,False,,
+W-S3O_DV,H_M,5,HOSSS,1.82,False,Xover close,O41:3(CCW); close W70-H71 1.59 A
+W-S3O_DV,H_S,6,CCCSSS,-0.65,False,Xover,S31:4(CCHW)
+W-S3O_DV,bare,6,CCOSSS,0.04,False,Xover,O41:3(CCW)
+W-S3_SV,H_M,6,CCHSSS,1.7,False,,
+W-S3_SV,H_S,7,CCCCSSS,0.87,False,Xover,S41:4(CCHW)
+W-S3_SV,bare,7,CCCCSSS,0.41,False,,
+W-S4_DV,H_M,5,HSSSS,2.18,False,close,close W70-H71 1.59 A
+W-S4_DV,H_S,6,CCSSSS,0.04,False,Xover,S41:4(CCHW)
+W-S4_DV,bare,4,SSSS,0.28,False,,
+W-SC2_SV,H_M,6,CCCCHS,2.07,False,,
+W-SC2_SV,H_S,5,CCCCS,2.0,False,Xover close,S41:4(CCHW); close S41-W71 2.22 A
+W-SC2_SV,bare,5,CCCCS,2.02,False,close,close C42-W71 2.02 A
+W-SC3_DV,H_M,7,CCCCCHS,0.49,False,C4p close,C51:4p(CCCW); close C50-W70 1.99 A
+W-SC3_DV,H_S,6,CCCCCS,-0.73,False,Xover,S41:4(CCHW)
+W-SC3_DV,bare,6,CCCCCS,-0.5,False,,
+W-SO2C_DV_COOS,H_M,8,CCCCHOOS,0.64,False,C4p Xover close,C30:4p(CCOW); O31:3(CCW); O50:3(CCW); close W70-H71 1.60 A
+W-SO2C_DV_COOS,H_S,7,CCCCOOS,-0.42,False,C4p Xover,O31:3(CCW); S40:4(CCHW); O50:3(CCW); C52:4p(CCCW)
+W-SO2C_DV_COOS,bare,7,CCCCOOS,-0.51,False,C4p Xover,O31:3(CCW); O50:3(CCW); C52:4p(CCCW)
+W-SO2C_DV_COSO,H_M,7,CCCHOOS,1.2,False,Xover close,O31:3(CCW); O40:3(CCW); close W70-H71 1.62 A
+W-SO2C_DV_COSO,H_S,6,CCCCOS,0.2,False,C4p Xover,O40:3(CCW); C52:4p(CCCW)
+W-SO2C_DV_COSO,bare,6,CCCOOS,-0.21,False,C4p Xover close,O31:3(CCW); O40:3(CCW); C52:4p(CCCW); close C41-W70 2.01 A
+W-SO2C_DV_CSOO,H_M,7,CCCCHOS,0.84,False,Xover,O40:3(CCW)
+W-SO2C_DV_CSOO,H_S,6,CCCCOS,0.56,False,Xover,O40:3(CCW)
+W-SO2C_DV_CSOO,bare,6,CCCOOS,-0.47,False,Xover,O40:3(CCW); O50:3(CCW)
+W-SO2_SV,H_M,7,CCCHOOS,1.51,False,Xover,O31:3(CCW); O42:3(CCW)
+W-SO2_SV,H_S,6,CCCOOS,1.72,False,Xover close,O31:3(CCW); S41:4(CCHW); O42:3(CCW); close S41-W71 2.26 A
+W-SO2_SV,bare,6,CCCOOS,1.44,False,Xover,O31:3(CCW); O42:3(CCW)
+W-SO3_DV,H_M,9,CCCCHOOOS,0.75,False,C4p Xover close,O31:3(CCW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW); close W70-H71 1.60 A
+W-SO3_DV,H_S,6,CCCOOS,-0.0,False,C4p Xover close,O31:3(CCW); O50:3(CCW); C51:4p(CCOW); close C52-W70 2.00 A
+W-SO3_DV,bare,8,CCCCOOOS,-0.19,False,C4p Xover,C29:4p(CCOW); C30:4p(CCOW); O31:3(CCW); O40:3(CCW); O50:3(CCW); C51:4p(CCOW)
+W-SOC2_DV_CCOS,H_M,7,CCCCHOS,0.5,False,C4p Xover close,C30:4p(CCCW); O50:3(CCW); close C31-W70 1.96 A
+W-SOC2_DV_CCOS,H_S,6,CCCCOS,-0.67,False,Xover,S40:4(CCHW); O50:3(CCW)
+W-SOC2_DV_CCOS,bare,6,CCCCOS,-0.44,False,Xover close,O50:3(CCW); close C31-W70 2.00 A
+W-SOC2_DV_COSC,H_M,7,CCCCHOS,0.88,False,Xover,O31:3(CCW)
+W-SOC2_DV_COSC,H_S,6,CCCCOS,0.86,False,Xover,O31:3(CCW); S50:4(CCHW)
+W-SOC2_DV_COSC,bare,6,CCCCOS,0.7,False,Xover,O31:3(CCW)
+W-SOC2_DV_CSCO,H_M,7,CCCCHOS,0.42,False,C4p Xover close,C29:4p(CCOW); O40:3(CCW); close W70-H71 1.61 A
+W-SOC2_DV_CSCO,H_S,6,CCCCOS,-0.67,False,Xover,S31:4(CCHW); O40:3(CCW)
+W-SOC2_DV_CSCO,bare,6,CCCCOS,-0.59,False,Xover,O40:3(CCW)
+W-SOC_SV,H_M,8,CCCCCHOS,1.48,False,Xover,O42:3(CCW)
+W-SOC_SV,H_S,6,CCCCOS,1.72,False,Xover close,S41:4(CCHW); O42:3(CCW); close S41-W71 2.24 A
+W-SOC_SV,bare,6,CCCCOS,1.62,False,Xover,O42:3(CCW)
+Zn-C3_SV,H_M,4,CCCH,1.62,False,,
+Zn-C3_SV,bare,3,CCC,1.66,False,,
+Zn-C4_DV,H_M,5,CCCCH,1.04,False,,
+Zn-C4_DV,bare,4,CCCC,0.13,True,,
+Zn-N2C2_DV_cis5,H_M,5,CCHNN,0.92,False,,
+Zn-N2C2_DV_cis5,bare,4,CCNN,0.04,True,,
+Zn-N2C2_DV_cis6,H_M,5,CCHNN,0.94,False,,
+Zn-N2C2_DV_cis6,bare,4,CCNN,0.02,True,,
+Zn-N2C2_DV_trans,H_M,5,CCHNN,0.91,False,,
+Zn-N2C2_DV_trans,bare,4,CCNN,0.44,True,,
+Zn-N2C_SV,H_M,4,CHNN,1.53,False,,
+Zn-N2C_SV,bare,3,CNN,1.44,False,,
+Zn-N2O2_DV_cis5,H_M,3,HNN,0.97,False,,
+Zn-N2O2_DV_cis5,bare,4,NNOO,0.07,True,Xover,O31:3(CCZn); O40:3(CCZn)
+Zn-N2O2_DV_cis6,H_M,3,HNN,0.98,False,,
+Zn-N2O2_DV_cis6,bare,4,NNOO,0.06,True,Xover,O40:3(CCZn); O50:3(CCZn)
+Zn-N2O2_DV_trans,H_M,5,HNNOO,0.93,False,Xover,O31:3(CCZn); O50:3(CCZn)
+Zn-N2O2_DV_trans,bare,4,NNOO,0.07,True,Xover,O31:3(CCZn); O50:3(CCZn)
+Zn-N2OC_DV_CNNO,H_M,4,CHNN,0.97,False,,
+Zn-N2OC_DV_CNNO,bare,4,CNNO,0.45,True,Xover,O40:3(CCZn)
+Zn-N2OC_DV_CONN,H_M,4,CHNN,0.94,False,,
+Zn-N2OC_DV_CONN,bare,4,CNNO,0.37,True,Xover,O31:3(CCZn)
+Zn-N2OC_DV_NONC,H_M,4,CHNN,0.95,False,,
+Zn-N2OC_DV_NONC,bare,4,CNNO,0.41,True,Xover,O31:3(CCZn)
+Zn-N2O_SV,H_M,4,HNNO,1.41,False,Xover,O31:3(CCZn)
+Zn-N2O_SV,bare,2,NN,1.74,False,Mlow,
+Zn-N2S2_DV_cis5,H_M,5,HNNSS,1.56,False,,
+Zn-N2S2_DV_cis5,H_S,1,N,-1.04,False,Mlow,
+Zn-N2S2_DV_cis5,bare,4,NNSS,0.17,False,,
+Zn-N2S2_DV_cis6,H_M,4,HNNS,1.66,False,,
+Zn-N2S2_DV_cis6,H_S,2,NN,-1.8,False,Mlow,
+Zn-N2S2_DV_cis6,bare,4,NNSS,0.6,False,,
+Zn-N2S2_DV_trans,H_M,4,HNSS,1.04,False,,
+Zn-N2S2_DV_trans,H_S,1,S,-1.32,False,Mlow Xover,S31:4(CCHZn)
+Zn-N2S2_DV_trans,bare,4,NNSS,-0.02,False,,
+Zn-N2SC_DV_CNNS,H_M,4,CHNS,1.34,False,,
+Zn-N2SC_DV_CNNS,H_S,4,CNNS,-0.69,False,Xover,S40:4(CCHZn)
+Zn-N2SC_DV_CNNS,bare,4,CNNS,-0.47,False,,
+Zn-N2SC_DV_CNSN,H_M,4,CHNS,1.33,False,,
+Zn-N2SC_DV_CNSN,H_S,4,CNNS,-0.55,False,Xover,S50:4(CCHZn)
+Zn-N2SC_DV_CNSN,bare,4,CNNS,-0.4,False,,
+Zn-N2SC_DV_CSNN,H_M,4,HNNS,1.51,False,,
+Zn-N2SC_DV_CSNN,H_S,4,CNNS,-0.53,False,Xover,S31:4(CCHZn)
+Zn-N2SC_DV_CSNN,bare,4,CNNS,-0.43,False,,
+Zn-N2SO_DV_NNOS,H_M,4,HNNS,1.44,False,,
+Zn-N2SO_DV_NNOS,H_S,2,NN,-1.21,False,Mlow,
+Zn-N2SO_DV_NNOS,bare,4,NNOS,-0.04,False,Xover,O50:3(CCZn)
+Zn-N2SO_DV_NSNO,H_M,4,HNNS,1.33,False,,
+Zn-N2SO_DV_NSNO,H_S,2,NN,-1.21,False,Mlow,
+Zn-N2SO_DV_NSNO,bare,4,NNOS,-0.1,False,Xover,O40:3(CCZn)
+Zn-N2SO_DV_NSON,H_M,5,HNNOS,1.22,False,Xover,O50:3(CCZn)
+Zn-N2SO_DV_NSON,H_S,0,,-1.2,True,Mlow,
+Zn-N2SO_DV_NSON,bare,4,NNOS,-0.05,False,Xover,O50:3(CCZn)
+Zn-N2S_SV,H_M,4,HNNS,1.11,False,,
+Zn-N2S_SV,H_S,0,,2.48,True,Mlow,
+Zn-N2S_SV,bare,2,NN,1.49,False,Mlow,
+Zn-N3C_DV,H_M,5,CHNNN,0.88,False,,
+Zn-N3C_DV,bare,4,CNNN,0.09,True,,
+Zn-N3O_DV,H_M,4,HNNN,0.91,False,,
+Zn-N3O_DV,bare,4,NNNO,-0.01,True,Xover,O41:3(CCZn)
+Zn-N3S_DV,H_M,4,HNNS,1.25,False,,
+Zn-N3S_DV,H_S,4,NNNS,-0.31,False,Xover,S41:4(CCHZn)
+Zn-N3S_DV,bare,4,NNNS,0.03,False,,
+Zn-N3_SV,H_M,4,HNNN,1.39,False,,
+Zn-N3_SV,bare,3,NNN,1.23,False,,
+Zn-N4_DV,H_M,5,HNNNN,0.85,False,,
+Zn-N4_DV,bare,4,NNNN,-0.02,True,,
+Zn-NC2_SV,H_M,4,CCHN,1.53,False,,
+Zn-NC2_SV,bare,3,CCN,1.57,False,,
+Zn-NC3_DV,H_M,5,CCCHN,1.0,False,,
+Zn-NC3_DV,bare,4,CCCN,0.15,True,,
+Zn-NO2C_DV_CNOO,H_M,3,CHN,1.1,False,,
+Zn-NO2C_DV_CNOO,bare,3,CNO,0.81,False,Xover,O40:3(CCZn)
+Zn-NO2C_DV_COON,H_M,3,CHN,1.02,False,,
+Zn-NO2C_DV_COON,bare,4,CNOO,0.65,False,Xover,O31:3(CCZn); O50:3(CCZn)
+Zn-NO2C_DV_ONOC,H_M,3,CHN,1.09,False,,
+Zn-NO2C_DV_ONOC,bare,3,CNO,0.78,False,Xover,O41:3(CCZn)
+Zn-NO2_SV,H_M,4,HNOO,1.44,False,Xover,O31:3(CCZn); O42:3(CCZn)
+Zn-NO2_SV,bare,0,,2.01,True,Mlow,
+Zn-NO3_DV,H_M,4,HNOO,1.0,False,Xover,O31:3(CCZn); O50:3(CCZn)
+Zn-NO3_DV,bare,0,,1.62,True,Mlow,
+Zn-NOC2_DV_CCNO,H_M,5,CCHNO,0.99,False,Xover,O40:3(CCZn)
+Zn-NOC2_DV_CCNO,bare,4,CCNO,0.15,True,Xover,O40:3(CCZn)
+Zn-NOC2_DV_CNCO,H_M,4,CCHN,0.99,False,,
+Zn-NOC2_DV_CNCO,bare,4,CCNO,0.42,True,Xover,O40:3(CCZn)
+Zn-NOC2_DV_CNOC,H_M,4,CCHN,0.97,False,,
+Zn-NOC2_DV_CNOC,bare,3,CCN,0.66,False,,
+Zn-NOC_SV,H_M,4,CHNO,1.62,False,Xover,O42:3(CCZn)
+Zn-NOC_SV,bare,3,CNO,1.59,False,Xover,O42:3(CCZn)
+Zn-NS2C_DV_CNSS,H_M,4,CHNS,1.54,False,,
+Zn-NS2C_DV_CNSS,H_S,3,CNS,-0.64,False,,
+Zn-NS2C_DV_CNSS,bare,4,CNSS,-0.26,False,,
+Zn-NS2C_DV_CSNS,H_M,4,CNSS,0.33,False,,
+Zn-NS2C_DV_CSNS,H_S,3,CNS,-0.51,False,,
+Zn-NS2C_DV_CSNS,bare,3,CNS,-0.47,False,,
+Zn-NS2C_DV_SNCS,H_M,4,CNSS,-0.22,False,,
+Zn-NS2C_DV_SNCS,H_S,4,CNSS,-0.63,False,Xover,S41:4(CCHZn)
+Zn-NS2C_DV_SNCS,bare,4,CNSS,-0.47,False,,
+Zn-NS2O_DV_NOSS,H_M,4,HNOS,1.37,False,Xover,O31:3(CCZn)
+Zn-NS2O_DV_NOSS,H_S,0,,-2.07,True,Mlow,
+Zn-NS2O_DV_NOSS,bare,0,,-1.94,True,Mlow,
+Zn-NS2O_DV_SNOS,H_M,4,HNSS,1.15,False,,
+Zn-NS2O_DV_SNOS,H_S,1,S,-1.34,False,Mlow Xover,S41:4(CCHZn)
+Zn-NS2O_DV_SNOS,bare,0,,-1.56,True,Mlow,
+Zn-NS2O_DV_SNSO,H_M,4,HNSS,1.62,False,,
+Zn-NS2O_DV_SNSO,H_S,1,S,-1.16,False,Mlow Xover,S41:4(CCHZn)
+Zn-NS2O_DV_SNSO,bare,1,N,-1.24,False,Mlow,
+Zn-NS2_SV,H_M,4,HNSS,1.62,False,,
+Zn-NS2_SV,H_S,0,,2.21,True,Mlow,
+Zn-NS2_SV,bare,0,,2.89,True,Mlow,
+Zn-NS3_DV,H_M,5,HNSSS,1.54,False,,
+Zn-NS3_DV,H_S,1,S,-1.52,False,Mlow Xover,S31:4(CCHZn)
+Zn-NS3_DV,bare,0,,-1.56,True,Mlow,
+Zn-NSC2_DV_CCNS,H_M,4,CCHS,1.36,False,,
+Zn-NSC2_DV_CCNS,H_S,4,CCNS,-0.54,False,Xover,S40:4(CCHZn)
+Zn-NSC2_DV_CCNS,bare,4,CCNS,-0.27,False,,
+Zn-NSC2_DV_CNCS,H_M,4,CCNS,-0.65,False,,
+Zn-NSC2_DV_CNCS,H_S,3,CCN,-0.72,False,,
+Zn-NSC2_DV_CNCS,bare,4,CCNS,-0.59,False,,
+Zn-NSC2_DV_CNSC,H_M,2,CN,-0.65,True,Mlow,
+Zn-NSC2_DV_CNSC,H_S,4,CCNS,-0.65,False,Xover,S50:4(CCHZn)
+Zn-NSC2_DV_CNSC,bare,4,CCNS,-0.61,False,,
+Zn-NSC_SV,H_M,3,CHN,1.4,False,,
+Zn-NSC_SV,H_S,1,C,2.29,False,Mlow,
+Zn-NSC_SV,bare,0,,2.53,True,Mlow,
+Zn-NSO2_DV_NSOO,H_M,4,HNOS,1.32,False,Xover,O50:3(CCZn)
+Zn-NSO2_DV_NSOO,H_S,1,S,-1.35,False,Mlow Xover,S31:4(CCHZn)
+Zn-NSO2_DV_NSOO,bare,0,,-1.57,True,Mlow,
+Zn-NSO2_DV_ONOS,H_M,4,HNOS,1.43,False,Xover,O41:3(CCZn)
+Zn-NSO2_DV_ONOS,H_S,1,S,-1.33,False,Mlow Xover,S40:4(CCHZn)
+Zn-NSO2_DV_ONOS,bare,0,,-1.46,True,Mlow,
+Zn-NSO2_DV_ONSO,H_M,4,HNOS,1.46,False,Xover,O41:3(CCZn)
+Zn-NSO2_DV_ONSO,H_S,0,,-1.32,True,Mlow,
+Zn-NSO2_DV_ONSO,bare,1,N,-1.46,False,Mlow,
+Zn-NSOC_DV_CNOS,H_M,4,CHNS,1.69,False,,
+Zn-NSOC_DV_CNOS,H_S,2,CN,-0.9,False,Mlow,
+Zn-NSOC_DV_CNOS,bare,3,CNS,-0.74,False,,
+Zn-NSOC_DV_CNSO,H_M,4,CHNS,1.59,False,,
+Zn-NSOC_DV_CNSO,H_S,2,CN,-0.85,False,Mlow,
+Zn-NSOC_DV_CNSO,bare,4,CNOS,-0.67,False,Xover,O40:3(CCZn)
+Zn-NSOC_DV_CONS,H_M,3,CHS,1.54,False,,
+Zn-NSOC_DV_CONS,H_S,2,CN,-0.87,False,Mlow,
+Zn-NSOC_DV_CONS,bare,3,CNS,-0.7,False,,
+Zn-NSOC_DV_COSN,H_M,4,CHOS,1.35,False,Xover,O31:3(CCZn)
+Zn-NSOC_DV_COSN,H_S,4,CNOS,-0.7,False,Xover,O31:3(CCZn); S50:4(CCHZn)
+Zn-NSOC_DV_COSN,bare,4,CNOS,-0.53,False,Xover,O31:3(CCZn)
+Zn-NSOC_DV_CSNO,H_M,4,CHNS,1.34,False,,
+Zn-NSOC_DV_CSNO,H_S,2,CN,-0.79,False,Mlow,
+Zn-NSOC_DV_CSNO,bare,3,CNS,-0.7,False,,
+Zn-NSOC_DV_CSON,H_M,5,CHNOS,1.2,False,Xover,O50:3(CCZn)
+Zn-NSOC_DV_CSON,H_S,4,CNOS,-0.67,False,Xover,S31:4(CCHZn); O50:3(CCZn)
+Zn-NSOC_DV_CSON,bare,4,CNOS,-0.54,False,Xover,O50:3(CCZn)
+Zn-NSO_SV,H_M,4,HNOS,1.13,False,Xover,O31:3(CCZn)
+Zn-NSO_SV,H_S,0,,2.43,True,Mlow,
+Zn-NSO_SV,bare,0,,1.73,True,Mlow,
+Zn-O2C2_DV_cis5,H_M,3,CCH,1.14,False,,
+Zn-O2C2_DV_cis5,bare,2,CC,0.99,True,Mlow,
+Zn-O2C2_DV_cis6,H_M,3,CCH,1.07,False,,
+Zn-O2C2_DV_cis6,bare,4,CCOO,0.68,False,Xover,O40:3(CCZn); O50:3(CCZn)
+Zn-O2C2_DV_trans,H_M,3,CCH,1.03,False,,
+Zn-O2C2_DV_trans,bare,4,CCOO,0.82,False,Xover,O31:3(CCZn); O50:3(CCZn)
+Zn-O2C_SV,H_M,4,CHOO,1.71,False,Xover,O41:3(CCZn); O42:3(CCZn)
+Zn-O2C_SV,bare,1,C,1.76,False,Mlow,
+Zn-O3C_DV,H_M,2,CH,1.17,False,Mlow,
+Zn-O3C_DV,bare,2,CO,1.06,False,Mlow Xover,O31:3(CCZn)
+Zn-O3_SV,H_M,4,HOOO,1.4,False,Xover,O31:3(CCZn); O41:3(CCZn); O42:3(CCZn)
+Zn-O3_SV,bare,0,,2.01,True,Mlow,
+Zn-O4_DV,H_M,5,HOOOO,1.01,False,Xover,O31:3(CCZn); O40:3(CCZn); O41:3(CCZn); O50:3(CCZn)
+Zn-O4_DV,bare,0,,1.67,True,Mlow,
+Zn-OC2_SV,H_M,4,CCHO,1.61,False,Xover,O41:3(CCZn)
+Zn-OC2_SV,bare,3,CCO,1.72,False,Xover,O41:3(CCZn)
+Zn-OC3_DV,H_M,4,CCCH,1.08,False,,
+Zn-OC3_DV,bare,4,CCCO,0.59,False,Xover,O41:3(CCZn)
+Zn-S2C2_DV_cis5,H_M,4,CCSS,-0.38,False,,
+Zn-S2C2_DV_cis5,H_S,2,CC,-0.72,True,Mlow,
+Zn-S2C2_DV_cis5,bare,2,CC,-0.74,True,Mlow,
+Zn-S2C2_DV_cis6,H_M,3,CCH,1.97,False,,
+Zn-S2C2_DV_cis6,H_S,3,CCS,-0.56,False,,
+Zn-S2C2_DV_cis6,bare,4,CCSS,-0.08,False,,
+Zn-S2C2_DV_trans,H_M,3,CSS,-0.46,False,,
+Zn-S2C2_DV_trans,H_S,4,CCSS,-0.69,False,Xover,S31:4(CCHZn)
+Zn-S2C2_DV_trans,bare,4,CCSS,-0.67,False,,
+Zn-S2C_SV,H_M,3,CHS,1.95,False,,
+Zn-S2C_SV,H_S,0,,2.89,True,Mlow,
+Zn-S2C_SV,bare,2,CS,2.77,False,Mlow,
+Zn-S2O2_DV_cis5,H_M,3,HSS,1.69,False,,
+Zn-S2O2_DV_cis5,H_S,0,,-1.28,True,Mlow,
+Zn-S2O2_DV_cis5,bare,0,,-1.36,True,Mlow,
+Zn-S2O2_DV_cis6,H_M,5,HOOSS,1.76,False,Xover,O31:3(CCZn); O41:3(CCZn)
+Zn-S2O2_DV_cis6,H_S,0,,-1.24,True,Mlow,
+Zn-S2O2_DV_cis6,bare,0,,-1.68,True,Mlow,
+Zn-S2O2_DV_trans,H_M,3,HSS,1.21,False,,
+Zn-S2O2_DV_trans,H_S,0,,-1.51,True,Mlow,
+Zn-S2O2_DV_trans,bare,0,,-1.64,True,Mlow,
+Zn-S2OC_DV_COSS,H_M,4,COSS,-0.13,False,Xover,O31:3(CCZn)
+Zn-S2OC_DV_COSS,H_S,2,CS,-0.98,False,Mlow,
+Zn-S2OC_DV_COSS,bare,3,COS,-0.65,False,Xover,O31:3(CCZn)
+Zn-S2OC_DV_CSOS,H_M,4,CHSS,1.81,False,,
+Zn-S2OC_DV_CSOS,H_S,1,C,-0.85,False,Mlow,
+Zn-S2OC_DV_CSOS,bare,2,CS,-0.65,False,Mlow,
+Zn-S2OC_DV_CSSO,H_M,3,CSS,-0.64,False,,
+Zn-S2OC_DV_CSSO,H_S,2,CS,-1.12,False,Mlow Xover,S31:4(CCHZn)
+Zn-S2OC_DV_CSSO,bare,3,CSS,-0.86,False,,
+Zn-S2O_SV,H_M,5,CHOSS,1.5,False,Xover,O31:3(CCZn)
+Zn-S2O_SV,H_S,0,,2.14,True,Mlow,
+Zn-S2O_SV,bare,0,,2.87,True,Mlow,
+Zn-S3C_DV,H_M,4,CSSS,-0.48,False,,
+Zn-S3C_DV,H_S,2,CS,-1.05,False,Mlow Xover,S31:4(CCHZn)
+Zn-S3C_DV,bare,2,CS,-0.92,False,Mlow,
+Zn-S3O_DV,H_M,0,,-1.83,True,Mlow,
+Zn-S3O_DV,H_S,0,,-1.68,True,Mlow,
+Zn-S3O_DV,bare,0,,-1.81,True,Mlow,
+Zn-S3_SV,H_M,4,CCHS,1.86,False,,
+Zn-S3_SV,H_S,0,,3.82,True,Mlow,
+Zn-S3_SV,bare,0,,3.94,True,Mlow,
+Zn-S4_DV,H_M,0,,-2.21,True,Mlow,
+Zn-S4_DV,H_S,0,,-0.75,True,Mlow,
+Zn-S4_DV,bare,0,,-1.0,True,Mlow,
+Zn-SC2_SV,H_M,4,CCHS,1.8,False,Xover,S41:5(CCCCZn)
+Zn-SC2_SV,H_S,0,,2.5,True,Mlow,
+Zn-SC2_SV,bare,0,,2.54,True,Mlow Xover,S41:4(CCCC)
+Zn-SC3_DV,H_M,4,CCCS,0.33,False,,
+Zn-SC3_DV,H_S,4,CCCS,-0.65,False,Xover,S41:4(CCHZn)
+Zn-SC3_DV,bare,4,CCCS,-0.6,False,,
+Zn-SO2C_DV_COOS,H_M,2,CH,1.14,False,Mlow,
+Zn-SO2C_DV_COOS,H_S,1,C,-1.13,False,Mlow,
+Zn-SO2C_DV_COOS,bare,2,CS,-0.96,False,Mlow,
+Zn-SO2C_DV_COSO,H_M,4,CHOS,1.62,False,Xover,O31:3(CCZn)
+Zn-SO2C_DV_COSO,H_S,1,C,-1.18,False,Mlow,
+Zn-SO2C_DV_COSO,bare,3,COS,-0.89,False,Xover,O31:3(CCZn)
+Zn-SO2C_DV_CSOO,H_M,4,CHOS,1.36,False,Xover,O50:3(CCZn)
+Zn-SO2C_DV_CSOO,H_S,1,C,-1.08,False,Mlow,
+Zn-SO2C_DV_CSOO,bare,2,CS,-0.84,False,Mlow,
+Zn-SO2_SV,H_M,4,HOOS,1.13,False,Xover,O31:3(CCZn); O42:3(CCZn)
+Zn-SO2_SV,H_S,0,,2.44,True,Mlow,
+Zn-SO2_SV,bare,0,,1.7,True,Mlow,
+Zn-SO3_DV,H_M,3,HOS,1.41,False,Xover,O40:3(CCZn)
+Zn-SO3_DV,H_S,0,,-1.51,True,Mlow,
+Zn-SO3_DV,bare,4,OOOS,-0.63,False,Xover,O31:3(CCZn); O40:3(CCZn); O50:3(CCZn)
+Zn-SOC2_DV_CCOS,H_M,4,CCHS,1.57,False,,
+Zn-SOC2_DV_CCOS,H_S,2,CC,-0.79,False,Mlow,
+Zn-SOC2_DV_CCOS,bare,3,CCS,-0.67,False,,
+Zn-SOC2_DV_COSC,H_M,4,CCOS,-0.07,False,Xover,O31:3(CCZn)
+Zn-SOC2_DV_COSC,H_S,4,CCOS,-0.74,False,Xover,O31:3(CCZn); S50:4(CCHZn)
+Zn-SOC2_DV_COSC,bare,4,CCOS,-0.7,False,Xover,O31:3(CCZn)
+Zn-SOC2_DV_CSCO,H_M,4,CCOS,-0.06,False,Xover,O40:3(CCZn)
+Zn-SOC2_DV_CSCO,H_S,2,CC,-0.94,False,Mlow,
+Zn-SOC2_DV_CSCO,bare,2,CC,-0.94,True,Mlow,
+Zn-SOC_SV,H_M,2,CH,1.48,False,Mlow,
+Zn-SOC_SV,H_S,1,C,2.41,False,Mlow,
+Zn-SOC_SV,bare,1,C,2.45,False,Mlow,

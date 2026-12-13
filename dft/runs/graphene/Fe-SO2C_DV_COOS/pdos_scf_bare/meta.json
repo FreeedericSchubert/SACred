@@ -1,0 +1,17 @@
+{
+ "motif": "Fe-SO2C:DV:COOS",
+ "enzyme": "xTB library: calibrated dG_H +0.00 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "pdos_scf_bare",
+ "start": "bare/scf.in (3x3x1 SCF, bare_ref)",
+ "note": "projwfc.x PDOS on the 3x3x1 SCF (d-band descriptor test)"
+}

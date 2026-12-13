@@ -1,0 +1,16 @@
+{
+ "system": "CoO",
+ "rung": "pbe_d3",
+ "stage": "R0 stage 1b",
+ "supercell": [
+  2,
+  2,
+  2
+ ],
+ "displacement": 1,
+ "kpts": [
+  4,
+  4,
+  4
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "system": "site_N3C_DV",
+ "stage": "S1 second-shell check (PBE-D3, 3x3x1 k)",
+ "start": "S0 geometry of graphene/_ref/site_N3C_DV_tight",
+ "displaced_atoms": [
+  29,
+  30,
+  32,
+  39,
+  42,
+  49,
+  51,
+  52
+ ],
+ "displaced_labels": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C"
+ ],
+ "first_shell": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "delta_A": 0.01,
+ "chunk": "3/3",
+ "displacements": [
+  "disp_49yp.in",
+  "disp_49ym.in",
+  "disp_49zp.in",
+  "disp_49zm.in",
+  "disp_51xp.in",
+  "disp_51xm.in",
+  "disp_51yp.in",
+  "disp_51ym.in",
+  "disp_51zp.in",
+  "disp_51zm.in",
+  "disp_52xp.in",
+  "disp_52xm.in",
+  "disp_52yp.in",
+  "disp_52ym.in",
+  "disp_52zp.in",
+  "disp_52zm.in"
+ ]
+}

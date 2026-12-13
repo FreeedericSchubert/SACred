@@ -1,0 +1,15 @@
+{
+ "motif": "Cu-S2O:SV",
+ "enzyme": "xTB random sample, native: calibrated dG_H -0.41 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "spin_bare_hs",
+ "start": "relaxed DFT structure (bare), single point, starting moments {'S': 1, 'O': 1, 'Cu': 2} muB"
+}

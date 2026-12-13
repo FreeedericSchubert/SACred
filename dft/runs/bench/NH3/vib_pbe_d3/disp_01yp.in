@@ -1,0 +1,55 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'pw'
+  pseudo_dir = '~/sac_dft/pseudo_gbrv'
+  tprnfor = .true.
+  forc_conv_thr = 1.0d-4
+  etot_conv_thr = 1.0d-5
+  nstep = 200
+  max_seconds = 20400
+/
+&SYSTEM
+  ibrav = 0
+  nat = 4
+  ntyp = 2
+  ecutwfc = 40
+  ecutrho = 200
+  assume_isolated = 'mt'
+  occupations = 'smearing'
+  smearing = 'mv'
+  degauss = 0.01
+  vdw_corr = 'dft-d3'
+  dftd3_version = 4
+  nosym = .true.
+/
+&ELECTRONS
+  startingwfc = 'file'
+  startingpot = 'file'
+  conv_thr = 1.0d-10
+  mixing_beta = 0.1
+  mixing_ndim = 16
+  scf_must_converge = .false.
+  mixing_mode = 'local-TF'
+  electron_maxstep = 600
+/
+&IONS
+  upscale = 10
+  ion_dynamics = 'bfgs'
+/
+
+ATOMIC_SPECIES
+  N     14.007  n_pbe_v1.2.uspp.F.UPF
+  H      1.008  h_pbe_v1.4.uspp.F.UPF
+
+CELL_PARAMETERS angstrom
+     15.00000000     0.00000000     0.00000000
+      0.00000000    15.00000000     0.00000000
+      0.00000000     0.00000000    15.00000000
+
+ATOMIC_POSITIONS angstrom
+  N       7.49999998     7.26506732     7.69797693
+  H       7.50000000     8.22418953     7.30457575
+  H       8.32196436     6.79050607     7.30457515
+  H       6.67803566     6.79050608     7.30457516
+
+K_POINTS gamma

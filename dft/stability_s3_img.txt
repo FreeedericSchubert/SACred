@@ -1,0 +1,14 @@
+runs/graphene/Co-N3C_DV/esc_img_01
+runs/graphene/Co-N3C_DV/esc_img_02
+runs/graphene/Co-N3C_DV/esc_img_03
+runs/graphene/Co-N3C_DV/esc_img_04
+runs/graphene/Co-N3C_DV/esc_img_06
+runs/graphene/Co-N3C_DV/esc_img_08
+runs/graphene/Co-N3C_DV/esc_img_10
+runs/graphene/Co-N2OC_DV_NONC/esc_img_01
+runs/graphene/Co-N2OC_DV_NONC/esc_img_02
+runs/graphene/Co-N2OC_DV_NONC/esc_img_03
+runs/graphene/Co-N2OC_DV_NONC/esc_img_04
+runs/graphene/Co-N2OC_DV_NONC/esc_img_06
+runs/graphene/Co-N2OC_DV_NONC/esc_img_08
+runs/graphene/Co-N2OC_DV_NONC/esc_img_10

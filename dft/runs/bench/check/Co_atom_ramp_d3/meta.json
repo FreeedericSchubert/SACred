@@ -1,0 +1,7 @@
+{
+ "system": "Co_atom_ramp_d3",
+ "rung": "check",
+ "checks": "Co_atom/pbe",
+ "start": "U ramp: PBE+U 4 eV seeded d3 minority, then PBE (stage2.out) from that density, Gaussian 0.0005 Ry",
+ "stage": "R0 stage 1 checks"
+}

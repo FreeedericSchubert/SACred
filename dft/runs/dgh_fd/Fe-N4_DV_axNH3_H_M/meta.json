@@ -1,0 +1,17 @@
+{
+ "system": "Fe-N4:DV:ax=NH3",
+ "state": "H_M",
+ "stage": "harmonic dG_H (H-only finite differences)",
+ "start": "positions of graphene/Fe-N4_DV_axNH3/H_M/scf.in",
+ "k": "gamma",
+ "ih": 75,
+ "delta_A": 0.01,
+ "displacements": [
+  "disp_75xm.in",
+  "disp_75xp.in",
+  "disp_75ym.in",
+  "disp_75yp.in",
+  "disp_75zm.in",
+  "disp_75zp.in"
+ ]
+}

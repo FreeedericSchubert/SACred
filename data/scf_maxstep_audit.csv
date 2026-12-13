@@ -1,0 +1,6 @@
+file,role,maxstep,conv_thr,n_cycles,last_iters,last_acc_Ry,final_hit_maxstep,acc_gt_10x_thr,job_done,no_convergence_line,affects_rows,n_rows,used_in_dgh,note
+graphene/Cu-O3_SV/bare_nb/scf.out,bare candidate scf (energy),600,1e-07,0,,0.00169473,False,True,False,True,,0,False,"no convergence line, not finished; analyse.py skips it (energy nan)"
+graphene/Fe-NS2_SV/H_S/scf.out,H scf (energy),600,1e-07,1,600,0.00032407,True,True,True,False,Fe-NS2:SV|H_S,1,True,"H_S; 600/600 iterations, acc 3.2e-4 Ry; mag -0.38 (wandering moment)"
+graphene/Fe-O3_SV/H_M/scf.out,H scf (energy),600,1e-07,1,600,2.2e-06,True,True,True,False,Fe-O3:SV|H_M,1,True,"H_M; 600/600 iterations, acc 2.2e-6 Ry (close to thr, energy error ~1e-4 eV or less)"
+graphene/Fe-SO2_SV/bare/scf.out,bare candidate scf (energy) [= bare_ref],600,1e-07,1,600,0.0454416,True,True,True,False,Fe-SO2:SV|H_M,1,True,"bare_ref of Fe-SO2:SV; 600/600, acc 4.5e-2 Ry (badly unconverged); only H_M row relies on it"
+graphene/Ni-NO2_SV/bare_nb/scf.out,bare candidate scf (energy),600,1e-07,0,,8.73249,False,True,False,True,,0,False,"no convergence line, not finished; analyse.py skips it (energy nan)"

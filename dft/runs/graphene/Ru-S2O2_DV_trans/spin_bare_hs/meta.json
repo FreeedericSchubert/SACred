@@ -1,0 +1,16 @@
+{
+ "motif": "Ru-S2O2:DV:trans",
+ "enzyme": "xTB library: raw dG_H -0.13 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "spin_bare_hs",
+ "start": "relaxed DFT structure (bare), single point, starting moments {'O': 1, 'S': 1, 'Ru': 3} muB"
+}

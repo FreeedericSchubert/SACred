@@ -1,0 +1,38 @@
+{
+ "system": "Co-N3C:DV",
+ "stage": "S1 finite differences (PBE-D3, 3x3x1 k)",
+ "start": "S0 geometry of graphene/Co-N3C_DV/tight_bare (accepted.extxyz)",
+ "displaced_atoms": [
+  70,
+  41,
+  31,
+  50,
+  40
+ ],
+ "displaced_labels": [
+  "Co",
+  "C",
+  "N",
+  "N",
+  "N"
+ ],
+ "delta_A": 0.01,
+ "chunk": "1/2",
+ "displacements": [
+  "disp_70xp.in",
+  "disp_70xm.in",
+  "disp_70yp.in",
+  "disp_70ym.in",
+  "disp_70zp.in",
+  "disp_70zm.in",
+  "disp_41xp.in",
+  "disp_41xm.in",
+  "disp_41yp.in",
+  "disp_41ym.in",
+  "disp_41zp.in",
+  "disp_41zm.in",
+  "disp_31xp.in",
+  "disp_31xm.in",
+  "disp_31yp.in"
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "system": "Co_hcp",
+ "rung": "u4_d3",
+ "start": "as pbe",
+ "stage": "R0 stage 1",
+ "restart": "first run (job 26926241) aborted in checkallsym after 5 BFGS steps (magnetic state switching, a1-a2 angle drifted to 119.84 deg; output relax.out.1); restarted from its last cell set back to hexagonal"
+}

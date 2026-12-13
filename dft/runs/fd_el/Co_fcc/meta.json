@@ -1,0 +1,21 @@
+{
+ "system": "Co_fcc",
+ "stage": "electronic free energy, Fermi-Dirac (paper/metal_highT_lit.md)",
+ "start": "S0 geometry of bulk/Co_fcc_tight",
+ "T_K": [
+  300,
+  500,
+  700,
+  900,
+  1000,
+  1100,
+  1200,
+  1300,
+  1500
+ ],
+ "kpts": [
+  24,
+  24,
+  24
+ ]
+}

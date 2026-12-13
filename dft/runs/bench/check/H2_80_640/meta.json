@@ -1,0 +1,7 @@
+{
+ "system": "H2_80_640",
+ "rung": "check",
+ "checks": "H2/pbe",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1 checks"
+}

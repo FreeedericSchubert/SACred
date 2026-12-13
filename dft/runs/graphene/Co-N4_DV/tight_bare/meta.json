@@ -1,0 +1,16 @@
+{
+ "motif": "Co-N4:DV",
+ "enzyme": "benchmark: Co-N4 is the most studied HER single-atom site",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "tight_bare",
+ "start": "scf.in of Co-N4_DV/bare (Gamma-relaxed geometry), relaxed again at 3x3x1 k with tight thresholds (S0 protocol, B1 of paper/stability_plan.md)"
+}

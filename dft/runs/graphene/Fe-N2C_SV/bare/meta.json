@@ -1,0 +1,15 @@
+{
+ "motif": "Fe-N2C:SV",
+ "enzyme": "xTB random sample, native: calibrated dG_H -0.18 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  69
+ ],
+ "state": "bare",
+ "start": "GFN2-xTB geometry"
+}

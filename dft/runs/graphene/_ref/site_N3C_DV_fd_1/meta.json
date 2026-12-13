@@ -1,0 +1,33 @@
+{
+ "system": "site_N3C_DV",
+ "stage": "S1 finite differences (PBE-D3, 3x3x1 k)",
+ "start": "S0 geometry of graphene/_ref/site_N3C_DV_tight",
+ "displaced_atoms": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "displaced_labels": [
+  "C",
+  "N",
+  "N",
+  "N"
+ ],
+ "delta_A": 0.01,
+ "chunk": "1/2",
+ "displacements": [
+  "disp_41xp.in",
+  "disp_41xm.in",
+  "disp_41yp.in",
+  "disp_41ym.in",
+  "disp_41zp.in",
+  "disp_41zm.in",
+  "disp_31xp.in",
+  "disp_31xm.in",
+  "disp_31yp.in",
+  "disp_31ym.in",
+  "disp_31zp.in",
+  "disp_31zm.in"
+ ]
+}

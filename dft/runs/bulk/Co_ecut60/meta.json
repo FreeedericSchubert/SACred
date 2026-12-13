@@ -1,0 +1,7 @@
+{
+ "motif": "Co",
+ "state": "bulk",
+ "structure": "hcp",
+ "setting": "ecut60",
+ "start": "vc-relaxed bulk, single point"
+}

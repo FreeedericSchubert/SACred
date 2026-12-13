@@ -1,0 +1,3 @@
+window,pairs,dft_hits,base_rate,auc,picked,precision,recall,enrichment
+0.200,85,21,0.247,0.785,39,0.410,0.762,1.661
+0.300,85,34,0.400,0.788,46,0.587,0.794,1.467

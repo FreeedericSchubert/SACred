@@ -1,0 +1,51 @@
+check,quantity,setting,dft,ref,diff,unit,note
+cutoff,N2 re,40/200 Ry,1.1081,1.0977,0.010459,A,PBE; ref: experiment
+cutoff,H2 re,40/200 Ry,0.76154,0.74144,0.020097,A,PBE; ref: experiment
+cutoff,H2O rOH (re),40/200 Ry,0.97978,0.958,0.02178,A,PBE; ref: experiment
+cutoff,NH3 rNH,40/200 Ry,1.0274,1.012,0.015424,A,PBE; ref: experiment
+cutoff,H2O aHOH (equilibrium),40/200 Ry,103.66,104.48,-0.82074,deg,PBE; ref: experiment
+cutoff,NH3 aHNH,40/200 Ry,106.27,106.67,-0.40325,deg,PBE; ref: experiment
+cutoff,N2 + 3 H2 -> 2 NH3,40/200 Ry,-2.0931,-1.6929,-0.40025,eV,PBE; ref: DeltarH(0 K) minus ZPE difference
+cutoff,N2 re,40/400 Ry,1.1081,1.0977,0.010457,A,PBE; ref: experiment
+cutoff,H2 re,40/400 Ry,0.76153,0.74144,0.020095,A,PBE; ref: experiment
+cutoff,H2O rOH (re),40/400 Ry,0.97978,0.958,0.021776,A,PBE; ref: experiment
+cutoff,NH3 rNH,40/400 Ry,1.0274,1.012,0.015417,A,PBE; ref: experiment
+cutoff,H2O aHOH (equilibrium),40/400 Ry,103.66,104.48,-0.82007,deg,PBE; ref: experiment
+cutoff,NH3 aHNH,40/400 Ry,106.27,106.67,-0.40285,deg,PBE; ref: experiment
+cutoff,N2 + 3 H2 -> 2 NH3,40/400 Ry,-2.0931,-1.6929,-0.40026,eV,PBE; ref: DeltarH(0 K) minus ZPE difference
+cutoff,N2 re,60/480 Ry,1.108,1.0977,0.010346,A,PBE; ref: experiment
+cutoff,H2 re,60/480 Ry,0.76153,0.74144,0.020086,A,PBE; ref: experiment
+cutoff,H2O rOH (re),60/480 Ry,0.9797,0.958,0.021696,A,PBE; ref: experiment
+cutoff,NH3 rNH,60/480 Ry,1.0274,1.012,0.015363,A,PBE; ref: experiment
+cutoff,H2O aHOH (equilibrium),60/480 Ry,103.68,104.48,-0.80238,deg,PBE; ref: experiment
+cutoff,NH3 aHNH,60/480 Ry,106.27,106.67,-0.40432,deg,PBE; ref: experiment
+cutoff,N2 + 3 H2 -> 2 NH3,60/480 Ry,-2.0909,-1.6929,-0.39803,eV,PBE; ref: DeltarH(0 K) minus ZPE difference
+cutoff,N2 re,80/640 Ry,1.108,1.0977,0.010322,A,PBE; ref: experiment
+cutoff,H2 re,80/640 Ry,0.76152,0.74144,0.020082,A,PBE; ref: experiment
+cutoff,H2O rOH (re),80/640 Ry,0.97967,0.958,0.021669,A,PBE; ref: experiment
+cutoff,NH3 rNH,80/640 Ry,1.0274,1.012,0.015361,A,PBE; ref: experiment
+cutoff,H2O aHOH (equilibrium),80/640 Ry,103.68,104.48,-0.79942,deg,PBE; ref: experiment
+cutoff,NH3 aHNH,80/640 Ry,106.27,106.67,-0.40295,deg,PBE; ref: experiment
+cutoff,N2 + 3 H2 -> 2 NH3,80/640 Ry,-2.0909,-1.6929,-0.398,eV,PBE; ref: DeltarH(0 K) minus ZPE difference
+CoO,E first SCF (PBE cell) - E stage-1 end,PBE-D3,0.042357,,,eV/2 CoO,
+CoO,E end - E stage-1 end,PBE-D3,0.03578,,,eV/2 CoO,negative: the stage-1 PBE-D3 run is not the lowest minimum
+CoO,volume (check end),PBE-D3,36.227,,,A^3/2 CoO,
+CoO,cell angle (check end),PBE-D3,28.966,33.557,-4.5912,deg,ref: cubic AFM-II cell
+CoO,volume (stage-1 end),PBE-D3,38.619,,,A^3/2 CoO,
+CoO,cell angle (stage-1 end),PBE-D3,30.416,33.557,-3.1412,deg,ref: cubic AFM-II cell
+Co atom,E(sigma->0) - F,"PBE, stage 1 (0.01 Ry, cubic box)",0.11396,,,eV,smearing correction of the stage-1 atom
+Co atom,E(sigma->0) - E(sigma->0) stage 1,"PBE, fixed",0.078012,,,eV,"negative: stage 1 puts the atom too high; SCF NOT converged, do not use"
+Co atom,last SCF accuracy,"PBE, fixed",0.90135,,,eV,"conv_thr 1e-10 Ry; SCF NOT converged, do not use"
+Co atom,cohesive energy,"PBE, fixed",5.669,4.4059,1.2632,eV/Co,"ref: DeltasubH(0 K); SCF NOT converged, do not use"
+Co atom,E(sigma->0) - E(sigma->0) stage 1,"PBE, Gaussian 0.002 Ry",0.030309,,,eV,"negative: stage 1 puts the atom too high; SCF NOT converged, do not use"
+Co atom,last SCF accuracy,"PBE, Gaussian 0.002 Ry",1.5102e-05,,,eV,"conv_thr 1e-10 Ry; SCF NOT converged, do not use"
+Co atom,cohesive energy,"PBE, Gaussian 0.002 Ry",5.6213,4.4059,1.2155,eV/Co,"ref: DeltasubH(0 K); SCF NOT converged, do not use"
+Co atom,E(sigma->0) - E(sigma->0) stage 1,"PBE, Gaussian 0.0005 Ry",-0.438,,,eV,negative: stage 1 puts the atom too high
+Co atom,last SCF accuracy,"PBE, Gaussian 0.0005 Ry",1.3606e-09,,,eV,conv_thr 1e-10 Ry
+Co atom,cohesive energy,"PBE, Gaussian 0.0005 Ry",5.153,4.4059,0.74714,eV/Co,ref: DeltasubH(0 K)
+Co atom,E(sigma->0) - E(sigma->0) stage 1,"PBE, U ramp d2, Gaussian 0.0005 Ry",-0.43461,,,eV,negative: stage 1 puts the atom too high
+Co atom,last SCF accuracy,"PBE, U ramp d2, Gaussian 0.0005 Ry",1.347e-09,,,eV,conv_thr 1e-10 Ry
+Co atom,cohesive energy,"PBE, U ramp d2, Gaussian 0.0005 Ry",5.1564,4.4059,0.75053,eV/Co,ref: DeltasubH(0 K)
+Co atom,E(sigma->0) - E(sigma->0) stage 1,"PBE, U ramp d3, Gaussian 0.0005 Ry",-0.43801,,,eV,negative: stage 1 puts the atom too high
+Co atom,last SCF accuracy,"PBE, U ramp d3, Gaussian 0.0005 Ry",1.1293e-09,,,eV,conv_thr 1e-10 Ry
+Co atom,cohesive energy,"PBE, U ramp d3, Gaussian 0.0005 Ry",5.153,4.4059,0.74714,eV/Co,ref: DeltasubH(0 K)

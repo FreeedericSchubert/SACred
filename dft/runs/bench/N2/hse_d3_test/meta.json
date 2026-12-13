@@ -1,0 +1,6 @@
+{
+ "system": "N2",
+ "rung": "hse_d3_test",
+ "start": "ASE g2 geometry (experimental), single point, slab settings",
+ "stage": "R0 stage 1"
+}

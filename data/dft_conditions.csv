@@ -3,13 +3,24 @@ Co-N2OC:DV:NONC,dG_H,Hdonor_C,H on the C donor,-0.017,
 Co-N2OC:DV:NONC,dG_H,Hdonor_O,H on the O donor,0.031,
 Co-N2OC:DV:NONC,dG_H,CH_HM,"H on Co, C donor hydrogenated",0.612,
 Co-N2OC:DV:NONC,dG_H,H_M,H on Co (reference),0.033,
+Co-N3C:DV,dG_H,Hdonor_C1,H on the C donor 1,-0.150,
+Co-N3C:DV,dG_H,Hdonor_N2,H on the N donor 2,0.806,
+Co-N3C:DV,dG_H,Hdonor_N3,H on the N donor 3,0.801,
+Co-N3C:DV,dG_H,Hdonor_N4,H on the N donor 4,0.739,
+Co-N3C:DV,dG_H,CH_HM,"H on Co, C donor hydrogenated",-0.117,
+Co-N3C:DV,dG_H,H_M,H on Co (reference),-0.045,
 Co-N2OC:DV:NONC,dG_cap,H2,H capping of the emptied site (2 H),-2.820,
 Co-N2OC:DV:NONC,dG_dem,H2,"acid demetalation, pH 0",-1.808,0.000
 Co-N2OC:DV:NONC,dG_cap,H4,H capping of the emptied site (4 H),-1.335,
 Co-N2OC:DV:NONC,dG_dem,H4,"acid demetalation, pH 0, +0.0 V vs RHE",-0.323,0.000
 Co-N2OC:DV:NONC,dG_dem,H4,"acid demetalation, pH 0, -0.2 V vs RHE",-0.723,-0.200
-Co-N4:DV,dG_cap,H2,H capping of the emptied site (2 H),,
-Co-N4:DV,dG_dem,H2,"acid demetalation, pH 0",,0.000
-Zn-NS2:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +0.34 eV, NEB barrier 0.38 eV)",,
-Ni-NS2:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +0.72 eV, NEB barrier 0.96 eV)",,
-Cu-N3:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +3.01 eV, NEB barrier 3.16 eV)",,
+Co-N3C:DV,dG_cap,H2,H capping of the emptied site (2 H),-3.391,
+Co-N3C:DV,dG_dem,H2,"acid demetalation, pH 0",-1.283,0.000
+Co-N3C:DV,dG_cap,H4,H capping of the emptied site (4 H),-2.896,
+Co-N3C:DV,dG_dem,H4,"acid demetalation, pH 0, +0.0 V vs RHE",-0.789,0.000
+Co-N3C:DV,dG_dem,H4,"acid demetalation, pH 0, -0.2 V vs RHE",-1.189,-0.200
+Co-N4:DV,dG_cap,H2,H capping of the emptied site (2 H),-2.886,
+Co-N4:DV,dG_dem,H2,"acid demetalation, pH 0",-1.015,0.000
+Zn-NS2:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +0.34 eV, NEB barrier 0.38 eV)",0.029,
+Ni-NS2:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +0.72 eV, NEB barrier 0.96 eV)",1.485,
+Cu-N3:SV,E_escape,ESC_end,"escape energy, DFT (xTB: +3.01 eV, NEB barrier 3.16 eV)",2.958,

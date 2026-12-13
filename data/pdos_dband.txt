@@ -1,0 +1,8 @@
+Co-N2OC_DV_NONC/pdos_k4_bare     pdos.tgz      eps_d  -0.79 eV  n_d up 4.19 dn 3.34 m_d +0.84
+Co-N2OC_DV_NONC/pdos_k4_bare     pdos_scf.tgz  eps_d  -0.81 eV  n_d up 4.19 dn 3.33 m_d +0.85
+Co-N2OC_DV_NONC/pdos_k4_H_M      pdos.tgz      eps_d  -1.19 eV  n_d up 3.83 dn 3.83 m_d +0.00
+Co-N2OC_DV_NONC/pdos_k4_H_M      pdos_scf.tgz  eps_d  -1.21 eV  n_d up 3.83 dn 3.83 m_d -0.00
+Co-N3C_DV/pdos_k4_bare           pdos.tgz      eps_d  -0.74 eV  n_d up 3.27 dn 4.21 m_d -0.94
+Co-N3C_DV/pdos_k4_bare           pdos_scf.tgz  eps_d  -0.75 eV  n_d up 3.27 dn 4.21 m_d -0.94
+Co-N3C_DV/pdos_k4_H_M            pdos.tgz      eps_d  -1.05 eV  n_d up 3.81 dn 3.82 m_d -0.00
+Co-N3C_DV/pdos_k4_H_M            pdos_scf.tgz  eps_d  -1.06 eV  n_d up 3.82 dn 3.82 m_d -0.01

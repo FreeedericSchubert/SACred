@@ -1,0 +1,15 @@
+{
+ "motif": "Ni-NO2:SV",
+ "enzyme": "re-relax of a site the bonding check flagged (fixed builder, 12-11)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "bare_nb",
+ "start": "GFN2-xTB geometry from the fixed builder (data/screen/xtb_rerelax)"
+}

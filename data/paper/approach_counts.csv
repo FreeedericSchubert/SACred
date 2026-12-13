@@ -1,0 +1,14 @@
+stage,count
+PDB entries with a d-block metal site,53868
+metal sites,291977
+representative sites (one copy per chemically equivalent group),198687
+... of the nine enzyme metals (V Mn Fe Co Ni Cu Zn Mo W),157472
+... that map onto a single or double vacancy,140331
+... of them in the enzymes of the four reactions (EC search),19776
+distinct metal + N/S/O/C arrangements in the PDB (>= 1 entry),256
+... with >= 5 entries,173
+xTB sites (scan + library),1155
+xTB sites from enzyme environments (scan),422
+xTB sites of the systematic library,733
+DFT sites with dG_H,122
+DFT sites with formation energy and dissolution potential,70

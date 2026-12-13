@@ -1,0 +1,10 @@
+runs/graphene/Co-N3C_DV/nloss_31
+runs/graphene/Co-N3C_DV/nloss_50
+runs/graphene/Co-N3C_DV/nloss_40
+runs/graphene/_ref/site_N3C_DV_nloss_31
+runs/graphene/_ref/site_N3C_DV_nloss_50
+runs/graphene/_ref/site_N3C_DV_nloss_40
+runs/graphene/Co-N2OC_DV_NONC/nloss_50
+runs/graphene/Co-N2OC_DV_NONC/nloss_41
+runs/graphene/_ref/site_N2OC_DV_NONC_nloss_50
+runs/graphene/_ref/site_N2OC_DV_NONC_nloss_41

@@ -6,7 +6,7 @@
   forc_conv_thr = 1.0d-3
   etot_conv_thr = 1.0d-4
   nstep = 200
-  max_seconds = 20400
+  max_seconds = 41999
   tefield = .true.
   dipfield = .true.
 /

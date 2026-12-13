@@ -1,0 +1,14 @@
+{
+ "system": "Co-N3C:DV",
+ "state": "nloss",
+ "removed_atom": 50,
+ "removed_symbol": "N",
+ "donors_S0": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "stage": "S2 N loss, stage A (Gamma relax + 3x3x1 SCF, bare protocol)",
+ "start": "S0 geometry of graphene/Co-N3C_DV/tight_bare (accepted.extxyz) without atom 50 (N)"
+}

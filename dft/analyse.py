@@ -2,11 +2,13 @@
 
     bash dft/sync.sh pull && python dft/analyse.py      # -> data/dgh_graphene.csv, data/dgh_mos2.csv, ranked tables
 
-dG_H = E(site+H) - E(site) - E(H2)/2 + 0.24 eV, all energies from the 3x3x1 SCF at the relaxed geometries.
+dG_H = E(site+H) - E(site) - E(H2)/2 + 0.24 eV, all energies from the 3x3x1 SCF at the relaxed geometries. E(site) is
+the lowest bare configuration (bare_ref), including a lower spin state from the Block 4 check (dft/spin.py).
 0.24 eV is the zero-point and entropy correction of Norskov et al., J. Electrochem. Soc. 152, J23 (2005).
 Per H structure the table also says where the H ended up (its nearest atom), so an H that left the metal
 or the S during the relaxation is not mistaken for the intended site, and whether the metal stayed in the
-vacancy (largest M-donor distance).
+vacancy (largest M-donor distance; site_check_bare / site_check / site_ok from materials/graphene/check_sites.py
+classify: ok, left, partial (donor bonds broken), extra (bonded to a non-donor sheet atom)).
 
 Stability of the metal in the site (data/stability_graphene.csv): E_f = E(site with M) - E(site without M)
 - E(bulk M per atom), < 0 if the single atom is more stable in the site than in its bulk metal (no driving
@@ -22,13 +24,21 @@ import numpy as np
 import pandas as pd
 from ase.io import read
 
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "materials", "graphene"))
+from check_sites import classify   # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ml", "al"))
+from scf_ok import cycles   # noqa: E402
+
 RY = 13.605693123     # eV
 DG_CORR = 0.24        # eV
+SPIN_LOWER = 0.05     # eV: a spin state this far below counts (Block 4, rule fixed before the runs; dft/spin.py)
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUNS = os.path.join(HERE, "runs", "graphene")
 OUT = os.path.join(HERE, "..", "data", "dgh_graphene.csv")
 OUT_MOS2 = os.path.join(HERE, "..", "data", "dgh_mos2.csv")
 OUT_STAB = os.path.join(HERE, "..", "data", "stability_graphene.csv")
+OUT_SUPERSEDED = os.path.join(HERE, "..", "data", "dgh_graphene_superseded.csv")
 MOS2 = os.path.join(HERE, "runs", "mos2")
 BULK = os.path.join(HERE, "runs", "bulk")
 BOHR = 0.529177       # A
@@ -39,12 +49,28 @@ DISSOLUTION = {"V": (-1.175, 2), "Mn": (-1.185, 2), "Fe": (-0.447, 2), "Co": (-0
                "Ru": (0.455, 2), "Pt": (1.18, 2)}
 
 
+def scf_final_converged(path, text):
+    """Strict test of the last SCF cycle in an output (maxstep from the run's own scf.in / relax.in, default 100)."""
+    d, f = os.path.split(path)
+    inp = ""
+    for n in (f.replace(".out", ".in"), "scf.in", "relax.in"):
+        if os.path.exists(os.path.join(d, n)):
+            inp = open(os.path.join(d, n)).read()
+            break
+    c = cycles(text, inp)
+    return bool(c) and c[-1]
+
+
 def scf_energy(path):
     """(energy in eV, total magnetization) of a converged scf.out, else (nan, nan)."""
     if not os.path.exists(path):
         return np.nan, np.nan
     text = open(path).read()
     if "convergence has been achieved" not in text or "JOB DONE" not in text:
+        return np.nan, np.nan
+    # 12-12: scf_must_converge = .false. prints "convergence has been achieved" also at electron_maxstep; the final
+    # SCF cycle counts only if it took fewer than maxstep iterations (ml/al/scf_ok.py; audit data/scf_maxstep_audit.csv)
+    if not scf_final_converged(path, text):
         return np.nan, np.nan
     e = float(re.findall(r"!\s+total energy\s+=\s+(-?\d+\.\d+)", text)[-1]) * RY
     mag = re.findall(r"total magnetization\s+=\s+(-?\d+\.\d+)", text)
@@ -153,7 +179,8 @@ def describe(atoms, meta):
     d = atoms.get_distances(im, idon, mic=True)
     carbons = [a.index for a in atoms if a.symbol == "C"]
     height = atoms.positions[im, 2] - np.median(atoms.positions[carbons, 2])
-    row = {"max_M_X": d.max(), "M_height": height}
+    c = classify(atoms, im, idon)
+    row = {"max_M_X": d.max(), "M_height": height, "site_check": c["kind"] if c else "ok"}
     if "ih" in meta:
         dh = atoms.get_distances(meta["ih"], range(len(atoms)), mic=True)
         dh[meta["ih"]] = np.inf
@@ -171,13 +198,23 @@ def main():
             continue
         # reference: the lowest bare configuration found (e.g. bare_Sdown, started from a relaxed H geometry,
         # when a donor moved during H adsorption); bare_ref says which one
+        # (12-12: bare_nb from the fixed builder joins as one more configuration; a broken bare that lies lower stays the
+        # reference, since it is the site's ground state, and site_ok then marks the site as not stable as built)
         bares = sorted(glob.glob(os.path.join(motif_dir, "bare*")))
         energies = {b: scf_energy(os.path.join(b, "scf.out")) for b in bares}
         done = [b for b in bares if np.isfinite(energies[b][0])]
         bare = min(done, key=lambda b: energies[b][0]) if done else os.path.join(motif_dir, "bare")
+        geometry = bare
+        # Block 4: a spin single point at a relaxed bare geometry (spin_<bare>_<start>) more than SPIN_LOWER below the
+        # lowest relaxed bare configuration replaces it, when the relaxation in that state fell back (Fe-N2OC)
+        for sp in sorted(glob.glob(os.path.join(motif_dir, "spin_bare*"))):
+            e_sp = scf_energy(os.path.join(sp, "relax.out"))
+            if done and e_sp[0] < energies[bare][0] - SPIN_LOWER:
+                energies[sp], bare = e_sp, sp
+                geometry = os.path.join(motif_dir, os.path.basename(sp)[len("spin_"):].rsplit("_", 1)[0])
         meta = json.load(open(os.path.join(motif_dir, "bare", "meta.json")))
         e0, m0 = energies.get(bare, (np.nan, np.nan))
-        at0 = final_atoms(bare)
+        at0 = final_atoms(geometry)
         base = {"motif": meta["motif"], "enzyme": meta["enzyme"], "bare_ref": os.path.basename(bare),
                 "E_bare": e0, "mag_bare": m0,
                 "bare_states_pending": " ".join(os.path.basename(b) for b in bares if b not in done)}
@@ -194,6 +231,20 @@ def main():
             row["dG_H"] = row["dE_H"] + DG_CORR
             rows.append(row)
     df = pd.DataFrame(rows)
+    # 12-12: an H state re-relaxed from the fixed builder (<state>_nb) replaces its old run once it has finished, so each
+    # H position counts once (a best-of-two would inflate the hit rates); state is the H position, run the directory.
+    # The replaced rows go to OUT_SUPERSEDED.
+    # site_ok: the bare site and this H state are still the built site (check_sites.classify: no donor bond broken,
+    # no bond to a non-donor sheet atom; 12-11). Rankings below and downstream use only site_ok rows.
+    df["site_ok"] = (df.get("site_check_bare") == "ok") & (df.get("site_check") == "ok")
+    df["run"] = df.state
+    df["state"] = df.state.str.replace(r"_nb$", "", regex=True)
+    nb = df.run.str.endswith("_nb")
+    df["_rank"] = np.where(nb & df.E_H.notna(), 0, np.where(nb, 2, 1))
+    order = df.sort_values("_rank", kind="stable")
+    keep = ~order.duplicated(["motif", "state"])
+    order[~keep].drop(columns="_rank").to_csv(OUT_SUPERSEDED, index=False, float_format="%.4f")
+    df = order[keep].sort_index().drop(columns="_rank")
     df = df.join(stability(df), on="motif")
     df.to_csv(OUT, index=False, float_format="%.4f")
     done = df.dropna(subset=["dG_H"]).copy()
@@ -203,9 +254,12 @@ def main():
     if len(done):
         done["absdG"] = done["dG_H"].abs()
         cols = ["motif", "state", "dG_H", "E_f", "U_diss", "bare_ref", "H_partner", "H_dist", "mag_bare", "mag_H",
-                "max_M_X", "bare_states_pending"]
+                "max_M_X", "site_check_bare", "site_check", "bare_states_pending"]
         cols = [c for c in cols if c in done]
-        print(done.sort_values("absdG")[cols].to_string(index=False, float_format="%.2f"))
+        print(done[done.site_ok].sort_values("absdG")[cols].to_string(index=False, float_format="%.2f"))
+        bad = done[~done.site_ok]
+        print("\nNot the built site (site_ok False; %d H states of %d motifs):" % (len(bad), bad.motif.nunique()))
+        print(bad.sort_values("absdG")[cols].to_string(index=False, float_format="%.2f"))
     mos2()
 
 

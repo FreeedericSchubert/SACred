@@ -1,0 +1,7 @@
+{
+ "system": "CoO_pbe_d3_from_pbe",
+ "rung": "check",
+ "checks": "CoO/pbe_d3",
+ "start": "final cell and positions of CoO/pbe",
+ "stage": "R0 stage 1 checks"
+}

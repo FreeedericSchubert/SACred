@@ -1,0 +1,14 @@
+{
+ "system": "Co-N2OC:DV:NONC",
+ "state": "nloss",
+ "removed_atom": 41,
+ "removed_symbol": "N",
+ "donors_S0": [
+  40,
+  50,
+  41,
+  31
+ ],
+ "stage": "S2 N loss, stage A (Gamma relax + 3x3x1 SCF, bare protocol)",
+ "start": "S0 geometry of graphene/Co-N2OC_DV_NONC/tight_bare without atom 41 (N)"
+}

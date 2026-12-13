@@ -1,0 +1,7 @@
+system,run,target_mag,E_S0_eV,E_pbe_eV,mag_pbe,E_hse_eV,mag_hse,E_hse_last_eV,dexx_last_Ry,absmag_hse,exx_converged,exx_steps,wall_h_fixed,wall_h_pbe,wall_h_hse,flag,E_hse_minus_pbe_eV
+Co-N3C:DV,graphene/Co-N3C_DV/hse_sg15b,0.63000,-15361.35703,-14898.04616,0.45000,,0.10000,-14889.21348,0.00008,4.17000,False,51,0.17452,0.07581,11.71667,free PBE left the start state,
+Co-N3C:DV,graphene/Co-N3C_DV/hse_sg15b_m117,1.17000,-15361.35703,-14898.04616,0.45000,,0.10000,-14889.20771,0.00008,4.30000,False,48,0.19382,0.12584,,free PBE left the start state,
+Co-N3C:DV,graphene/Co-N3C_DV/hse_sg15c,0.63000,-15361.35703,-14898.04616,0.45000,-14889.25831,0.14000,-14889.25831,0.00000,3.75000,True,174,0.18010,0.07843,11.56667,free PBE left the start state; HSE moment differs from PBE,8.78785
+site_N3C_DV,graphene/_ref/site_N3C_DV_hse_sg15b,1.01000,-11297.13506,-11207.32435,0.90000,-11199.76748,1.00000,-11199.76748,0.00000,10.18000,True,19,0.16722,0.04601,3.91667,free PBE left the start state,7.55687
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/hse_sg15b,0.69000,-15525.13394,-15060.29593,0.55000,,1.10000,-15051.34388,0.00001,5.60000,False,24,0.31523,0.05969,5.66667,free PBE left the start state,
+site_N2OC_DV_NONC,graphene/_ref/site_N2OC_DV_NONC_hse_sg15b,1.78000,-11462.03363,-11370.97356,1.84000,-11363.23847,2.00000,-11363.23847,0.00000,9.45000,True,21,0.17788,0.06059,4.48333,HSE moment differs from PBE,7.73509

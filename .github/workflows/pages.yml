@@ -28,8 +28,11 @@ jobs:
           mkdir -p notebooks/public
           cp data/dgh_graphene.csv data/stability_graphene.csv data/xtb_scan.csv data/xtb_offsets.csv \
              data/xtb_supports.csv data/xtb_reactions.csv data/literature_check_final.json \
+             data/bench_stage1.csv data/bench_thermo_pbe_d3.csv data/stability_b1.csv data/stability_b1_s2.csv \
+             data/stability_b1_s2_dg.csv data/stability_b4_sinks.csv data/stability_s3_gate.csv \
              notebooks/assets/gallery.json notebooks/assets/sacred_logo.webp notebooks/assets/md_pyrolysis_1500K.mp4 \
              site/zoom_viewer.html notebooks/public/
+          cp -r site/viewer/public/data notebooks/public/viewer_data   # 3D viewer tab: sites, paths, modes, PDOS
       - name: Export
         working-directory: notebooks
         run: uvx marimo@0.25.2 export html-wasm sacred.py -o ../build --mode run --no-sandbox

@@ -1,0 +1,7 @@
+{
+ "motif": "Ni",
+ "state": "bulk",
+ "structure": "fcc",
+ "setting": "ecut60",
+ "start": "vc-relaxed bulk, single point"
+}

@@ -11,9 +11,9 @@ case "$1" in
 push)
     tar -C curta -cf - step.py submit.sh mos2_h.py mos2_fe.py | ssh curta "mkdir -p $REMOTE && tar -C $REMOTE -xf -"
     tar -C . -cf - --exclude='*.out' --exclude='*.out.*' runs | ssh curta "tar -C $REMOTE --skip-old-files -xf -" ;;
-pull)
-    ssh curta "cd $REMOTE && find runs \( -name '*.out' -o -name 'relax.out.*' -o -name scf.in -o -name meta.json \) -print0 | tar -cf - --null -T -" \
-        | tar -C . -xf - ;;
+pull)    # compressed, with keepalive: a laptop that sleeps mid-transfer otherwise leaves the pull hanging
+    ssh -o ServerAliveInterval=15 -o ServerAliveCountMax=4 curta "cd $REMOTE && find runs \( -name '*.out' -o -name 'relax.out.*' -o -name scf.in -o -name meta.json -o -name '*Hubbard_parameters.dat' \) -print0 | tar -czf - --null -T -" \
+        | tar -C . -xzf - ;;
 xtb)
     ssh curta "cd $REMOTE/xtb && find data/screen -type f -mmin -${2:-1000000} -print0 | tar -cf - --null -T -" \
         | tar -C .. --keep-newer-files -xf - ;;   # a local retry (xtb_scan.py retry) is newer: kept

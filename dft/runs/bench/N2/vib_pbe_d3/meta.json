@@ -1,0 +1,7 @@
+{
+ "system": "N2",
+ "rung": "pbe_d3",
+ "stage": "R0 stage 1b",
+ "start": "relaxed geometry of bench/N2/pbe_d3",
+ "delta_A": 0.01
+}

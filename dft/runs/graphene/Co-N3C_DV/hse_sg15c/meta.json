@@ -1,0 +1,6 @@
+{
+ "system": "Co-N3C:DV",
+ "start": "as graphene/Co-N3C_DV/hse_sg15b (S0 geometry, SG15 80 Ry, Gamma; tot_magnetization 0.63, then free PBE-D3 and HSE06-D3), 48 h",
+ "target_mag": 0.63,
+ "stage": "HSE06-D3 site differences, long Co-N3C run"
+}

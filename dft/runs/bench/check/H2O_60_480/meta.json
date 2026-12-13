@@ -1,0 +1,7 @@
+{
+ "system": "H2O_60_480",
+ "rung": "check",
+ "checks": "H2O/pbe",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1 checks"
+}

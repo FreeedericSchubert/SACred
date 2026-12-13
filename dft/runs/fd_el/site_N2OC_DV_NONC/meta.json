@@ -1,0 +1,11 @@
+{
+ "system": "site_N2OC_DV_NONC",
+ "stage": "electronic free energy, Fermi-Dirac (paper/metal_highT_lit.md)",
+ "start": "S0 geometry of graphene/_ref/site_N2OC_DV_NONC_tight",
+ "T_K": [
+  700,
+  1000,
+  1300
+ ],
+ "kpts": "as S0"
+}

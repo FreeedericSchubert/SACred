@@ -1,0 +1,7 @@
+{
+ "system": "N2_40_400",
+ "rung": "check",
+ "checks": "N2/pbe",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1 checks"
+}

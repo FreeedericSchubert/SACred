@@ -1,0 +1,17 @@
+{
+ "motif": "Fe-NO3:DV",
+ "enzyme": "non-heme diiron Fe, 7 entries (5JSK)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "pdos_scf_bare",
+ "start": "bare/scf.in (3x3x1 SCF, bare_ref)",
+ "note": "projwfc.x PDOS on the 3x3x1 SCF (d-band descriptor test)"
+}

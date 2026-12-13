@@ -1,0 +1,6 @@
+{
+ "system": "N2",
+ "rung": "pbe",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1"
+}

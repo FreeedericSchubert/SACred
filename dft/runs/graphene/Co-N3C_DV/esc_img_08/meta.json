@@ -1,0 +1,17 @@
+{
+ "system": "Co-N3C:DV",
+ "state": "esc_img_08",
+ "stage": "S3 path image (3x3x1 SCF single point, bare thresholds; MACE frames, not a NEB)",
+ "start": "IDPP image 8 of 12 (ASE, mic, anchor fixed) between graphene/Co-N3C_DV/bare and graphene/Co-N3C_DV/esc_end; S0 starting moments",
+ "image": 8,
+ "n_segments": 12,
+ "s": 0.6667,
+ "checks": {
+  "r_inplane_A": 3.551,
+  "height_A": 2.366,
+  "d_Co_min_A": 2.635,
+  "Co_nearest": "C2.63",
+  "d_XX_min_A": 1.341
+ },
+ "parent": "graphene/Co-N3C_DV/bare/scf.out"
+}

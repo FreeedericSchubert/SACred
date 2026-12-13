@@ -1,0 +1,7 @@
+{
+ "system": "Co_atom_fixed",
+ "rung": "check",
+ "checks": "Co_atom/pbe",
+ "start": "isolated atom, box 15.0 x 15.5 x 16.0 A, integer occupations",
+ "stage": "R0 stage 1 checks"
+}

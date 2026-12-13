@@ -1,0 +1,14 @@
+{
+ "system": "Cu-N4:DV",
+ "state": "nloss",
+ "removed_atom": 31,
+ "removed_symbol": "N",
+ "donors_S0": [
+  31,
+  40,
+  41,
+  50
+ ],
+ "stage": "B1 round 2: S2 N loss, stage A (Gamma relax + 3x3x1 SCF, bare protocol)",
+ "start": "S0 geometry of graphene/Cu-N4_DV/tight_bare without atom 31 (N)"
+}

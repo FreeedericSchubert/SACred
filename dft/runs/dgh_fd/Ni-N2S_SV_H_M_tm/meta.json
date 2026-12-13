@@ -1,0 +1,18 @@
+{
+ "system": "Ni-N2S:SV",
+ "state": "H_M",
+ "stage": "harmonic dG_H (H-only finite differences)",
+ "start": "positions of graphene/Ni-N2S_SV/H_M/scf.in",
+ "k": "gamma",
+ "ih": 72,
+ "delta_A": 0.01,
+ "displacements": [
+  "disp_72xm.in",
+  "disp_72xp.in",
+  "disp_72ym.in",
+  "disp_72yp.in",
+  "disp_72zm.in",
+  "disp_72zp.in"
+ ],
+ "spin": "nspin 1 (Gamma relaxation non-magnetic)"
+}

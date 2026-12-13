@@ -1,0 +1,18 @@
+{
+ "motif": "Co-N2OC:DV:NONC",
+ "enzyme": "xTB scan: calibrated dG_H -0.07 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  67
+ ],
+ "state": "conv_cell9_H_M",
+ "start": "relaxed DFT structure (H_M), single point",
+ "ih": 71,
+ "setting": "cell9"
+}

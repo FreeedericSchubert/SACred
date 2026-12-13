@@ -31,9 +31,17 @@ Z_SHEET = 8.0
 METALS = {"Sc", "Ti", "V", "Cr", "Mn", "Fe", "Co", "Ni", "Cu", "Zn", "Y", "Zr", "Nb", "Mo", "Tc", "Ru", "Rh", "Pd",
           "Ag", "Cd", "Hf", "Ta", "W", "Re", "Os", "Ir", "Pt", "Au", "Hg"}   # 3d, 4d, 5d transition metals
 DV_ISOMERS = {"cis5": (0, 2), "cis6": (0, 1), "trans": (0, 3)}   # positions of the minority/second donor pair
-BOND = {"N": 1.90, "C": 1.90, "O": 1.95, "S": 2.20, "Se": 2.35}   # target M-X (A) for the starting metal height
-S_LIFT = {"DV": 1.0, "SV": 0.5}   # S/Se start this far above the sheet: in plane a C-S bond would be 1.42 A
-H_RANGE = {"DV": (0.0, 1.0), "SV": (0.8, 2.5)}   # allowed starting heights of the metal above the sheet (A)
+BOND = {"N": 1.90, "C": 1.90, "O": 1.95, "S": 2.20, "Se": 2.35}   # target M-X (A) for Co (3d); other metals below
+R_METAL = {"Sc": 1.70, "Ti": 1.60, "V": 1.53, "Cr": 1.39, "Mn": 1.39, "Fe": 1.32, "Co": 1.26, "Ni": 1.24, "Cu": 1.32,
+           "Zn": 1.22, "Y": 1.90, "Zr": 1.75, "Nb": 1.64, "Mo": 1.54, "Tc": 1.47, "Ru": 1.46, "Rh": 1.42, "Pd": 1.39,
+           "Ag": 1.45, "Cd": 1.44, "Hf": 1.75, "Ta": 1.70, "W": 1.62, "Re": 1.51, "Os": 1.44, "Ir": 1.41, "Pt": 1.36,
+           "Au": 1.36, "Hg": 1.32}   # covalent radii (Cordero 2008, A)
+BOND_SCALE = 0.5        # M-X target = BOND[X] + 0.5 (r_M - r_Co): Mo-N 2.04, W-N 2.08, Zn-N 1.88 A (12-11; was BOND for all)
+D_CC = 1.424            # C-C in the sheet (A)
+D_CX = {"S": 1.78, "Se": 1.94}   # C-S/Se bond (A): S/Se is lifted until both its C bonds have this length
+                                # (sqrt(1.78^2 - 1.42^2) = 1.07 A; 12-11, was 0.5 A in SV -> C-S 1.51 A, 1.0 A in DV)
+H_RANGE = {"DV": (0.0, 2.0), "SV": (0.8, 3.0)}   # allowed starting heights of the metal above the sheet (A);
+                        # 12-11: DV up to 2.0 (was 1.0), SV up to 3.0 (was 2.5), so a metal over lifted S donors reaches M-S
 D_MH = 1.55             # starting M-H distance (A)
 D_SH = 1.36             # starting S-H distance (A)
 RATTLE = 0.02           # random displacement (A) so relaxations do not start on a symmetric saddle
@@ -89,7 +97,7 @@ def _assign_dv(donors, isomer):
     raise ValueError("give the d1..d4 order explicitly for %s" % donors)
 
 
-def build(motif, seed=0):
+def build(motif, seed=0, gate=True):
     """Bare site: (atoms, info); info = the parsed motif plus imetal and idonors (atom indices)."""
     m = parse(motif)
     atoms = graphene()
@@ -113,12 +121,11 @@ def build(motif, seed=0):
     elements = m["donors"] if m["site"] == "SV" else _assign_dv(m["donors"], m["isomer"])
     for k, el in zip(dangling, elements):
         atoms[k].symbol = el
-        if el in ("S", "Se"):        # large donors pucker towards the metal side
-            atoms.positions[k, 2] += S_LIFT[m["site"]]
+    off = place_donors(atoms, hole, dangling, elements, removed, m["metal"], m["site"])
     keep = [k for k in range(len(atoms)) if k not in removed]
     donor_pos = atoms.positions[dangling].copy()
     atoms = atoms[keep]
-    metal_pos = hole + [0, 0, metal_height(hole, donor_pos, elements, m["site"])]
+    metal_pos = hole + off
     atoms += Atoms(m["metal"], positions=[metal_pos])
     if m["axial"]:
         atoms += axial_ligand(m["axial"], metal_pos)
@@ -126,17 +133,79 @@ def build(motif, seed=0):
     atoms.positions += rng.normal(0, RATTLE, atoms.positions.shape)
     imetal = [a.index for a in atoms if a.symbol == m["metal"]][0]
     idonor = [int(np.argmin(np.linalg.norm(atoms.positions - p, axis=1))) for p in donor_pos]
+    if gate:
+        lig = [k for k in range(imetal + 1, len(atoms)) if atoms[k].symbol != "H"]   # axial ligand donor (N/O)
+        bad = gate_faults(atoms, imetal, idonor + lig)
+        if bad:
+            raise ValueError("%s: start geometry fails the bonding gate: %s" % (motif, bad))
     return atoms, dict(m, imetal=imetal, idonors=idonor)
 
 
-def metal_height(hole, donor_pos, elements, site):
-    """Height above the sheet that best matches the target M-X bond lengths (least squares on a grid)."""
-    hs = np.arange(*H_RANGE[site], 0.01)
-    target = np.array([BOND[el] for el in elements])
-    d = np.linalg.norm(hole[None, None, :2] - donor_pos[None, :, :2], axis=2)
-    dz = hs[:, None] - (donor_pos[None, :, 2] - hole[2])
-    err = ((np.sqrt(d ** 2 + dz ** 2) - target) ** 2).sum(axis=1)
-    return hs[int(np.argmin(err))]
+def gate_faults(atoms, imetal, idonors):
+    """Bonding gate on a start geometry (materials/graphene/check_sites.py): no C with 5 bonds, no too-close pair,
+    metal bonded to all donors and to nothing else (an axial ligand counts as a donor), no planar metal with >= 5 bonds.
+    O/S/N donors bonded to 2-3 C plus the metal are accepted (dative donor)."""
+    from check_sites import check
+    r = check(atoms, idonors)
+    flags = set(r["flags"].split()) - {"Xover"}
+    if r["M_cn"] < len(idonors):
+        flags.add("Mlow")
+    return (" ".join(sorted(flags)) + "; " + r["notes"]) if flags else ""
+
+
+W_MX = 4.0              # weight of the M-X terms against the C-S terms in place_donors
+C_GAP = 1.15            # no non-donor C/N/O closer to the metal than 1.15 x (r_M + r_C) at the start
+
+
+def place_donors(atoms, hole, dangling, elements, removed, metal, site):
+    """Metal position and S/Se donor positions (in place) by least squares. Every S/Se moves outward from the hole
+    and up (dr, dz) so that its two C bonds approach D_CX; the metal (height h, small lateral shift) so that all M-X
+    bonds approach bond_target and no other C/N/O comes closer than C_GAP x (r_M + r_C) (the DV pentagon diagonal:
+    large metals go above the plane). N/O/C donors stay in the plane. Returns the metal offset from the hole.
+    (12-11: replaces a fixed vertical S lift and a metal on the axis, which left mixed S/N SV sites with M-S
+    1.5-1.8 A, C-S 1.51 A, and Mo/W in DV planar with M-X 1.83 A.)"""
+    from scipy.optimize import minimize
+    soft = [n for n, el in enumerate(elements) if el in D_CX]
+    p0 = atoms.positions[dangling].copy() - hole
+    radial = p0 * [1, 1, 0] / np.linalg.norm(p0[:, :2], axis=1)[:, None]
+    cn = {n: atoms.positions[[j for j in neighbours(atoms, dangling[n]) if j not in removed and j not in dangling]] - hole
+          for n in soft}
+    dh = np.linalg.norm(atoms.positions - hole, axis=1)
+    other = atoms.positions[[j for j in range(len(atoms)) if dh[j] < 3.2 and j not in removed and j not in dangling]] - hole
+    gap = C_GAP * (R_METAL[metal] + 0.76)
+    target = np.array([bond_target(metal, el) for el in elements])
+    lo, hi = H_RANGE[site]
+
+    def pos(x):
+        p = p0.copy()
+        for q, n in enumerate(soft):
+            p[n] += x[3 + 2 * q] * radial[n] + [0, 0, x[4 + 2 * q]]
+        return p
+
+    def err(x):
+        p, mp = pos(x), np.array([x[1], x[2], x[0]])
+        e = W_MX * ((np.linalg.norm(p - mp, axis=1) - target) ** 2).sum()
+        e += W_MX * (np.clip(gap - np.linalg.norm(other - mp, axis=1), 0, None) ** 2).sum()
+        for n in soft:
+            e += ((np.linalg.norm(cn[n] - p[n], axis=1) - D_CX[elements[n]]) ** 2).sum()
+        return e
+
+    best = None
+    for h0 in np.linspace(lo, hi, 4):          # a few starts: the problem has an in-plane and an out-of-plane minimum
+        x0 = [h0, 0.0, 0.0] + [0.0, np.sqrt(D_CX["S"] ** 2 - D_CC ** 2)] * len(soft)
+        bounds = [(lo, hi), (-0.4, 0.4), (-0.4, 0.4)] + [(-0.3, 0.6), (0.0, 1.8)] * len(soft)
+        r = minimize(err, x0, bounds=bounds, method="L-BFGS-B")
+        if best is None or r.fun < best.fun - 1e-9:
+            best = r
+    x = best.x
+    atoms.positions[dangling] = pos(x) + hole
+    return np.array([x[1], x[2], x[0]])
+
+
+def bond_target(metal, el):
+    return BOND[el] + BOND_SCALE * (R_METAL[metal] - R_METAL["Co"])
+
+
 
 
 def axial_ligand(name, metal_pos):

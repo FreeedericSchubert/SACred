@@ -1,0 +1,6 @@
+{
+ "system": "NH3",
+ "rung": "hse_d3",
+ "start": "PBE-D3 geometry of bench/NH3/pbe_d3",
+ "stage": "R0 stage 2"
+}

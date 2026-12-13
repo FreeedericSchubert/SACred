@@ -1,0 +1,14 @@
+runs/dgh_fd/Cr-S2O2_DV_trans_H_M_tm
+runs/dgh_fd/Cu-NO3_DV_H_M_tm
+runs/dgh_fd/Cu-NOC_SV_H_M_tm
+runs/dgh_fd/Cu-NS2_SV_H_M_tm
+runs/dgh_fd/Cu-O3_SV_H_M_tm
+runs/dgh_fd/Cu-S3_SV_H_M_tm
+runs/dgh_fd/Fe-N2S_SV_H_M_tm
+runs/dgh_fd/Fe-O4_DV_H_M_tm
+runs/dgh_fd/Mo-NS2O_DV_SNSO_H_M_tm
+runs/dgh_fd/Mo-NS3_DV_H_M_tm
+runs/dgh_fd/Ni-N2S2_DV_cis6_H_S_tm
+runs/dgh_fd/Ni-N2S_SV_H_M_tm
+runs/dgh_fd/Ni-S2C_SV_H_M_tm
+runs/dgh_fd/V-O3_SV_H_M_tm

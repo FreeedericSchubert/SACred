@@ -1,0 +1,6 @@
+runs/graphene/Co-N3C_DV/tight_bare
+runs/graphene/_ref/site_N3C_DV_tight
+runs/graphene/Co-N2OC_DV_NONC/tight_bare
+runs/graphene/_ref/site_N2OC_DV_NONC_tight
+runs/bulk/Co_tight
+runs/bulk/Co_fcc_tight

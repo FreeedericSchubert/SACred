@@ -1,0 +1,27 @@
+{
+ "system": "Co-N3C:DV",
+ "state": "esc_end_hs",
+ "stage": "S3 Co-escape endpoint (Gamma relax + 3x3x1 SCF, bare protocol)",
+ "start": "empty-site S0 geometry (graphene/_ref/site_N3C_DV_tight) + Co 1.60 A above the C6 hollow, starting moments {'N': 1, 'Co': 3} muB",
+ "hexagon_centre_A": [
+  16.0605,
+  7.8651,
+  7.9994
+ ],
+ "hexagon_atoms": [
+  53,
+  54,
+  55,
+  64,
+  65,
+  66
+ ],
+ "r_inplane_from_site_A": 5.369,
+ "Co_start_A": [
+  16.0605,
+  7.8651,
+  9.5977
+ ],
+ "constraint": "Co if_pos 0 0 1 (as make_inputs.escape_end)",
+ "parent": "graphene/Co-N3C_DV/bare/scf.out"
+}

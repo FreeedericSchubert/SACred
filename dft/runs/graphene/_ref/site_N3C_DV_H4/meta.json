@@ -1,0 +1,21 @@
+{
+ "motif": "N3C:DV+H4",
+ "state": "ref",
+ "from": "Co-N3C:DV",
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "start": "relaxed DFT site + H on C, N, N, N",
+ "ih": [
+  70,
+  71,
+  72,
+  73
+ ]
+}

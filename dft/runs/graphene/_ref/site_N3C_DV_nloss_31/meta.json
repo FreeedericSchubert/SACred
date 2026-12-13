@@ -1,0 +1,14 @@
+{
+ "system": "site_N3C_DV",
+ "state": "nloss",
+ "removed_atom": 31,
+ "removed_symbol": "N",
+ "donors_S0": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "stage": "S2 N loss, stage A (Gamma relax + 3x3x1 SCF, bare protocol)",
+ "start": "S0 geometry of graphene/_ref/site_N3C_DV_tight without atom 31 (N)"
+}

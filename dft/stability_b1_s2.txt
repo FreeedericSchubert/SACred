@@ -1,0 +1,5 @@
+runs/graphene/Co-N4_DV/nloss_31
+runs/graphene/Fe-N4_DV/nloss_31
+runs/graphene/Zn-N4_DV/nloss_31
+runs/graphene/Cu-N4_DV/nloss_31
+runs/graphene/_ref/site_N4_DV_nloss_31

@@ -1,0 +1,14 @@
+{
+ "system": "Co-N2OC:DV:NONC",
+ "state": "nloss_tight_hs",
+ "removed_atom": 50,
+ "removed_symbol": "N",
+ "donors_S0": [
+  40,
+  50,
+  41,
+  31
+ ],
+ "stage": "S2 N loss, stage B1 (3x3x1 relax, S0 thresholds; run for safety, user 2026-12-05)",
+ "start": "scf.in of graphene/Co-N2OC_DV_NONC/nloss_50 (stage-A Gamma-relaxed geometry), starting moments {'N': 1, 'O': 1, 'Co': 3} muB"
+}

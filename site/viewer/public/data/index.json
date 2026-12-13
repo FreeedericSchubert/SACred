@@ -1,0 +1,2343 @@
+{
+ "sites": [
+  {
+   "dir": "Co-N2O2_DV_cis6",
+   "motif": "Co-N2O2:DV:cis6",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.539,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.32,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-N2O2_DV_trans",
+   "motif": "Co-N2O2:DV:trans",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.721,
+   "dG_state": "H_M",
+   "E_f": 1.058,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-N2OC_DV_NONC",
+   "motif": "Co-N2OC:DV:NONC",
+   "metal": "Co",
+   "states": [
+    "CH_HM",
+    "H_M",
+    "Hdonor_C",
+    "Hdonor_O",
+    "ORR_O",
+    "ORR_OH",
+    "ORR_OOH",
+    "bare",
+    "esc_end",
+    "esc_end_hs",
+    "nloss_41",
+    "nloss_50",
+    "nloss_50_tight",
+    "nloss_50_tight_hs",
+    "tight_bare"
+   ],
+   "dG_H": 0.033,
+   "dG_state": "H_M",
+   "E_f": -1.572,
+   "mag_bare": 0.7,
+   "stability": true,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare",
+    "H_M"
+   ]
+  },
+  {
+   "dir": "Co-N2O_SV",
+   "motif": "Co-N2O:SV",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_hs"
+   ],
+   "dG_H": -0.396,
+   "dG_state": "H_M",
+   "E_f": 2.596,
+   "mag_bare": -2.53,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-N2SO_DV_NSNO",
+   "motif": "Co-N2SO:DV:NSNO",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.556,
+   "dG_state": "H_M",
+   "E_f": 0.813,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-N3C_DV",
+   "motif": "Co-N3C:DV",
+   "metal": "Co",
+   "states": [
+    "CH_HM",
+    "H_M",
+    "Hdonor_C1",
+    "Hdonor_N2",
+    "Hdonor_N3",
+    "Hdonor_N4",
+    "bare",
+    "esc_end",
+    "esc_end_hs",
+    "nloss_31",
+    "nloss_40",
+    "nloss_40_tight",
+    "nloss_40_tight_hs",
+    "nloss_50",
+    "tight_bare"
+   ],
+   "dG_H": -0.045,
+   "dG_state": "H_M",
+   "E_f": -2.667,
+   "mag_bare": -0.54,
+   "stability": true,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare",
+    "H_M"
+   ]
+  },
+  {
+   "dir": "Co-N3_SV",
+   "motif": "Co-N3:SV",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.039,
+   "dG_state": "H_M",
+   "E_f": 0.402,
+   "mag_bare": 2.35,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-N4_DV",
+   "motif": "Co-N4:DV",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "ORR_O",
+    "ORR_OH",
+    "ORR_OOH",
+    "bare"
+   ],
+   "dG_H": 0.047,
+   "dG_state": "H_M",
+   "E_f": -2.43,
+   "mag_bare": -0.89,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-NSC2_DV_CCNS",
+   "motif": "Co-NSC2:DV:CCNS",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.093,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.04,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-NSOC_DV_CNSO",
+   "motif": "Co-NSOC:DV:CNSO",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.143,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 1.36,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-O2C2_DV_trans",
+   "motif": "Co-O2C2:DV:trans",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.09,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.96,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-O3_SV",
+   "motif": "Co-O3:SV",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_hs"
+   ],
+   "dG_H": -0.824,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.81,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Co-S2C_SV",
+   "motif": "Co-S2C:SV",
+   "metal": "Co",
+   "states": [
+    "H_S",
+    "H_S_nb",
+    "bare"
+   ],
+   "dG_H": 0.344,
+   "dG_state": "H_S",
+   "E_f": 1.508,
+   "mag_bare": 0.94,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Co-S2OC_DV_CSOS",
+   "motif": "Co-S2OC:DV:CSOS",
+   "metal": "Co",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.302,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.24,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Co-S2O_SV",
+   "motif": "Co-S2O:SV",
+   "metal": "Co",
+   "states": [
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 0.235,
+   "dG_state": "H_S",
+   "E_f": 2.582,
+   "mag_bare": 0.98,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Cr-NS2O_DV_NSSO",
+   "motif": "Cr-NS2O:DV:NSSO",
+   "metal": "Cr",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.632,
+   "dG_state": "H_M",
+   "E_f": 2.125,
+   "mag_bare": 3.68,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cr-S2O2_DV_trans",
+   "motif": "Cr-S2O2:DV:trans",
+   "metal": "Cr",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 1.336,
+   "dG_state": "H_M",
+   "E_f": 3.167,
+   "mag_bare": 4.61,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-N2C_SV",
+   "motif": "Cu-N2C:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.137,
+   "dG_state": "H_M",
+   "E_f": 0.47,
+   "mag_bare": -0.98,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-N2O_SV",
+   "motif": "Cu-N2O:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.409,
+   "dG_state": "H_M",
+   "E_f": 2.287,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-N2SO_DV_NNOS",
+   "motif": "Cu-N2SO:DV:NNOS",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.935,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.02,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-N2S_SV",
+   "motif": "Cu-N2S:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare",
+    "bare_Sdown",
+    "bare_nb"
+   ],
+   "dG_H": 0.357,
+   "dG_state": "H_M",
+   "E_f": 1.437,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Cu-N3_SV",
+   "motif": "Cu-N3:SV",
+   "metal": "Cu",
+   "states": [
+    "ESC_end",
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.177,
+   "dG_state": "H_M",
+   "E_f": 0.677,
+   "mag_bare": -0.3,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-NC2_SV",
+   "motif": "Cu-NC2:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.406,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-NO2_SV",
+   "motif": "Cu-NO2:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.947,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.01,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-NO3_DV",
+   "motif": "Cu-NO3:DV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.346,
+   "dG_state": "H_M",
+   "E_f": 2.518,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-NOC_SV",
+   "motif": "Cu-NOC:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.175,
+   "dG_state": "H_M",
+   "E_f": 1.577,
+   "mag_bare": 0.33,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-NS2C_DV_CNSS",
+   "motif": "Cu-NS2C:DV:CNSS",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 1.11,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Cu-NS2_SV",
+   "motif": "Cu-NS2:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_S",
+    "H_S_nb",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": 0.494,
+   "dG_state": "H_M",
+   "E_f": 1.628,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-NSC_SV",
+   "motif": "Cu-NSC:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": 0.233,
+   "dG_state": "H_M",
+   "E_f": 1.715,
+   "mag_bare": 0.04,
+   "stability": false,
+   "note": "extra",
+   "note_dG": null
+  },
+  {
+   "dir": "Cu-NSO_SV",
+   "motif": "Cu-NSO:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.217,
+   "dG_state": "H_M",
+   "E_f": 1.976,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-O3_SV",
+   "motif": "Cu-O3:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.804,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.9,
+   "stability": false,
+   "note": "left",
+   "note_dG": null
+  },
+  {
+   "dir": "Cu-O4_DV",
+   "motif": "Cu-O4:DV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.71,
+   "dG_state": "H_M",
+   "E_f": 3.603,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-OC2_SV",
+   "motif": "Cu-OC2:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.426,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.75,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-S2O_SV",
+   "motif": "Cu-S2O:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.155,
+   "dG_state": "H_M",
+   "E_f": 2.629,
+   "mag_bare": 0.01,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-S3_SV",
+   "motif": "Cu-S3:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.702,
+   "dG_state": "H_M",
+   "E_f": 1.659,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-SO2C_DV_COOS",
+   "motif": "Cu-SO2C:DV:COOS",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.362,
+   "dG_state": "H_M",
+   "E_f": 1.052,
+   "mag_bare": -0.05,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Cu-SO2_SV",
+   "motif": "Cu-SO2:SV",
+   "metal": "Cu",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": 0.074,
+   "dG_state": "H_M",
+   "E_f": 2.492,
+   "mag_bare": 0.01,
+   "stability": false,
+   "note": "partial",
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Fe-C2S2_DV_cis5",
+   "motif": "Fe-C2S2:DV:cis5",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 0.206,
+   "dG_state": "H_M",
+   "E_f": 0.01,
+   "mag_bare": 2.01,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N2C_SV",
+   "motif": "Fe-N2C:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.095,
+   "dG_state": "H_M",
+   "E_f": -0.554,
+   "mag_bare": 0.27,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N2O2_DV_cis5",
+   "motif": "Fe-N2O2:DV:cis5",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.058,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 1.27,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N2O2_DV_trans",
+   "motif": "Fe-N2O2:DV:trans",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.094,
+   "dG_state": "H_M",
+   "E_f": 1.534,
+   "mag_bare": 1.48,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-N2OC_DV_CNNO",
+   "motif": "Fe-N2OC:DV:CNNO",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_hs"
+   ],
+   "dG_H": 0.175,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -2.06,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N2S2_DV_cis5",
+   "motif": "Fe-N2S2:DV:cis5",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.079,
+   "dG_state": "H_M",
+   "E_f": 0.504,
+   "mag_bare": -1.34,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N2SO_DV_NSNO",
+   "motif": "Fe-N2SO:DV:NSNO",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.091,
+   "dG_state": "H_M",
+   "E_f": 1.139,
+   "mag_bare": 0.98,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-N2S_SV",
+   "motif": "Fe-N2S:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.273,
+   "dG_state": "H_M",
+   "E_f": 2.294,
+   "mag_bare": 1.75,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N3O_DV",
+   "motif": "Fe-N3O:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.21,
+   "dG_state": "H_M",
+   "E_f": -0.858,
+   "mag_bare": -1.24,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N4_DV",
+   "motif": "Fe-N4:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.299,
+   "dG_state": "H_M",
+   "E_f": -2.343,
+   "mag_bare": 2.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-N4_DV_axNH3",
+   "motif": "Fe-N4:DV:ax=NH3",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.295,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.17,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NC3_DV",
+   "motif": "Fe-NC3:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.348,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 2.88,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NO2_SV",
+   "motif": "Fe-NO2:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.868,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 2.97,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-NO3_DV",
+   "motif": "Fe-NO3:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.119,
+   "dG_state": "H_M",
+   "E_f": 3.111,
+   "mag_bare": 0.48,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NOC2_DV_CCNO",
+   "motif": "Fe-NOC2:DV:CCNO",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_hs"
+   ],
+   "dG_H": 0.179,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -2.88,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NS2O_DV_SNSO",
+   "motif": "Fe-NS2O:DV:SNSO",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.028,
+   "dG_state": "H_M",
+   "E_f": 1.629,
+   "mag_bare": -1.24,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-NS2_SV",
+   "motif": "Fe-NS2:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": -0.205,
+   "dG_state": "H_M",
+   "E_f": 2.52,
+   "mag_bare": 2.89,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NSO2_DV_ONSO",
+   "motif": "Fe-NSO2:DV:ONSO",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.064,
+   "dG_state": "H_M",
+   "E_f": 2.366,
+   "mag_bare": 3.16,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NSOC_DV_CONS",
+   "motif": "Fe-NSOC:DV:CONS",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.108,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.33,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-NSO_SV",
+   "motif": "Fe-NSO:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": -0.182,
+   "dG_state": "H_M",
+   "E_f": 3.13,
+   "mag_bare": 3.1,
+   "stability": false,
+   "note": "extra",
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-O3_SV",
+   "motif": "Fe-O3:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.735,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -3.47,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-O4_DV",
+   "motif": "Fe-O4:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.043,
+   "dG_state": "H_M",
+   "E_f": 4.563,
+   "mag_bare": 3.11,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-S2C_SV",
+   "motif": "Fe-S2C:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 0.011,
+   "dG_state": "H_M",
+   "E_f": 1.558,
+   "mag_bare": 0.1,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-S2O2_DV_cis5",
+   "motif": "Fe-S2O2:DV:cis5",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.176,
+   "dG_state": "H_M",
+   "E_f": 3.054,
+   "mag_bare": -1.15,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-S2OC_DV_CSOS",
+   "motif": "Fe-S2OC:DV:CSOS",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.014,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.75,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-S3_SV",
+   "motif": "Fe-S3:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "H_S",
+    "H_S_nb",
+    "bare"
+   ],
+   "dG_H": 0.342,
+   "dG_state": "H_S",
+   "E_f": 2.265,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Fe-S4_DV",
+   "motif": "Fe-S4:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": -0.311,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Fe-SO2C_DV_COOS",
+   "motif": "Fe-SO2C:DV:COOS",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.102,
+   "dG_state": "H_M",
+   "E_f": 1.218,
+   "mag_bare": 1.72,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-SO2_SV",
+   "motif": "Fe-SO2:SV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -1.57,
+   "dG_state": "H_M",
+   "E_f": 5.018,
+   "mag_bare": -2.17,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Fe-SO3_DV",
+   "motif": "Fe-SO3:DV",
+   "metal": "Fe",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.094,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.19,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Mn-NO3_DV",
+   "motif": "Mn-NO3:DV",
+   "metal": "Mn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.924,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 4.56,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Mn-O4_DV",
+   "motif": "Mn-O4:DV",
+   "metal": "Mn",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": null,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": null,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "Mn-S3_SV",
+   "motif": "Mn-S3:SV",
+   "metal": "Mn",
+   "states": [
+    "H_S",
+    "H_S_nb",
+    "bare"
+   ],
+   "dG_H": -0.017,
+   "dG_state": "H_S",
+   "E_f": null,
+   "mag_bare": 2.87,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Mo-NS2O_DV_SNSO",
+   "motif": "Mo-NS2O:DV:SNSO",
+   "metal": "Mo",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 1.507,
+   "dG_state": "H_M",
+   "E_f": 1.152,
+   "mag_bare": 0.97,
+   "stability": false,
+   "note": "partial",
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Mo-NS3_DV",
+   "motif": "Mo-NS3:DV",
+   "metal": "Mo",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare",
+    "bare_fromHM"
+   ],
+   "dG_H": 0.205,
+   "dG_state": "H_M",
+   "E_f": 2.377,
+   "mag_bare": 2.24,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Mo-O4_DV",
+   "motif": "Mo-O4:DV",
+   "metal": "Mo",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.569,
+   "dG_state": "H_M",
+   "E_f": 7.42,
+   "mag_bare": 3.53,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Mo-S4_DV",
+   "motif": "Mo-S4:DV",
+   "metal": "Mo",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "H_S",
+    "H_S_nb",
+    "bare",
+    "bare_fromHS",
+    "bare_nb"
+   ],
+   "dG_H": -1.012,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 2.16,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Ni-N2C2_DV_cis5",
+   "motif": "Ni-N2C2:DV:cis5",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.084,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.14,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-N2O_SV",
+   "motif": "Ni-N2O:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.251,
+   "dG_state": "H_M",
+   "E_f": 2.416,
+   "mag_bare": -1.32,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-N2S2_DV_cis5",
+   "motif": "Ni-N2S2:DV:cis5",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 1.191,
+   "dG_state": "H_M",
+   "E_f": 0.249,
+   "mag_bare": 0.05,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-N2S2_DV_cis6",
+   "motif": "Ni-N2S2:DV:cis6",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 1.508,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-N2S_SV",
+   "motif": "Ni-N2S:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.969,
+   "dG_state": "H_M",
+   "E_f": 1.863,
+   "mag_bare": -1.41,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Ni-N3_SV",
+   "motif": "Ni-N3:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.02,
+   "dG_state": "H_M",
+   "E_f": 0.517,
+   "mag_bare": -1.6,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-N4_DV",
+   "motif": "Ni-N4:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 1.584,
+   "dG_state": "H_M",
+   "E_f": -2.749,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-NO2C_DV_CNOO",
+   "motif": "Ni-NO2C:DV:CNOO",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.355,
+   "dG_state": "H_M",
+   "E_f": -0.705,
+   "mag_bare": 0.09,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-NO2_SV",
+   "motif": "Ni-NO2:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": -0.72,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.68,
+   "stability": false,
+   "note": "partial",
+   "note_dG": null
+  },
+  {
+   "dir": "Ni-NO3_DV",
+   "motif": "Ni-NO3:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.724,
+   "dG_state": "H_M",
+   "E_f": 2.326,
+   "mag_bare": -1.17,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Ni-NOC2_DV_CCNO",
+   "motif": "Ni-NOC2:DV:CCNO",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.024,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.6,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-NS2_SV",
+   "motif": "Ni-NS2:SV",
+   "metal": "Ni",
+   "states": [
+    "ESC_end",
+    "H_M",
+    "NEB_0",
+    "NEB_1",
+    "NEB_2",
+    "NEB_3",
+    "NEB_4",
+    "NEB_5",
+    "NEB_6",
+    "NEB_7",
+    "NEB_8",
+    "bare"
+   ],
+   "dG_H": 0.201,
+   "dG_state": "H_M",
+   "E_f": 2.152,
+   "mag_bare": 1.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-NSOC_DV_CONS",
+   "motif": "Ni-NSOC:DV:CONS",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.372,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Ni-O2C2_DV_trans",
+   "motif": "Ni-O2C2:DV:trans",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.826,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-O2C_SV",
+   "motif": "Ni-O2C:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.76,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.22,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Ni-O4_DV",
+   "motif": "Ni-O4:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_Mt",
+    "bare"
+   ],
+   "dG_H": 0.129,
+   "dG_state": "H_Mt",
+   "E_f": 3.63,
+   "mag_bare": -1.05,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial",
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-S2C_SV",
+   "motif": "Ni-S2C:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.216,
+   "dG_state": "H_M",
+   "E_f": 1.449,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-S2O_SV",
+   "motif": "Ni-S2O:SV",
+   "metal": "Ni",
+   "states": [
+    "H_S",
+    "H_S_nb",
+    "bare"
+   ],
+   "dG_H": 0.213,
+   "dG_state": "H_S",
+   "E_f": 2.763,
+   "mag_bare": -0.57,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Ni-S3O_DV",
+   "motif": "Ni-S3O:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "H_S",
+    "H_S_nb",
+    "bare"
+   ],
+   "dG_H": 0.319,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.32,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Ni-S3_SV",
+   "motif": "Ni-S3:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 0.802,
+   "dG_state": "H_S",
+   "E_f": 1.848,
+   "mag_bare": 1.73,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-S4_DV",
+   "motif": "Ni-S4:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "H_S",
+    "bare"
+   ],
+   "dG_H": 1.452,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ni-SO2_SV",
+   "motif": "Ni-SO2:SV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -1.212,
+   "dG_state": "H_M",
+   "E_f": 3.509,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Ni-SO3_DV",
+   "motif": "Ni-SO3:DV",
+   "metal": "Ni",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.424,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.02,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Pt-NS2C_DV_CNSS",
+   "motif": "Pt-NS2C:DV:CNSS",
+   "metal": "Pt",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 1.671,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.14,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Pt-NSOC_DV_CNSO",
+   "motif": "Pt-NSOC:DV:CNSO",
+   "metal": "Pt",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.92,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.22,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Ru-N2S2_DV_trans",
+   "motif": "Ru-N2S2:DV:trans",
+   "metal": "Ru",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.317,
+   "dG_state": "H_M",
+   "E_f": 1.994,
+   "mag_bare": 0.01,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Ru-S2O2_DV_trans",
+   "motif": "Ru-S2O2:DV:trans",
+   "metal": "Ru",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.36,
+   "dG_state": "H_M",
+   "E_f": 4.822,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "V-O3_SV",
+   "motif": "V-O3:SV",
+   "metal": "V",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.447,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 3.98,
+   "stability": false,
+   "note": null,
+   "note_dG": null
+  },
+  {
+   "dir": "V-O4_DV",
+   "motif": "V-O4:DV",
+   "metal": "V",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.19,
+   "dG_state": "H_M",
+   "E_f": 3.961,
+   "mag_bare": 3.58,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "W-N2SC_DV_CNNS",
+   "motif": "W-N2SC:DV:CNNS",
+   "metal": "W",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -1.583,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 2.07,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "extra"
+  },
+  {
+   "dir": "W-O4_DV",
+   "motif": "W-O4:DV",
+   "metal": "W",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.824,
+   "dG_state": "H_M",
+   "E_f": 9.019,
+   "mag_bare": 3.34,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "W-S4_DV",
+   "motif": "W-S4:DV",
+   "metal": "W",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "H_S",
+    "H_S_nb",
+    "bare",
+    "bare_nb"
+   ],
+   "dG_H": -0.325,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -1.18,
+   "stability": false,
+   "note": "extra",
+   "note_dG": "extra"
+  },
+  {
+   "dir": "Zn-N2C2_DV_cis6",
+   "motif": "Zn-N2C2:DV:cis6",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.954,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 1.71,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Zn-N2O2_DV_cis5",
+   "motif": "Zn-N2O2:DV:cis5",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.932,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N2OC_DV_CNNO",
+   "motif": "Zn-N2OC:DV:CNNO",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.457,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N2S2_DV_cis5",
+   "motif": "Zn-N2S2:DV:cis5",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.172,
+   "dG_state": "H_M",
+   "E_f": 0.622,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Zn-N2S2_DV_trans",
+   "motif": "Zn-N2S2:DV:trans",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.017,
+   "dG_state": "H_M",
+   "E_f": 0.756,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N2SC_DV_CNSN",
+   "motif": "Zn-N2SC:DV:CNSN",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.881,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N2SO_DV_NSON",
+   "motif": "Zn-N2SO:DV:NSON",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.11,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Zn-N3O_DV",
+   "motif": "Zn-N3O:DV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.124,
+   "dG_state": "H_M",
+   "E_f": -0.953,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N3S_DV",
+   "motif": "Zn-N3S:DV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": 0.599,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-N3_SV",
+   "motif": "Zn-N3:SV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -1.021,
+   "dG_state": "H_M",
+   "E_f": -0.164,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Zn-N4_DV",
+   "motif": "Zn-N4:DV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.934,
+   "dG_state": "H_M",
+   "E_f": -2.219,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  },
+  {
+   "dir": "Zn-NO2C_DV_CNOO",
+   "motif": "Zn-NO2C:DV:CNOO",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.284,
+   "dG_state": "H_M",
+   "E_f": -0.073,
+   "mag_bare": 0.02,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-NO2C_DV_ONOC",
+   "motif": "Zn-NO2C:DV:ONOC",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "H_M_nb",
+    "bare"
+   ],
+   "dG_H": -0.492,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-NO2_SV",
+   "motif": "Zn-NO2:SV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -0.004,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": "left",
+   "note_dG": null
+  },
+  {
+   "dir": "Zn-NS2_SV",
+   "motif": "Zn-NS2:SV",
+   "metal": "Zn",
+   "states": [
+    "ESC_end",
+    "H_M",
+    "H_S",
+    "NEB_0",
+    "NEB_1",
+    "NEB_2",
+    "NEB_3",
+    "NEB_4",
+    "NEB_5",
+    "NEB_6",
+    "NEB_7",
+    "NEB_8",
+    "bare"
+   ],
+   "dG_H": -0.192,
+   "dG_state": "H_M",
+   "E_f": 1.272,
+   "mag_bare": 0.0,
+   "stability": false,
+   "note": "left",
+   "note_dG": null
+  },
+  {
+   "dir": "Zn-O3C_DV",
+   "motif": "Zn-O3C:DV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": -1.032,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.0,
+   "stability": false,
+   "note": null,
+   "note_dG": "partial"
+  },
+  {
+   "dir": "Zn-O3_SV",
+   "motif": "Zn-O3:SV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.944,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": -0.01,
+   "stability": false,
+   "note": "left",
+   "note_dG": null
+  },
+  {
+   "dir": "Zn-OC3_DV",
+   "motif": "Zn-OC3:DV",
+   "metal": "Zn",
+   "states": [
+    "H_M",
+    "bare"
+   ],
+   "dG_H": 0.878,
+   "dG_state": "H_M",
+   "E_f": null,
+   "mag_bare": 1.63,
+   "stability": false,
+   "note": null,
+   "note_dG": null,
+   "pdos": [
+    "bare"
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "dir": "Co-N3C_DV",
+   "motif": "Co-N3C:DV",
+   "n": 9
+  },
+  {
+   "dir": "Co-N2OC_DV_NONC",
+   "motif": "Co-N2OC:DV:NONC",
+   "n": 9
+  }
+ ],
+ "modes": [
+  {
+   "dir": "Co-N3C_DV",
+   "system": "Co-N3C:DV",
+   "n": 15,
+   "n_imag": 0
+  },
+  {
+   "dir": "site_N3C_DV",
+   "system": "site_N3C_DV",
+   "n": 12,
+   "n_imag": 0
+  },
+  {
+   "dir": "Co-N2OC_DV_NONC",
+   "system": "Co-N2OC:DV:NONC",
+   "n": 15,
+   "n_imag": 0
+  },
+  {
+   "dir": "site_N2OC_DV_NONC",
+   "system": "site_N2OC_DV_NONC",
+   "n": 12,
+   "n_imag": 0
+  }
+ ],
+ "source": "SACred pw.x outputs (PBE-D3); dG_H from data/dgh_graphene.csv, S3 from data/stability_s3_img.csv, S1 modes as data/stability_s1_modes.csv"
+}

@@ -1,0 +1,60 @@
+motif,state,dft_bare,dft_H,xtb_bare,xtb_H,action
+Ni-O4:DV,H_Mt,ok,partial,ok,,H_Mt (no xTB)
+Co-S2C:SV,H_S,ok,extra,ok,ok,PBE: H
+Cr-S2O2:DV:trans,H_M,ok,partial,ok,ok,PBE: H
+Cu-NO2:SV,H_M,ok,partial,ok,ok,PBE: H
+Cu-O4:DV,H_M,ok,partial,ok,ok,PBE: H
+Cu-OC2:SV,H_M,ok,partial,ok,ok,PBE: H
+Cu-S2O:SV,H_M,ok,partial,ok,ok,PBE: H
+Fe-S3:SV,H_M,ok,extra,ok,ok,PBE: H
+Fe-S3:SV,H_S,ok,extra,ok,ok,PBE: H
+Mn-S3:SV,H_S,ok,extra,ok,ok,PBE: H
+Ni-N2S:SV,H_M,ok,extra,ok,ok,PBE: H
+Ni-NO3:DV,H_M,ok,partial,ok,ok,PBE: H
+Ni-NSOC:DV:CONS,H_M,ok,partial,ok,ok,PBE: H
+Ni-O2C:SV,H_M,ok,partial,ok,ok,PBE: H
+Ni-S2O:SV,H_S,ok,extra,ok,ok,PBE: H
+Ni-S3:SV,H_M,ok,extra,ok,ok,PBE: H
+Ni-S3O:DV,H_M,ok,partial,ok,ok,PBE: H
+Ni-S3O:DV,H_S,ok,partial,ok,ok,PBE: H
+Zn-N2O2:DV:cis5,H_M,ok,partial,ok,ok,PBE: H
+Zn-N2OC:DV:CNNO,H_M,ok,partial,ok,ok,PBE: H
+Zn-N2S2:DV:trans,H_M,ok,partial,ok,ok,PBE: H
+Zn-N2SC:DV:CNSN,H_M,ok,partial,ok,ok,PBE: H
+Zn-N3O:DV,H_M,ok,partial,ok,ok,PBE: H
+Zn-N3S:DV,H_M,ok,partial,ok,ok,PBE: H
+Zn-NO2C:DV:ONOC,H_M,ok,partial,ok,ok,PBE: H
+Cu-N2S:SV,H_M,extra,ok,ok,ok,PBE: bare
+Cu-N2S:SV,H_S,extra,ok,ok,ok,PBE: bare
+Cu-NSC:SV,H_M,extra,ok,ok,ok,PBE: bare
+Cu-O3:SV,H_M,left,ok,ok,ok,PBE: bare
+Fe-NSO:SV,H_M,extra,ok,ok,ok,PBE: bare
+Mn-O4:DV,H_M,,ok,ok,ok,PBE: bare
+Ni-NO2:SV,H_M,partial,ok,ok,ok,PBE: bare
+Cu-NS2:SV,H_M,extra,partial,ok,ok,PBE: bare+H
+Cu-NS2:SV,H_S,extra,partial,ok,ok,PBE: bare+H
+Cu-SO2:SV,H_M,partial,partial,ok,ok,PBE: bare+H
+Mo-S4:DV,H_M,partial,extra,ok,ok,PBE: bare+H
+Mo-S4:DV,H_S,partial,partial,ok,ok,PBE: bare+H
+W-S4:DV,H_M,extra,extra,ok,ok,PBE: bare+H
+W-S4:DV,H_S,extra,extra,ok,ok,PBE: bare+H
+Ni-SO2:SV,H_M,ok,extra,ok,extra,breaks in xTB (H extra)
+Cu-N2SO:DV:NNOS,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Cu-NO3:DV,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Cu-NSO:SV,H_M,extra,partial,ok,partial,breaks in xTB (H partial)
+Cu-SO2C:DV:COOS,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Ni-SO3:DV,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Pt-NSOC:DV:CNSO,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Zn-NO2C:DV:CNOO,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Zn-O3C:DV,H_M,ok,partial,ok,partial,breaks in xTB (H partial)
+Co-S2O:SV,H_S,extra,extra,extra,ok,breaks in xTB (bare extra)
+Cu-S3:SV,H_M,extra,partial,extra,partial,breaks in xTB (bare extra)
+Mo-NS2O:DV:SNSO,H_M,partial,partial,extra,extra,breaks in xTB (bare extra)
+Mo-NS2O:DV:SNSO,H_S,partial,partial,extra,extra,breaks in xTB (bare extra)
+W-N2SC:DV:CNNS,H_M,extra,extra,extra,extra,breaks in xTB (bare extra)
+Zn-NS2:SV,H_M,left,ok,left,ok,breaks in xTB (bare left)
+Zn-NS2:SV,H_S,left,left,left,partial,breaks in xTB (bare left)
+Zn-O3:SV,H_M,left,ok,left,ok,breaks in xTB (bare left)
+Zn-NO2:SV,H_M,left,ok,partial,ok,breaks in xTB (bare partial)
+Mo-NS3:DV,H_M,extra,extra,,ok,xtb failed
+Mo-NS3:DV,H_S,extra,extra,,partial,xtb failed

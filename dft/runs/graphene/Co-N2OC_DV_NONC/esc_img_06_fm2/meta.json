@@ -1,0 +1,12 @@
+{
+ "system": "Co-N2OC:DV:NONC",
+ "state": "esc_img_06_fm2",
+ "stage": "S3 path image, rerun with a fixed-moment start (energy: free.out)",
+ "start": "positions of esc_img_06; relax.in tot_magnetization 3.16 (|m| of esc_img_04/relax.out, image 4), free.in unconstrained from that density (post.sh, same job); pre-run degauss 0.03 Ry (free.in 0.01)",
+ "first_run": "esc_img_06/relax.out: max_seconds reached, 356 SCF steps, last accuracy 0.00947207 Ry, last moment -0.50 muB",
+ "image": 6,
+ "n_segments": 12,
+ "s": 0.5,
+ "parent": "graphene/Co-N2OC_DV_NONC/bare/scf.out",
+ "fm_run": "esc_img_06_fm, job 26984197: fixed-moment SCF flat at 0.7-2e-2 Ry for ~100 of 233 iterations, cancelled 12-08 after 2:29 h"
+}

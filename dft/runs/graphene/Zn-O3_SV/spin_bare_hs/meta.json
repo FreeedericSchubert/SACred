@@ -1,0 +1,15 @@
+{
+ "motif": "Zn-O3:SV",
+ "enzyme": "xTB scan: calibrated dG_H +0.02 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  69
+ ],
+ "state": "spin_bare_hs",
+ "start": "relaxed DFT structure (bare), single point, starting moments {'O': 1, 'Zn': 2} muB"
+}

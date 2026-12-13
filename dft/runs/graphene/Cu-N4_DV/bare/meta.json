@@ -1,0 +1,16 @@
+{
+ "motif": "Cu-N4:DV",
+ "enzyme": "B1 reference site (known fate in pyrolysis, paper/stability_plan.md)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "bare",
+ "start": "builder geometry"
+}

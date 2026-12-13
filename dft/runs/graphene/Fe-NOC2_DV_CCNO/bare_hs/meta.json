@@ -1,0 +1,16 @@
+{
+ "motif": "Fe-NOC2:DV:CCNO",
+ "enzyme": "xTB random sample, absent: calibrated dG_H -0.37 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "bare_hs",
+ "start": "relaxed DFT structure (bare), starting moments {'N': 1, 'O': 1, 'Fe': 4} muB: 0.89 eV below the screen's state in a single point"
+}

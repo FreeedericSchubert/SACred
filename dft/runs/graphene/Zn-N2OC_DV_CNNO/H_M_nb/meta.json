@@ -1,0 +1,17 @@
+{
+ "motif": "Zn-N2OC:DV:CNNO",
+ "enzyme": "re-relax of a site the bonding check flagged (fixed builder, 12-11)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "H_M_nb",
+ "start": "GFN2-xTB geometry from the fixed builder (data/screen/xtb_rerelax)",
+ "ih": 71
+}

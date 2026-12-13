@@ -1,0 +1,7 @@
+{
+ "system": "NH3_80_640",
+ "rung": "check",
+ "checks": "NH3/pbe",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1 checks"
+}

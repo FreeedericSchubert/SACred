@@ -1,9 +1,12 @@
-"""Does Co-N2OC keep its metal under H2-evolution conditions? DFT check of the two caveats from the literature.
+"""Do the sites from the screen that pass both filters (Co-N2OC, Co-N3C) keep their metal under H2-evolution
+conditions? DFT check of the two caveats from the literature; for the Co-N4 benchmark, which passes both filters
+too, the demetalation.
 
     bash dft/sync.sh pull && python dft/conditions.py      # -> data/dft_conditions.csv, data/dft_conditions.md
 
-Runs (dft/make_inputs.py conditions), energies from the 3x3x1 SCF like dft/analyse.py:
-- H on the donors of Co-N2OC (Hdonor_C, Hdonor_O): dG = E(site+H) - E(site) - E(H2)/2 + 0.24 eV, as dG_H.
+Runs (dft/make_inputs.py conditions, conditions2), energies from the 3x3x1 SCF like dft/analyse.py:
+- H on the donors (Hdonor_C, Hdonor_O of Co-N2OC; Hdonor_<element><position> of Co-N3C):
+  dG = E(site+H) - E(site) - E(H2)/2 + 0.24 eV, as dG_H.
   A C donor that takes up H near 0 V vs RHE is hydrogenated under H2 evolution (Li et al., arXiv 2602.04475).
 - H on Co with the C donor hydrogenated (CH_HM): dG_H on the metal of the hydrogenated site, against +0.03 eV.
 - Acid demetalation with H capping of the emptied site (Meng & Zhong, Angew. Chem. 2026), at pH 0:
@@ -13,6 +16,7 @@ Runs (dft/make_inputs.py conditions), energies from the 3x3x1 SCF like dft/analy
   dG_dem > 0: the metal stays. The plain criterion U_diss > 0 (dft/analyse.py) leaves the H capping out.
 The 0.24 eV per H is the zero-point and entropy correction of dG_H, an approximation for N-H, O-H and C-H.
 """
+import glob
 import os
 import sys
 
@@ -31,24 +35,33 @@ def energy(path):
     return scf_energy(os.path.join(RUNS, path, "scf.out"))[0]
 
 
+SITES = {"Co-N2OC:DV:NONC": "N2OC_DV_NONC", "Co-N3C:DV": "N3C_DV"}   # |dG_H| <= 0.2 eV, E_f < 0, U_diss > 0
+CAPPING = dict(SITES, **{"Co-N4:DV": "N4_DV"})
+
+
 def main():
     e_h2 = energy("_ref/H2")
     stab = pd.read_csv(os.path.join(DATA, "stability_graphene.csv")).set_index("motif")
     rows = []
-    site = "Co-N2OC_DV_NONC"
-    e_bare, e_hm = energy(site + "/bare"), energy(site + "/H_M")
-    e_hc = energy(site + "/Hdonor_C")
-    for name, ref, what in (("Hdonor_C", e_bare, "H on the C donor"), ("Hdonor_O", e_bare, "H on the O donor"),
-                            ("CH_HM", e_hc, "H on Co, C donor hydrogenated")):
-        e = energy("%s/%s" % (site, name))
-        rows.append({"site": "Co-N2OC:DV:NONC", "quantity": "dG_H", "state": name, "what": what,
-                     "value": e - ref - e_h2 / 2 + DG_CORR})
-    rows.append({"site": "Co-N2OC:DV:NONC", "quantity": "dG_H", "state": "H_M", "what": "H on Co (reference)",
-                 "value": e_hm - e_bare - e_h2 / 2 + DG_CORR})
-    for motif, env in (("Co-N2OC:DV:NONC", "N2OC_DV_NONC"), ("Co-N4:DV", "N4_DV")):
+    for motif in SITES:
+        site = motif.replace(":", "_")
+        e_bare, e_hm = energy(site + "/bare"), energy(site + "/H_M")
+        donors = sorted(os.path.basename(p) for p in glob.glob(os.path.join(RUNS, site, "Hdonor_*")))
+        hc = [d for d in donors if d.startswith("Hdonor_C")]
+        e_hc = energy("%s/%s" % (site, hc[0])) if hc else np.nan
+        runs = [(d, e_bare, "H on the %s donor%s" % (d[7], " " + d[8:] if d[8:] else "")) for d in donors]
+        runs.append(("CH_HM", e_hc, "H on Co, C donor hydrogenated"))
+        for name, ref, what in runs:
+            if not os.path.isdir(os.path.join(RUNS, site, name)):
+                continue
+            rows.append({"site": motif, "quantity": "dG_H", "state": name, "what": what,
+                         "value": energy("%s/%s" % (site, name)) - ref - e_h2 / 2 + DG_CORR})
+        rows.append({"site": motif, "quantity": "dG_H", "state": "H_M", "what": "H on Co (reference)",
+                     "value": e_hm - e_bare - e_h2 / 2 + DG_CORR})
+    for motif, env in CAPPING.items():
         e_site = energy("_ref/site_" + env)
         e_f = stab.E_f.get(motif, np.nan)
-        u0, n = DISSOLUTION["Co"]
+        u0, n = DISSOLUTION[motif.split("-")[0]]
         for k in (2, 4):
             e_cap = energy("_ref/site_%s_H%d" % (env, k)) if os.path.isdir(os.path.join(RUNS, "_ref", "site_%s_H%d" % (env, k))) else None
             if e_cap is None:
@@ -74,7 +87,7 @@ def main():
                      "value": energy(d + "/ESC_end") - energy(d + "/bare")})
     df = pd.DataFrame(rows)
     df.to_csv(os.path.join(DATA, "dft_conditions.csv"), index=False, float_format="%.3f")
-    lines = ["# Co-N2OC under H2-evolution conditions, and DFT escape energies", "",
+    lines = ["# Co-N2OC and Co-N3C under H2-evolution conditions, and DFT escape energies", "",
              "| site | quantity | state | what | value (eV) |", "|---|---|---|---|---|"]
     lines += ["| %s | %s | %s | %s | %s |" % (r.site, r.quantity, r.state, r.what,
                                              "%+.2f" % r.value if np.isfinite(r.value) else "running")

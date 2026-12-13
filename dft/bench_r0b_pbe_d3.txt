@@ -1,0 +1,8 @@
+runs/bench/N2/vib_pbe_d3
+runs/bench/H2/vib_pbe_d3
+runs/bench/NH3/vib_pbe_d3
+runs/bench/H2O/vib_pbe_d3
+runs/bench/Co_hcp/phon_pbe_d3/disp-001
+runs/bench/Co_fcc/phon_pbe_d3/disp-001
+runs/bench/CoO/phon_pbe_d3/disp-001
+runs/bench/CoO/phon_pbe_d3/disp-002

@@ -10,7 +10,7 @@ GFN2-xTB and refined with DFT, for activity and for survival in synthesis.
   WebAssembly; the first visit takes about a minute while Python loads)
 - **Dataset:** Zenodo, DOI `10.5281/zenodo.23580900` (database, tables, ~11,000 DFT and ~5,000 xTB structures with energies and forces)
 
-> Hackathon release, October 2026. All results are preliminary drafts that need expert checking.
+> Hackathon release, October 2026; updated December 2026 with the pyrolysis-stability work and benchmarks. All results are preliminary drafts that need expert checking.
 
 ## Why
 
@@ -41,14 +41,29 @@ Zenodo record.
 
 ## Preliminary results
 
-- 291,977 metal sites from the PDB; 1,155 graphene sites in the xTB funnel; 71 refined with DFT.
-- **24 usable motifs** bind hydrogen within 0.2 eV of the optimum in DFT; several have no earlier report.
+- 291,977 metal sites from the PDB; 1,155 graphene sites in the xTB funnel; 122 refined with DFT (72 picked, 50 drawn
+  at random).
+- **35 sites** bind hydrogen within 0.2 eV of the optimum in DFT with the metal still held by its donors (20 picked,
+  15 random; `data/paper/approach_dft_summary.csv`); several have no earlier report.
 - **Stability is the bottleneck:** most enzyme-like motifs would rather form metal particles; N and C donors hold the
   metal, S and O let it go. The pipeline ranks activity and stability together.
 - **Validation:** our DFT reproduces the published O₂-reduction potential of Co–N₄ (0.93 V), and the screen
   independently finds Ni–N₃, which has been made and tested for H₂ evolution.
 - **Synthesis:** MD with a MACE force field fine-tuned on our DFT at 1500 K: Zn–NS₂ starts losing its donors at 0.15 ps
   and has lost all of them by 0.25 ps, while Co–N₂OC keeps all four over 5 ps, as the escape barriers predicted.
+
+## Pyrolysis stability (December 2026)
+
+Most SACs are made by pyrolysis at 800–1000 °C. For two Co sites (Co–N₃C and Co–N₂OC in a double vacancy) and four
+N₄ reference sites (Co, Fe, Zn, Cu) we ask whether the metal stays in place (plan: `paper/stability_plan.md`;
+PBE-D3 with harmonic free energies and μ_M(T) from JANAF):
+
+- Formation free energy against bulk metal over temperature (`data/stability_free_energy.csv`, `data/stability_b1.csv`):
+  all four N₄ sites are stable against bulk metal by more than 1.1 eV, so ΔG_f alone does not separate sites known
+  to survive from those known to fail; Zn can only leave as vapour at very low Zn pressure.
+- N loss from the first shell (`data/stability_b1_s2.csv`) and carbide/nitride sinks (`data/stability_b4_sinks.csv`,
+  margin ≥ 1.21 eV): neither opens an exit.
+- Metal escape paths (`data/stability_s3_gate.csv`): 6.91 and 5.82 eV for the two Co sites, above the 5.03 eV gate.
 
 ## Force field and MD
 
@@ -62,11 +77,17 @@ the numbers. The Modal launchers expect the model in a Modal volume.
 ## Notebooks
 
 ```bash
-uv venv .venv && uv pip install --python .venv/bin/python marimo altair pandas pyarrow duckdb
+uv venv .venv && uv pip install --python .venv/bin/python marimo altair pandas pyarrow duckdb anywidget
 .venv/bin/marimo run notebooks/sacred.py          # the results notebook (also on GitHub Pages)
 .venv/bin/marimo run notebooks/sac_pitch.py       # the hackathon pitch
 .venv/bin/marimo run notebooks/sac_explorer.py    # full explorer; needs the release database (python db/build.py)
 ```
+
+`sacred.py` has three tabs: **Overview** (the story of the pipeline), **3D viewer** (all DFT sites with relaxation
+steps, magnetic moments and PDOS, the escape paths and vibrational modes, drawn with
+3Dmol.js) and **Benchmarks** (DFT against experiment and the survival benchmark, read live from
+`data/`). Links: [3D viewer](https://freeedericschubert.github.io/SACred/?tab=viewer),
+[Benchmarks](https://freeedericschubert.github.io/SACred/?tab=benchmarks). The viewer needs `anywidget`.
 
 The explorer has a chat over the database (`db/ask.py`, Claude writes read-only SQL); it needs your own
 `ANTHROPIC_API_KEY` in `notebooks/.env`, which git ignores.

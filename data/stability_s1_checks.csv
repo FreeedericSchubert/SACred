@@ -1,0 +1,24 @@
+system,run,output,E_eV,dE_vs_S0_meV,mag_muB,flag,n_done,n_total,max_dmag_vs_eq_muB
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_1,relax.out,-15361.271849,85.182652,-1.170000,"not used: restart 12-05 from atomic densities: other spin state (-1.17 muB, +85 meV vs S0); the first job's equilibrium is relax.out.1",,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_1,relax.out.1,-15361.357032,0.000000,-0.620000,,,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_1,disp_*.out,,,,,4.000000,15.000000,0.010000
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_2,relax.out,-15361.357032,0.000000,-0.620000,,,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_2,relax.out.1,-15361.357032,0.000000,-0.630000,,,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_2,disp_*.out,,,,,15.000000,15.000000,0.020000
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_3,eq_free.out,-15361.357032,0.000000,0.620000,,,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_3,relax.out,-15361.357031,0.000816,0.620000,fixed moment,,,
+Co-N3C:DV,graphene/Co-N3C_DV/fd_bare_3,disp_*.out,,,,,11.000000,11.000000,0.040000
+site_N3C_DV,graphene/_ref/site_N3C_DV_fd_1,relax.out,-11297.135065,0.000000,1.010000,,,,
+site_N3C_DV,graphene/_ref/site_N3C_DV_fd_1,disp_*.out,,,,,12.000000,12.000000,0.000000
+site_N3C_DV,graphene/_ref/site_N3C_DV_fd_2,relax.out,-11297.135065,0.000000,1.010000,,,,
+site_N3C_DV,graphene/_ref/site_N3C_DV_fd_2,disp_*.out,,,,,12.000000,12.000000,0.000000
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_1,relax.out,-15525.133940,0.000000,0.690000,,,,
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_1,relax.out.1,-15525.133940,0.000000,0.690000,,,,
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_1,disp_*.out,,,,,15.000000,15.000000,0.010000
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_2,relax.out,-15525.133940,0.000000,0.690000,,,,
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_2,relax.out.1,-15525.133940,0.000000,0.690000,,,,
+Co-N2OC:DV:NONC,graphene/Co-N2OC_DV_NONC/fd_bare_2,disp_*.out,,,,,15.000000,15.000000,0.010000
+site_N2OC_DV_NONC,graphene/_ref/site_N2OC_DV_NONC_fd_1,relax.out,-11462.033631,0.000000,1.780000,,,,
+site_N2OC_DV_NONC,graphene/_ref/site_N2OC_DV_NONC_fd_1,disp_*.out,,,,,12.000000,12.000000,0.010000
+site_N2OC_DV_NONC,graphene/_ref/site_N2OC_DV_NONC_fd_2,relax.out,-11462.033631,0.000000,1.780000,,,,
+site_N2OC_DV_NONC,graphene/_ref/site_N2OC_DV_NONC_fd_2,disp_*.out,,,,,12.000000,12.000000,0.010000

@@ -1,0 +1,16 @@
+{
+ "motif": "Cu-S3:SV",
+ "enzyme": "xTB random sample, native: calibrated dG_H +0.14 eV (H_M)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  6
+ ],
+ "state": "H_M",
+ "start": "GFN2-xTB geometry",
+ "ih": 72
+}

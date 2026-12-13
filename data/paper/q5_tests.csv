@@ -1,0 +1,11 @@
+value,a,b,metals,n_a,n_b,diff,lo,hi,p_perm
+hit_0.2,native,absent,5,25,25,-0.0400,-0.2400,0.1600,1.0000
+hit_0.3,native,absent,5,25,25,0.0800,-0.1200,0.2810,0.7472
+hit_0.5,native,absent,5,25,25,-0.1200,-0.3600,0.1200,0.5341
+intact_hit_0.2,native,absent,5,25,25,-0.0400,-0.2400,0.1600,1.0000
+intact_hit_0.3,native,absent,5,25,25,0.0800,-0.1200,0.2800,0.7131
+intact_hit_0.5,native,absent,5,25,25,-0.0800,-0.2800,0.1200,0.7386
+strict_hit_0.2,native,absent,5,25,25,-0.0400,-0.2000,0.1600,1.0000
+strict_hit_0.3,native,absent,5,25,25,0.0800,-0.1200,0.2800,0.7217
+strict_hit_0.5,native,absent,5,25,25,0.0000,-0.2000,0.2000,1.0000
+abs_error,native,absent,5,25,25,0.0306,-0.0843,0.1482,0.6658

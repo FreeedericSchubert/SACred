@@ -1,0 +1,6 @@
+{
+ "system": "Co_atom",
+ "rung": "hse_d3_ramp_d3",
+ "start": "U ramp of bench/check/Co_atom_ramp_d3, then HSE06 from that density (hse.out); D3 of one atom is zero",
+ "stage": "R0 stage 2"
+}

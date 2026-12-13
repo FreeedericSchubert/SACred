@@ -1,0 +1,4 @@
+quantity,S0_PBE_D3_eV,PBE_D3_SG15_Gamma_eV,HSE06_D3_SG15_Gamma_eV,delta_HSE_eV,HSE_estimate_eV,provisional_runs
+E_f(Co-N3C:DV),-4064.2220,-3690.7218,-3689.4908,,,"graphene/Co-N3C_DV/hse_sg15b, graphene/Co-N3C_DV/hse_sg15b_m117, graphene/Co-N2OC_DV_NONC/hse_sg15b"
+E_f(Co-N2OC:DV:NONC),-4063.1003,-3689.3224,-3688.1054,,,"graphene/Co-N3C_DV/hse_sg15b, graphene/Co-N3C_DV/hse_sg15b_m117, graphene/Co-N2OC_DV_NONC/hse_sg15b"
+ddE_f (Co-N3C - Co-N2OC),-1.1217,-1.3994,-1.3854,0.0140,-1.1076,"graphene/Co-N3C_DV/hse_sg15b, graphene/Co-N3C_DV/hse_sg15b_m117, graphene/Co-N2OC_DV_NONC/hse_sg15b"

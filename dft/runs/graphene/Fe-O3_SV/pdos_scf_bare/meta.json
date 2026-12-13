@@ -1,0 +1,16 @@
+{
+ "motif": "Fe-O3:SV",
+ "enzyme": "non-heme Fe, carboxylate/water shell, 12 entries (6B8F)",
+ "imetal": 71,
+ "idonors": [
+  41,
+  42,
+  31
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "pdos_scf_bare",
+ "start": "bare/scf.in (3x3x1 SCF, bare_ref)",
+ "note": "projwfc.x PDOS on the 3x3x1 SCF (d-band descriptor test)"
+}

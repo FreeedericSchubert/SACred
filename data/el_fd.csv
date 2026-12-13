@@ -1,0 +1,43 @@
+system,T_K,F_el_eV,TS_el_eV,mag_muB,mag_ref_muB,per
+Co_hcp,300,-0.00113,0.00177,1.63,1.63,atom
+Co_hcp,500,-0.00271,0.00493,1.63,1.63,atom
+Co_hcp,700,-0.00509,0.00983,1.625,1.63,atom
+Co_hcp,900,-0.00834,0.01659,1.625,1.63,atom
+Co_hcp,1000,-0.0103,0.02073,1.625,1.63,atom
+Co_hcp,1100,-0.01249,0.02541,1.625,1.63,atom
+Co_hcp,1200,-0.01492,0.03067,1.62,1.63,atom
+Co_hcp,1300,-0.0176,0.03656,1.62,1.63,atom
+Co_hcp,1500,-0.02377,0.05038,1.62,1.63,atom
+Co_fcc,300,-0.00098,0.00264,1.67,1.67,atom
+Co_fcc,500,-0.00326,0.00701,1.67,1.67,atom
+Co_fcc,700,-0.0066,0.01349,1.67,1.67,atom
+Co_fcc,900,-0.01097,0.02204,1.67,1.67,atom
+Co_fcc,1000,-0.01355,0.02707,1.66,1.67,atom
+Co_fcc,1100,-0.01639,0.03263,1.66,1.67,atom
+Co_fcc,1200,-0.01948,0.03872,1.66,1.67,atom
+Co_fcc,1300,-0.02284,0.04538,1.66,1.67,atom
+Co_fcc,1500,-0.03036,0.06052,1.66,1.67,atom
+Co-N3C_DV,700,-0.05101,0.09409,-0.82,-0.62,cell
+Co-N3C_DV,1000,-0.0963,0.16743,-0.91,-0.62,cell
+Co-N3C_DV,1300,-0.15153,0.26121,-0.96,-0.62,cell
+site_N3C_DV,700,-0.00815,0.01773,1.01,1.01,cell
+site_N3C_DV,1000,-0.01748,0.03829,1.0,1.01,cell
+site_N3C_DV,1300,-0.03197,0.07738,0.99,1.01,cell
+Co-N2OC_DV_NONC,700,-0.03089,0.02938,0.92,0.69,cell
+Co-N2OC_DV_NONC,1000,-0.04952,0.08399,0.87,0.69,cell
+Co-N2OC_DV_NONC,1300,-0.08191,0.17196,0.81,0.69,cell
+site_N2OC_DV_NONC,700,-0.02766,0.05287,1.65,1.78,cell
+site_N2OC_DV_NONC,1000,-0.05545,0.10692,1.45,1.78,cell
+site_N2OC_DV_NONC,1300,-0.09057,0.16401,1.31,1.78,cell
+dF_el Co-N3C_DV - empty,700,-0.04286,,,,formation
+dF_el Co-N3C_DV - empty - Co fcc,700,-0.03626,,,,formation
+dF_el Co-N3C_DV - empty,1000,-0.07882,,,,formation
+dF_el Co-N3C_DV - empty - Co fcc,1000,-0.06527,,,,formation
+dF_el Co-N3C_DV - empty,1300,-0.11957,,,,formation
+dF_el Co-N3C_DV - empty - Co fcc,1300,-0.09672,,,,formation
+dF_el Co-N2OC_DV_NONC - empty,700,-0.00324,,,,formation
+dF_el Co-N2OC_DV_NONC - empty - Co fcc,700,0.00336,,,,formation
+dF_el Co-N2OC_DV_NONC - empty,1000,0.00593,,,,formation
+dF_el Co-N2OC_DV_NONC - empty - Co fcc,1000,0.01948,,,,formation
+dF_el Co-N2OC_DV_NONC - empty,1300,0.00867,,,,formation
+dF_el Co-N2OC_DV_NONC - empty - Co fcc,1300,0.03151,,,,formation

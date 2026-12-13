@@ -1,0 +1,16 @@
+{
+ "system": "Co_hcp",
+ "rung": "pbe_d3",
+ "stage": "R0 stage 1b",
+ "supercell": [
+  4,
+  4,
+  2
+ ],
+ "displacement": 1,
+ "kpts": [
+  4,
+  4,
+  5
+ ]
+}

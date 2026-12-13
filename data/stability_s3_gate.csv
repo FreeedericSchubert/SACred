@@ -1,0 +1,5 @@
+system,T_C,t_h,dE_min_eV,gate_eV,verdict
+Co-N3C:DV,1000,1.0000,6.9083,4.6825,escape ruled out
+Co-N3C:DV,1050,5.0000,6.9083,5.0302,escape ruled out
+Co-N2OC:DV:NONC,1000,1.0000,5.8205,4.6825,escape ruled out
+Co-N2OC:DV:NONC,1050,5.0000,5.8205,5.0302,escape ruled out

@@ -1,0 +1,7 @@
+{
+ "system": "H2O",
+ "rung": "pbe_d3",
+ "stage": "R0 stage 1b",
+ "start": "relaxed geometry of bench/H2O/pbe_d3",
+ "delta_A": 0.01
+}

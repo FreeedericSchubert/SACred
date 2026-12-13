@@ -1,0 +1,16 @@
+{
+ "motif": "Co-N4:DV",
+ "enzyme": "benchmark: Co-N4 is the most studied HER single-atom site",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "spin_bare_hs",
+ "start": "relaxed DFT structure (bare), single point, starting moments {'N': 1, 'Co': 3} muB"
+}

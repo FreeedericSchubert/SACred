@@ -1,0 +1,6 @@
+system,removed_atom,run,E_parent_eV,mag_parent_muB,E_eV,mag_muB,dE_A_eV,ddE_vs_empty_eV
+Co-N4:DV,31,graphene/Co-N4_DV/nloss_31,-15480.24045,-0.89000,-15201.10831,0.19000,5.11167,1.78011
+Fe-N4:DV,31,graphene/Fe-N4_DV/nloss_31,-14825.08888,2.00000,-14546.13202,1.31000,4.93639,1.60484
+Zn-N4:DV,31,graphene/Zn-N4_DV/nloss_31,-17698.63801,-0.00000,-17420.33659,-0.00000,4.28096,0.94940
+Cu-N4:DV,31,graphene/Cu-N4_DV/nloss_31,-16911.99303,1.19000,-16633.60065,-0.35000,4.37191,1.04035
+site_N4_DV,31,graphene/_ref/site_N4_DV_nloss_31,-11416.28219,-0.00000,-11138.93017,0.17000,3.33156,0.00000

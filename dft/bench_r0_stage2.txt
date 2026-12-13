@@ -1,0 +1,9 @@
+runs/bench/Co_hcp/hse_d3
+runs/bench/Co_fcc/hse_d3
+runs/bench/CoO/hse_d3
+runs/bench/N2/hse_d3
+runs/bench/H2/hse_d3
+runs/bench/NH3/hse_d3
+runs/bench/H2O/hse_d3
+runs/bench/Co_atom/hse_d3_ramp_d2
+runs/bench/Co_atom/hse_d3_ramp_d3

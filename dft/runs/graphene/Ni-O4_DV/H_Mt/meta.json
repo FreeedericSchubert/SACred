@@ -1,0 +1,17 @@
+{
+ "motif": "Ni-O4:DV",
+ "enzyme": "xTB random sample, native: calibrated dG_H +0.14 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  67
+ ],
+ "state": "H_Mt",
+ "start": "relaxed H_M (scf.in) with H moved 0.30 A along its softest Gamma FD mode (-0.454 eV/A2, direction [-0.004, -1.0, -0.016])",
+ "ih": 71
+}

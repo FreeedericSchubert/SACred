@@ -1,0 +1,24 @@
+{
+  "name": "sacred-viewer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Structure, path, mode, density and DOS viewer for the SACred Quantum ESPRESSO results. Built on qe-wasm's viewer components.",
+  "scripts": {
+    "export": "../../../.venv/bin/python export.py",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "artifact": "vite build && node make_artifact.mjs"
+  },
+  "dependencies": {
+    "preact": "^10.26.0",
+    "three": "^0.180.0",
+    "uplot": "^1.6.32"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.0",
+    "vite": "^7.1.0"
+  },
+  "license": "GPL-3.0-or-later"
+}

@@ -1,0 +1,6 @@
+runs/fd_el/Co_hcp
+runs/fd_el/Co_fcc
+runs/fd_el/Co-N3C_DV
+runs/fd_el/site_N3C_DV
+runs/fd_el/Co-N2OC_DV_NONC
+runs/fd_el/site_N2OC_DV_NONC

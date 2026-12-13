@@ -1,0 +1,48 @@
+{
+ "system": "Co-N3C:DV",
+ "stage": "S1 second-shell check (PBE-D3, 3x3x1 k)",
+ "start": "S0 geometry of graphene/Co-N3C_DV/tight_bare; relax.in tot_magnetization 0.62, eq_free.in free from it",
+ "displaced_atoms": [
+  29,
+  30,
+  32,
+  39,
+  42,
+  49,
+  51,
+  52
+ ],
+ "displaced_labels": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C"
+ ],
+ "first_shell": [
+  70,
+  41,
+  31,
+  50,
+  40
+ ],
+ "delta_A": 0.01,
+ "chunk": "3/4",
+ "displacements": [
+  "disp_42xp.in",
+  "disp_42xm.in",
+  "disp_42yp.in",
+  "disp_42ym.in",
+  "disp_42zp.in",
+  "disp_42zm.in",
+  "disp_49xp.in",
+  "disp_49xm.in",
+  "disp_49yp.in",
+  "disp_49ym.in",
+  "disp_49zp.in",
+  "disp_49zm.in"
+ ]
+}

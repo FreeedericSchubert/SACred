@@ -1,0 +1,11 @@
+{
+ "system": "Co-N3C_DV",
+ "stage": "electronic free energy, Fermi-Dirac (paper/metal_highT_lit.md)",
+ "start": "S0 geometry of graphene/Co-N3C_DV/tight_bare (accepted.extxyz)",
+ "T_K": [
+  700,
+  1000,
+  1300
+ ],
+ "kpts": "as S0"
+}

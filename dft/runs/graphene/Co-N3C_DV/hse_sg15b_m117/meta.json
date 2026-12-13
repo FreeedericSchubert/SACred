@@ -1,0 +1,6 @@
+{
+ "system": "Co-N3C:DV",
+ "start": "S0 geometry (graphene/Co-N3C_DV/tight_bare), SG15 80 Ry, Gamma; tot_magnetization 1.17, then free PBE-D3 and HSE06-D3",
+ "target_mag": 1.17,
+ "stage": "HSE06-D3 site differences"
+}

@@ -1,0 +1,347 @@
+<title>Pyrolysis Stability Roadmap</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; two diagrams (failure modes, error budget) and a numbered roadmap carry the story. */
+:root {
+  --bg: #f5f6f9; --surface: #ffffff; --fg: #1b2230; --muted: #5b6577; --line: #d6dbe4;
+  --accent: #1f4fbf; --accent-soft: #e4ebfa; --done: #2c7a52; --done-soft: #e1f0e7;
+  --el: #1f4fbf; --mag: #c2508a; --rest: #8f99a8;
+  --f-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f131a; --surface: #161c26; --fg: #e5e9f0; --muted: #9ba4b4; --line: #2a3242;
+  --accent: #82a4f6; --accent-soft: #1b2741; --done: #6cc499; --done-soft: #16281f;
+  --el: #82a4f6; --mag: #e58bb7; --rest: #6c7788; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f131a; --surface: #161c26; --fg: #e5e9f0; --muted: #9ba4b4; --line: #2a3242;
+  --accent: #82a4f6; --accent-soft: #1b2741; --done: #6cc499; --done-soft: #16281f;
+  --el: #82a4f6; --mag: #e58bb7; --rest: #6c7788; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 16px; line-height: 1.6; }
+.wrap { max-width: 860px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 44px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); font-weight: 600; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+h3 { font-size: 1.02rem; font-weight: 600; }
+p { margin: 0; max-width: 66ch; }
+section { display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.12rem; color: var(--fg); }
+.muted { color: var(--muted); }
+code, .mono { font-family: var(--f-mono); font-size: .88em; }
+.num { font-variant-numeric: tabular-nums; }
+
+.question { background: var(--accent-soft); border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.question strong { font-family: var(--f-display); font-size: 1.25rem; font-weight: 600; }
+
+.diagram { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.diagram svg { display: block; width: 100%; min-width: 560px; height: auto; color: var(--fg); }
+figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+figcaption { font-size: .9rem; color: var(--muted); max-width: 66ch; }
+
+.formula { font-family: var(--f-mono); font-size: .95rem; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: nowrap; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+  display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card .k { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.card .v { font-weight: 600; }
+.card p { font-size: .92rem; color: var(--muted); }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .93rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+tr:last-child td { border-bottom: 0; }
+td code { color: var(--muted); }
+
+.road { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; counter-reset: step; }
+.road li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; position: relative; padding-bottom: 16px; }
+.road li::before { counter-increment: step; content: counter(step); width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-family: var(--f-mono); font-size: .85rem; border: 1.5px solid var(--line);
+  background: var(--surface); color: var(--muted); z-index: 1; }
+.road li::after { content: ""; position: absolute; left: 15px; top: 30px; bottom: 0; width: 1.5px; background: var(--line); }
+.road li:last-child::after { display: none; }
+.road li.done::before { content: "✓"; background: var(--done-soft); border-color: var(--done); color: var(--done); }
+.road li.next::before { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.road li.cond::before { border-style: dashed; }
+.road .body { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding-top: 3px; }
+.road .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.road .title b { font-family: var(--f-display); font-weight: 600; }
+.pill { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; padding: 1px 8px;
+  border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.pill.done { color: var(--done); border-color: var(--done); background: var(--done-soft); }
+.pill.next { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.road p { font-size: .93rem; color: var(--muted); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: .88rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+
+dl.gloss { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; font-size: .92rem; }
+dl.gloss dt { font-family: var(--f-mono); font-size: .85rem; }
+dl.gloss dd { margin: 0; color: var(--muted); min-width: 0; }
+@media (max-width: 520px) { dl.gloss { grid-template-columns: 1fr; } dl.gloss dd { margin-bottom: 6px; } }
+footer { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+
+<main class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:12px">
+  <span class="eyebrow">SACred · stability during pyrolysis · as of 2026-12-10</span>
+  <h1>Pyrolysis Stability Roadmap</h1>
+  <p class="lede">SACred proposes copying the metal sites of enzymes into graphene as single-atom catalysts for hydrogen
+    evolution. We already have candidate sites and their hydrogen binding. Before the paper can say these sites are
+    worth making, it has to show that they survive the way such catalysts are actually made.</p>
+</header>
+
+<section>
+  <div class="question">
+    <span class="eyebrow">The question right now</span>
+    <strong>Does the Co atom stay in its site at 800–1000 °C for about 1 hour?</strong>
+    <span class="muted">That is a typical pyrolysis step; some recipes go to 1050 °C for 5 h. Sites tested:
+      <span class="mono">Co-N3C:DV</span> and <span class="mono">Co-N2OC:DV:NONC</span>.</span>
+    <span><b>Answer at PBE-D3 (9 Dec):</b> yes, in both sites. Co prefers the site over Co metal, N does not leave,
+      and Co cannot hop out (S1–S3 below).</span>
+  </div>
+</section>
+
+<section>
+  <h2>Three ways the site can fail</h2>
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 720 262" role="img" aria-label="A Co site can fail in three ways: Co leaves and joins Co metal (step S1), an N atom leaves as N2 (step S2), or Co hops out over an energy barrier (step S3).">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <rect x="16" y="92" width="214" height="78" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+        <text x="123" y="124" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="600" fill="currentColor">Co in its site</text>
+        <text x="123" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="var(--muted)">N-doped hole in graphene</text>
+
+        <g fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M230 120 C 320 120, 330 52, 424 52" marker-end="url(#arr)"/>
+          <path d="M230 131 L 424 131" marker-end="url(#arr)"/>
+          <path d="M230 142 C 320 142, 330 210, 424 210" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+        </g>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="var(--accent)" text-anchor="middle">
+          <text x="318" y="72">S1</text><text x="318" y="124">S2</text><text x="318" y="196">S3</text>
+        </g>
+
+        <g font-family="Inter, sans-serif">
+          <rect x="428" y="20" width="276" height="64" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
+          <text x="444" y="46" font-size="14" font-weight="600" fill="currentColor">Co leaves, joins Co metal</text>
+          <text x="444" y="68" font-size="12" fill="var(--muted)">free energy vs temperature</text>
+
+          <rect x="428" y="99" width="276" height="64" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
+          <text x="444" y="125" font-size="14" font-weight="600" fill="currentColor">An N atom leaves as N₂</text>
+          <text x="444" y="147" font-size="12" fill="var(--muted)">depends on the gas: N₂ or NH₃</text>
+
+          <rect x="428" y="178" width="276" height="64" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <text x="444" y="204" font-size="14" font-weight="600" fill="currentColor">Co hops out over a barrier</text>
+          <text x="444" y="226" font-size="12" fill="var(--muted)">energy gate first, barrier only if needed</text>
+        </g>
+      </svg>
+    </div>
+    <figcaption>S1 and S2 ask whether leaving is favourable at pyrolysis temperature. S3 (dashed) asks whether it can
+      happen fast enough. All three are now answered: Co stays (S3 needed only the energy gate, no barrier).</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Why we test against experiment first</h2>
+  <p>Every answer is a difference. For S1 it is the free energy of Co in the site compared with Co in a metal
+    particle:</p>
+  <div class="formula">ΔG_f(T) = G(Co in site) − G(empty site) − μ_Co(T, metal)&nbsp;&nbsp;&nbsp;negative → Co prefers the site</div>
+  <p>The terms on the right are references: Co metal, the empty site, and for S2 the gases N₂ and NH₃. If a
+    reference is wrong, every result is wrong by the same amount. So we first check the method on systems where
+    experiment knows the answer, then measure the sites. At 1000 °C the free energy also needs the vibrations, not
+    only the energy at 0 K.</p>
+  <p class="muted">Starting point: at 0 K (PBE-D3, tight S0 structures), Co is 2.69 eV (Co-N3C:DV) and 1.57 eV
+    (Co-N2OC:DV:NONC) more stable in the site than in Co metal. The corrections we are now adding are of order 0.1 eV.</p>
+</section>
+
+<section>
+  <h2>How each number is made</h2>
+  <div class="cards">
+    <div class="card"><span class="k">Structures and vibrations</span><span class="v">PBE-D3</span>
+      <p>All relaxations and all frequencies. Decided 2026-12-03; no +U.</p></div>
+    <div class="card"><span class="k">Final energies</span><span class="v">HSE06-D3, not for Co metal</span>
+      <p>One calculation per structure at the PBE-D3 geometry, used where Co metal does not enter: N loss, spin
+        states, differences between sites. Reactions with Co metal stay at PBE-D3 + JANAF (decided 2026-12-04):
+        HSE06-D3 puts fcc and hcp Co in the wrong order, also with norm-conserving SG15 pseudopotentials.</p></div>
+    <div class="card"><span class="k">Co metal at temperature</span><span class="v">DFT at 0 K + JANAF</span>
+      <p>Adopted 2026-12-03: temperature dependence from the measured tables, because harmonic phonons miss part of it.</p></div>
+    <div class="card"><span class="k">Gas molecules</span><span class="v">Ideal gas + vibrations</span>
+      <p>Checked in R0 stage 1b: the temperature dependence is right.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>What is done</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Step</th><th>Question in plain words</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><b>R0 stage 1</b></td><td>Does the method get structures and energies right? Co metal, CoO, N₂, H₂, NH₃, H₂O against experiment.</td>
+          <td>Co metal is bound 0.74 eV/atom too strongly, mostly a known PBE error. Gas bond lengths are slightly long.<br><code>data/bench_stage1.csv</code></td></tr>
+        <tr><td><b>S0</b></td><td>Clean, tightly relaxed structures of the 2 Co sites and the 2 empty sites.</td>
+          <td>Done. Co-N3C accepted slightly above the force target (1.5e-4 Ry/bohr).<br><code>dft/runs/graphene</code></td></tr>
+        <tr><td><b>R0 stage 1b</b></td><td>Does the method get the temperature effects right?</td>
+          <td>Gases: yes, the error stays constant (−0.44 eV for N₂ + 3 H₂ → 2 NH₃, all in the 0 K energy). Co metal: 0.06–0.10 eV off at 1000–1300 K, so its temperature dependence now comes from JANAF.<br><code>data/bench_thermo_pbe_d3.csv</code>, <code>data/mu_co_janaf.csv</code></td></tr>
+        <tr><td><b>Electrons at temperature</b></td><td>Do hot electrons change which place Co prefers?</td>
+          <td>Barely: at most 0.12 eV (Co-N3C:DV at 1300 K), against margins of 2.69 / 1.57 eV.<br><code>data/el_fd.csv</code></td></tr>
+        <tr><td><b>R0 stage 2, first try</b></td><td>Does HSE06-D3 make the benchmark energies better?</td>
+          <td>Not usable: with ultrasoft pseudopotentials the exchange energy of a Co atom and of Co metal do not match.
+            fcc and hcp Co come out 0.75 eV/atom apart (measured: 0.005 eV).<br><code>data/bench_stage2.csv</code></td></tr>
+        <tr><td><b>R0 stage 2, SG15 redo</b></td><td>Does HSE06-D3 work with the usual norm-conserving pseudopotentials?</td>
+          <td>Not for Co metal: fcc still ends 0.09–0.25 eV/atom below hcp (measured: hcp lower by 0.005 eV), whatever
+            settings we tried, and HSE06 finds several solutions for fcc. Papers report the same failure for magnetic Co.
+            So reactions with Co metal stay at PBE-D3 + JANAF.<br><code>data/hse_probe_diag.csv</code>, <code>data/bench_nc.csv</code></td></tr>
+        <tr><td><b>S1, empty sites</b></td><td>How do the empty holes vibrate?</td>
+          <td>Done: all vibrations are real and stiff (lowest 310 / 268 cm⁻¹), zero-point energy 0.57 / 0.54 eV.<br><code>data/stability_s1_modes.csv</code></td></tr>
+        <tr><td><b>S1, Co sites</b></td><td>At pyrolysis temperature, does Co prefer the site or a Co metal particle?</td>
+          <td>The site, in both. With vibrations and hot electrons included, Co's free energy is lower than in Co metal by
+            2.60 / 2.57 eV in Co-N3C:DV and 1.38 / 1.30 eV in Co-N2OC:DV:NONC (1000 / 1300 K). All vibrations are real
+            (lowest 97 / 128 cm⁻¹). Co-N3C:DV needed 11 calculations redone: a restart had settled into a second
+            magnetic state, 85 meV higher; the rerun was held in the right state first. The entropy of where Co can sit changes nothing: at equilibrium
+            nearly every site holds Co (empty fraction ≤ 10⁻⁵ at 1300 K). Check with the second carbon shell also
+            vibrating (Co-N3C:DV): it shifts the result by +0.13 / +0.17 eV to −2.47 / −2.40 eV, more than the 0.05 eV
+            we had set as acceptable, so the vibrational part carries about ±0.2 eV; the sign stays.<br><code>data/stability_free_energy.csv</code>, <code>data/stability_s1_modes.csv</code>, <code>data/stability_s1_conf.csv</code>, <code>data/stability_s1_shell2.csv</code></td></tr>
+        <tr><td><b>S2, N loss</b></td><td>Does an N atom leave the site at pyrolysis temperature?</td>
+          <td>No. Removing an N costs at least 1.01 eV (Co-N2OC:DV:NONC) and 2.29 eV (Co-N3C:DV) of free energy up to
+            1050 °C, even at very low N₂ pressure (10⁻⁶ bar); via NH₃ under H₂ (JANAF gas data) it costs 1.26 / 2.54 eV.
+            The tighter re-check changed the first pass by only 0.01–0.02 eV, and both magnetic starts end in the same
+            state.<br><code>data/stability_s2b.csv</code>, <code>data/stability_s2_dg.csv</code></td></tr>
+        <tr><td><b>S3, Co escape</b></td><td>Can Co hop out of the hole fast enough?</td>
+          <td>No. Co just outside the hole, on the next intact carbon ring 5.4 Å away, is 6.91 eV (Co-N3C:DV) and
+            5.82 eV (Co-N2OC:DV:NONC) above Co in the site. The barrier to get there is at least that high, above the
+            4.68 eV (1000 °C, 1 h) and 5.03 eV (1050 °C, 5 h) limits for a hop to happen even once, so no barrier
+            calculation is needed. Both magnetic starts end in the same state. Snapshots along the way out (for training a machine-learned
+            potential, not a barrier): 9 of 9 converged for Co-N3C:DV, 7 of 9 for Co-N2OC:DV:NONC; the two that do not
+            converge are left out.<br><code>data/stability_s3.csv</code>, <code>data/stability_s3_gate.csv</code>, <code>data/stability_s3_img.csv</code></td></tr>
+        <tr><td><b>Earlier hints</b></td><td>Can Co get out at all?</td>
+          <td>Quick xTB model: pulling Co out costs at least 6.6 / 5.7 eV. Literature: metal atoms in double vacancies need about 5 eV to move (Krasheninnikov et al. 2009).<br><code>data/xtb_stability.csv</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Where the Co metal error comes from</h2>
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 680 176" role="img" aria-label="Error of the harmonic Co free energy: 0.062 eV at 1000 K and 0.096 eV at 1300 K. Electronic part from DFT 0.014 and 0.024 eV, magnetism 0.005 and 0.014 eV; the largest part, 0.043 and 0.059 eV, remains for the lattice and thermal expansion.">
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="currentColor">
+          <text x="104" y="45" text-anchor="end">1000 K</text>
+          <text x="104" y="100" text-anchor="end">1300 K</text>
+        </g>
+        <!-- scale: 0 eV at x=120, 0.10 eV at x=600 (4800 px per eV) -->
+        <g stroke="var(--line)" stroke-width="1">
+          <line x1="120" y1="18" x2="120" y2="128"/><line x1="216" y1="18" x2="216" y2="128"/>
+          <line x1="312" y1="18" x2="312" y2="128"/><line x1="408" y1="18" x2="408" y2="128"/>
+          <line x1="504" y1="18" x2="504" y2="128"/><line x1="600" y1="18" x2="600" y2="128"/>
+        </g>
+        <rect x="120.0" y="25" width="69.2" height="30" fill="var(--el)"/>
+        <rect x="189.2" y="25" width="23.3" height="30" fill="var(--mag)"/>
+        <rect x="212.6" y="25" width="205.5" height="30" fill="var(--rest)"/>
+        <rect x="120.0" y="80" width="114.0" height="30" fill="var(--el)"/>
+        <rect x="234.0" y="80" width="67.4" height="30" fill="var(--mag)"/>
+        <rect x="301.4" y="80" width="280.9" height="30" fill="var(--rest)"/>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="currentColor">
+          <text x="424" y="45">0.062 eV</text>
+          <text x="588" y="100">0.096 eV</text>
+        </g>
+        <g font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--muted)" text-anchor="middle">
+          <text x="120" y="146">0</text><text x="216" y="146">0.02</text><text x="312" y="146">0.04</text>
+          <text x="408" y="146">0.06</text><text x="504" y="146">0.08</text><text x="600" y="146">0.10 eV</text>
+        </g>
+        <text x="360" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="var(--muted)">how much too high the harmonic μ_Co is, per Co atom</text>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--el)"></i>electronic (DFT, Fermi–Dirac)</span>
+      <span><i class="sw" style="background:var(--mag)"></i>magnetism</span>
+      <span><i class="sw" style="background:var(--rest)"></i>rest: lattice too small, thermal expansion</span>
+    </div>
+    <figcaption>Magnetism adds a lot of heat capacity near the Curie point (about 1390 K) but little free energy below it:
+      0.005 eV at 1000 K (SGTE model). The electronic part is now computed with DFT (Fermi–Dirac smearing at the
+      real temperature); it is about half of the earlier textbook estimate, so the lattice is the largest part
+      (<code>data/el_fd.csv</code>, <code>data/co_mag_el_estimate.csv</code>). Taking the Co temperature dependence from JANAF includes all three
+      parts at once.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Roadmap</h2>
+  <ol class="road">
+    <li class="done"><div class="body"><div class="title"><b>R0 stage 1</b><span class="pill done">done</span></div>
+      <p>Structures and energies of the benchmark systems against experiment.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>S0</b><span class="pill done">done</span></div>
+      <p>Tight structures of the two Co sites and the two empty sites.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>R0 stage 1b</b><span class="pill done">done</span></div>
+      <p>Temperature effects of the benchmarks against experiment.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>Co metal reference</b><span class="pill done">done</span></div>
+      <p>JANAF adopted for μ_Co(T); hot electrons in the sites checked (at most 0.12 eV).</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>R0 stage 2</b><span class="pill done">decided</span></div>
+      <p>HSE06-D3 fails for Co metal with both kinds of pseudopotential, so reactions with Co metal use PBE-D3 + JANAF;
+        HSE06-D3 only where Co metal does not enter.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>S1</b><span class="pill done">done</span></div>
+      <p>Vibrations of Co and its 4 neighbours in each site → ΔG_f(T). Even at 1300 K, Co prefers the site over Co
+        metal by 2.57 eV (Co-N3C) and 1.30 eV (Co-N2OC). The entropy of where Co can sit changes nothing; adding the
+        second carbon shell moves Co-N3C by +0.17 eV (to 2.40 eV), so these numbers carry about ±0.2 eV.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>S2</b><span class="pill done">done</span></div>
+      <p>Remove one N: costs at least 1.01 eV in N₂ or NH₃ gas, so N stays. The tighter re-check from two magnetic
+        starting points confirms it; no further calculations needed for N loss.</p></div></li>
+    <li class="done"><div class="body"><div class="title"><b>S3</b><span class="pill done">done</span></div>
+      <p>Co just outside the hole costs 6.91 eV (Co-N3C) and 5.82 eV (Co-N2OC), above the 5.03 eV limit for 1050 °C
+        and 5 h, so escape is ruled out and no barrier calculation is needed.</p></div></li>
+    <li class="next"><div class="body"><div class="title"><b>Last checks</b><span class="pill next">running</span></div>
+      <p>HSE06-D3 energy difference between the two sites (11 Dec, Co-N3C run converged): Co-N3C:DV is favoured by
+        1.39 eV, against 1.40 eV at PBE-D3 in the same setup, so the best estimate is 1.11 eV and the order of the sites
+        stays. The Co-N2OC side is not fully converged yet; from the Co-N3C run the remaining error is a few meV.
+        The entropy of where Co can sit and the second-shell check are done; neither changes a sign.<br><code>data/stability_hse_ddef.csv</code></p></div></li>
+    <li class="next"><div class="body"><div class="title"><b>Hydrogen binding with vibrations</b><span class="pill next">almost done</span></div>
+      <p>So far the hydrogen binding free energy ΔG_H adds the same +0.24 eV to every site. Each H state now has its own
+        value from the vibrations of the bound H atom, as in Vijay et al. 2020 (141 states, mean +0.205 eV). Open: Ni-O4
+        has a lower H position (0.17 eV lower at Γ), its k-point check runs (27001072); then ΔG_H is recomputed. Not
+        yet for the MoS₂ reference.<br><code>data/dgh_corr.csv</code></p></div></li>
+    <li class="next"><div class="body"><div class="title"><b>S4, as a learning exercise</b><span class="pill next">running</span></div>
+      <p>Not needed for the answer: it would matter only if a result landed within 0.3 eV of zero, and none did
+        (closest: 1.01 eV). We run it anyway to learn the method and to check the harmonic vibrations. A
+        machine-learned potential (MACE, fine-tuned on 379 of our DFT snapshots) runs hot molecular dynamics, asks for
+        DFT labels where it is unsure, and retrains; then thermodynamic integration gives the part of the free energy
+        that the ideal-spring model misses. Round 0: models trained; hot dynamics with them run on Curta (27001120).</p></div></li>
+    <li><div class="body"><div class="title"><b>Paper</b><span class="pill">last</span></div>
+      <p>Section “Stability during pyrolysis” in the draft, every number traced to a data file.</p></div></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Words used here</h2>
+  <dl class="gloss">
+    <dt>Pyrolysis</dt><dd>Heating the precursor without air; the step that makes real single-atom catalysts.</dd>
+    <dt>DV</dt><dd>Double vacancy: a hole in graphene where two C atoms are missing; the metal sits in it.</dd>
+    <dt>ΔG_f(T)</dt><dd>Free energy of Co in the site relative to Co metal; negative means the site wins.</dd>
+    <dt>PBE-D3</dt><dd>The standard DFT method used for structures and vibrations, with a dispersion correction.</dd>
+    <dt>HSE06-D3</dt><dd>A more accurate, more expensive DFT method for final energies; here not used for Co metal, which it gets wrong.</dd>
+    <dt>Pseudopotential</dt><dd>Stands in for the inner electrons of each atom. Ultrasoft ones are cheap but gave
+      inconsistent HSE06 energies here; norm-conserving ones (SG15) are the usual choice for HSE06.</dd>
+    <dt>Zero-point energy</dt><dd>Vibrational energy an atom keeps even at 0 K.</dd>
+    <dt>Harmonic</dt><dd>Vibrations treated as ideal springs; cheap, and it misses electronic and magnetic effects.</dd>
+    <dt>JANAF</dt><dd>NIST-JANAF Thermochemical Tables: measured heat capacities and free energies up to 6000 K.</dd>
+  </dl>
+</section>
+
+<footer>Source of record: <code>project.md</code> (dated log, numbers with data files) and <code>paper/stability_plan.md</code>.
+  All values are draft results.</footer>
+
+</main>

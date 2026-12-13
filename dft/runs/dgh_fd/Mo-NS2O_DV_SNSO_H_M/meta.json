@@ -1,0 +1,17 @@
+{
+ "system": "Mo-NS2O:DV:SNSO",
+ "state": "H_M",
+ "stage": "harmonic dG_H (H-only finite differences)",
+ "start": "positions of graphene/Mo-NS2O_DV_SNSO/H_M/scf.in",
+ "k": "gamma",
+ "ih": 71,
+ "delta_A": 0.01,
+ "displacements": [
+  "disp_71xm.in",
+  "disp_71xp.in",
+  "disp_71ym.in",
+  "disp_71yp.in",
+  "disp_71zm.in",
+  "disp_71zp.in"
+ ]
+}

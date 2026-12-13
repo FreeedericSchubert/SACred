@@ -1,0 +1,22 @@
+quantity,system,rung,dft,exp,diff,unit,note
+"k correction E(dense) - E(HSE mesh), PBE-D3",Co_hcp,pbe_d3,0.02254,,,eV/cell,
+"k correction E(dense) - E(HSE mesh), PBE-D3",Co_fcc,pbe_d3,0.0079812,,,eV/cell,
+"k correction E(dense) - E(HSE mesh), PBE-D3",CoO,pbe_d3,-0.028083,,,eV/cell,
+Co atom E(seed d3) - E(seed d2),Co_atom,hse_d3,4.7892e-05,,,eV,
+Co atom E(seed d3) - E(seed d2),Co_atom,pbe_d3,-0.0033956,,,eV,
+moment per Co,Co_hcp,pbe_d3,1.595,1.72,-0.125,muB,DFT spin only; exp includes the orbital moment
+moment per Co,Co_fcc,pbe_d3,1.63,,,muB,
+|moment| per Co,CoO,pbe_d3,2.4007,,,muB,integrated in QE's atomic sphere
+E(fcc) - E(hcp),Co,pbe_d3,19.349,4.6846,14.664,meV/Co,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,pbe_d3,5.5333,4.4059,1.1275,eV/Co,"exp: DeltasubH(0 K), no ZPE"
+Co + H2O -> CoO + H2,reaction,pbe_d3,1.202,0.31272,0.88933,eV,"exp: DeltarH(0 K) minus ZPE (gas exp, solids PBE-D3: missing, solids left in)"
+N2 + 3 H2 -> 2 NH3,reaction,pbe_d3,-2.1153,-1.6929,-0.4224,eV,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+moment per Co,Co_hcp,hse_d3,1.815,1.72,0.095,muB,DFT spin only; exp includes the orbital moment
+moment per Co,Co_fcc,hse_d3,1.84,,,muB,
+|moment| per Co,CoO,hse_d3,2.6285,,,muB,integrated in QE's atomic sphere
+E(fcc) - E(hcp),Co,hse_d3,-748.29,4.6846,-752.98,meV/Co,exp: transition enthalpy at 700 K; sign is the test
+cohesive energy,Co,hse_d3,26.097,4.4059,21.691,eV/Co,"exp: DeltasubH(0 K), no ZPE"
+Co + H2O -> CoO + H2,reaction,hse_d3,-0.55212,0.31272,-0.86484,eV,"exp: DeltarH(0 K) minus ZPE (gas exp, solids PBE-D3: missing, solids left in)"
+N2 + 3 H2 -> 2 NH3,reaction,hse_d3,-2.2635,-1.6929,-0.57061,eV,exp: DeltarH(0 K) minus ZPE difference (0.894 eV)
+EXX stopped: half spread of last two outer energies,Co_fcc,hse_d3,0.0026461,,,eV/cell,"Co_fcc/hse_d3/relax.out, last dexx 3.0e-08 Ry"
+EXX stopped: half spread of last two outer energies,Co_atom,hse_d3,0,,,eV/cell,"Co_atom/hse_d3_ramp_d3/hse.out, last dexx 4.3e-10 Ry"

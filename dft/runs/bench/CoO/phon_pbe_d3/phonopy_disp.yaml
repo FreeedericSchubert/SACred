@@ -1,0 +1,251 @@
+phonopy:
+  version: "4.13.0"
+  frequency_unit_conversion_factor: 15.633302
+  symmetry_tolerance: 1.00000e-05
+
+physical_unit:
+  atomic_mass: "AMU"
+  length: "angstrom"
+
+magnetic_space_group:
+  uni_number: 1332
+  msg_type: 4
+
+primitive_matrix:
+- [  1.000000000000000,  0.000000000000000,  0.000000000000000 ]
+- [  0.000000000000000,  1.000000000000000,  0.000000000000000 ]
+- [  0.000000000000000,  0.000000000000000,  1.000000000000000 ]
+
+supercell_matrix:
+- [   2,   0,   0 ]
+- [   0,   2,   0 ]
+- [   0,   0,   2 ]
+
+primitive_cell:
+  lattice:
+  - [     4.418118238000001,     2.363028554000000,     2.363028554000001 ] # a
+  - [     2.363028554000000,     4.418118238000000,     2.363028554000000 ] # b
+  - [     2.363028554000001,     2.363028554000002,     4.418118238000002 ] # c
+  points:
+  - symbol: Co # 1
+    coordinates: [  0.000000000000000,  0.000000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    magnetic_moment: 1.00000000
+  - symbol: Co # 2
+    coordinates: [  0.500000000000000,  0.500000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    magnetic_moment: -1.00000000
+  - symbol: O # 3
+    coordinates: [  0.249999853075871,  0.249999853075871,  0.249999853075871 ]
+    mass: 15.999400
+    magnetic_moment: 0.00000000
+  - symbol: O # 4
+    coordinates: [  0.750000146935065,  0.750000146935065,  0.750000146935065 ]
+    mass: 15.999400
+    magnetic_moment: 0.00000000
+  reciprocal_lattice: # without 2pi
+  - [     0.360850923506690,    -0.125745845376706,    -0.125745845376706 ] # a*
+  - [    -0.125745845376706,     0.360850923506690,    -0.125745845376706 ] # b*
+  - [    -0.125745845376706,    -0.125745845376706,     0.360850923506690 ] # c*
+
+unit_cell:
+  lattice:
+  - [     4.418118238000000,     2.363028554000000,     2.363028554000000 ] # a
+  - [     2.363028554000000,     4.418118238000000,     2.363028554000000 ] # b
+  - [     2.363028554000000,     2.363028554000000,     4.418118238000000 ] # c
+  points:
+  - symbol: Co # 1
+    coordinates: [  0.000000000000000,  0.000000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 2
+    coordinates: [  0.500000000000000,  0.500000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    reduced_to: 2
+    magnetic_moment: -1.00000000
+  - symbol: O # 3
+    coordinates: [  0.249999853075871,  0.249999853075871,  0.249999853075871 ]
+    mass: 15.999400
+    reduced_to: 3
+    magnetic_moment: 0.00000000
+  - symbol: O # 4
+    coordinates: [  0.750000146935065,  0.750000146935065,  0.750000146935065 ]
+    mass: 15.999400
+    reduced_to: 4
+    magnetic_moment: 0.00000000
+
+supercell:
+  lattice:
+  - [     8.836236476000000,     4.726057108000000,     4.726057108000000 ] # a
+  - [     4.726057108000000,     8.836236476000000,     4.726057108000000 ] # b
+  - [     4.726057108000000,     4.726057108000000,     8.836236476000000 ] # c
+  points:
+  - symbol: Co # 1
+    coordinates: [  0.000000000000000,  0.000000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 2
+    coordinates: [  0.500000000000000,  0.000000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 3
+    coordinates: [  0.000000000000000,  0.500000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 4
+    coordinates: [  0.500000000000000,  0.500000000000000,  0.000000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 5
+    coordinates: [  0.000000000000000,  0.000000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 6
+    coordinates: [  0.500000000000000,  0.000000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 7
+    coordinates: [  0.000000000000000,  0.500000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 8
+    coordinates: [  0.500000000000000,  0.500000000000000,  0.500000000000000 ]
+    mass: 58.933195
+    reduced_to: 1
+    magnetic_moment: 1.00000000
+  - symbol: Co # 9
+    coordinates: [  0.250000000000000,  0.250000000000000,  0.250000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 10
+    coordinates: [  0.750000000000000,  0.250000000000000,  0.250000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 11
+    coordinates: [  0.250000000000000,  0.750000000000000,  0.250000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 12
+    coordinates: [  0.750000000000000,  0.750000000000000,  0.250000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 13
+    coordinates: [  0.250000000000000,  0.250000000000000,  0.750000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 14
+    coordinates: [  0.750000000000000,  0.250000000000000,  0.750000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 15
+    coordinates: [  0.250000000000000,  0.750000000000000,  0.750000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: Co # 16
+    coordinates: [  0.750000000000000,  0.750000000000000,  0.750000000000000 ]
+    mass: 58.933195
+    reduced_to: 9
+    magnetic_moment: -1.00000000
+  - symbol: O # 17
+    coordinates: [  0.124999926537935,  0.124999926537935,  0.124999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 18
+    coordinates: [  0.624999926537935,  0.124999926537935,  0.124999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 19
+    coordinates: [  0.124999926537935,  0.624999926537935,  0.124999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 20
+    coordinates: [  0.624999926537935,  0.624999926537935,  0.124999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 21
+    coordinates: [  0.124999926537935,  0.124999926537935,  0.624999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 22
+    coordinates: [  0.624999926537935,  0.124999926537935,  0.624999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 23
+    coordinates: [  0.124999926537935,  0.624999926537935,  0.624999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 24
+    coordinates: [  0.624999926537935,  0.624999926537935,  0.624999926537935 ]
+    mass: 15.999400
+    reduced_to: 17
+    magnetic_moment: 0.00000000
+  - symbol: O # 25
+    coordinates: [  0.375000073467533,  0.375000073467533,  0.375000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 26
+    coordinates: [  0.875000073467533,  0.375000073467533,  0.375000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 27
+    coordinates: [  0.375000073467533,  0.875000073467533,  0.375000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 28
+    coordinates: [  0.875000073467533,  0.875000073467533,  0.375000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 29
+    coordinates: [  0.375000073467533,  0.375000073467533,  0.875000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 30
+    coordinates: [  0.875000073467533,  0.375000073467533,  0.875000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 31
+    coordinates: [  0.375000073467533,  0.875000073467533,  0.875000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+  - symbol: O # 32
+    coordinates: [  0.875000073467533,  0.875000073467533,  0.875000073467533 ]
+    mass: 15.999400
+    reduced_to: 25
+    magnetic_moment: 0.00000000
+
+displacements:
+- atom:    1
+  displacement:
+    [   0.0079754654341782,  0.0042656741031300,  0.0042656741031300 ]
+- atom:   17
+  displacement:
+    [   0.0079754654341782,  0.0042656741031300,  0.0042656741031300 ]

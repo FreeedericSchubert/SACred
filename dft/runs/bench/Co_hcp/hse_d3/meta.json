@@ -1,0 +1,6 @@
+{
+ "system": "Co_hcp",
+ "rung": "hse_d3",
+ "start": "PBE-D3 structure of bulk/Co_tight; HSE k 8x8x6, q 4x4x3; PBE-D3 k correction to 16x16x10",
+ "stage": "R0 stage 2"
+}

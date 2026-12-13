@@ -1,0 +1,8 @@
+runs/graphene/Co-N4_DV/tight_bare
+runs/graphene/Fe-N4_DV/tight_bare
+runs/graphene/Zn-N4_DV/tight_bare
+runs/graphene/Cu-N4_DV/tight_bare
+runs/graphene/_ref/site_N4_DV_tight
+runs/bulk/Fe_tight
+runs/bulk/Cu_tight
+runs/bulk/Zn_tight

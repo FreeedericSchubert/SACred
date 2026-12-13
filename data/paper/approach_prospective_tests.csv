@@ -1,0 +1,9 @@
+rule,against,window,odds_ratio,p_fisher
+best H position,enzyme knowledge,0.2000,2.3214,0.1707
+best H position,enzyme knowledge,0.3000,2.3932,0.1741
+best H position,xTB random sample,0.2000,1.2188,0.8134
+best H position,xTB random sample,0.3000,2.8283,0.0379
+H on the metal,enzyme knowledge,0.2000,3.0952,0.0865
+H on the metal,enzyme knowledge,0.3000,2.7692,0.0971
+H on the metal,xTB random sample,0.2000,1.9118,0.2183
+H on the metal,xTB random sample,0.3000,3.4714,0.0253

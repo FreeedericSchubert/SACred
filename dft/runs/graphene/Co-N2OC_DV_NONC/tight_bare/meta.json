@@ -1,0 +1,16 @@
+{
+ "motif": "Co-N2OC:DV:NONC",
+ "enzyme": "xTB scan: calibrated dG_H -0.07 eV (H_M)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  67
+ ],
+ "state": "tight_bare",
+ "start": "scf.in of Co-N2OC_DV_NONC/bare (Gamma-relaxed geometry), relaxed again at 3x3x1 k with tight thresholds (S0, paper/stability_plan.md)"
+}

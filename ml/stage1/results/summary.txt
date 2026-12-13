@@ -1,0 +1,57 @@
+A Co-N3C:DV        bare       Esp-Edft     +0.175  F_rmse 0.078  Fmax(DFT geom) 0.499  RMSD 0.004  H:  
+A Co-N3C:DV        H_M        Esp-Edft     +0.306  F_rmse 0.069  Fmax(DFT geom) 0.505  RMSD 0.013  H: Co70+ 
+A Co-N3C:DV        CH_HM      Esp-Edft     +0.847  F_rmse 0.201  Fmax(DFT geom) 1.657  RMSD 0.021  H: C41+ C41- 
+A Co-N3C:DV        Hdonor_C1  Esp-Edft     +0.545  F_rmse 0.169  Fmax(DFT geom) 1.602  RMSD 0.028  H: C41+ 
+A Co-N3C:DV        Hdonor_N2  Esp-Edft     -0.375  F_rmse 0.222  Fmax(DFT geom) 2.045  RMSD 0.049  H: N31+ 
+A Co-N3C:DV        Hdonor_N3  Esp-Edft     -0.254  F_rmse 0.217  Fmax(DFT geom) 1.610  RMSD 0.043  H: N50+ 
+A Co-N3C:DV        Hdonor_N4  Esp-Edft     -0.222  F_rmse 0.202  Fmax(DFT geom) 1.424  RMSD 0.040  H: N40+ 
+A Co-N2OC:DV:NONC  bare       Esp-Edft     +0.286  F_rmse 0.030  Fmax(DFT geom) 0.108  RMSD 0.002  H:  
+A Co-N2OC:DV:NONC  H_M        Esp-Edft     +0.245  F_rmse 0.028  Fmax(DFT geom) 0.129  RMSD 0.006  H: Co70+ 
+A Co-N2OC:DV:NONC  CH_HM      Esp-Edft     +0.323  F_rmse 0.085  Fmax(DFT geom) 0.518  RMSD 0.080  H: C40- Co70+ 
+A Co-N2OC:DV:NONC  Hdonor_C   Esp-Edft     +0.428  F_rmse 0.159  Fmax(DFT geom) 1.412  RMSD 0.023  H: C40+ 
+A Co-N2OC:DV:NONC  Hdonor_O   Esp-Edft     +0.244  F_rmse 0.028  Fmax(DFT geom) 0.101  RMSD 0.005  H: Co70+ 
+A H2               H2         Esp-Edft     +0.026  F_rmse 0.072  Fmax(DFT geom) 0.116  RMSD 0.014  H: H H 
+A Co-N2OC:DV:NONC  E(Hdonor_C)-E(H_M)         DFT -0.062  MACE@DFT +0.120  MACE relaxed -0.033 eV
+A Co-N2OC:DV:NONC  E(Hdonor_O)-E(H_M)         DFT +0.001  MACE@DFT -0.001  MACE relaxed +0.000 eV
+A Co-N2OC:DV:NONC  dG(H_M), 1 H               DFT +0.121  MACE@DFT +0.068  MACE relaxed +0.065 eV
+A Co-N2OC:DV:NONC  dG(CH_HM), 2 H             DFT +0.547  MACE@DFT +0.558  MACE relaxed +0.240 eV
+A Co-N3C:DV        E(Hdonor_C1)-E(H_M)        DFT -0.146  MACE@DFT +0.094  MACE relaxed -0.082 eV
+A Co-N3C:DV        E(Hdonor_N2)-E(H_M)        DFT +0.822  MACE@DFT +0.141  MACE relaxed -0.248 eV
+A Co-N3C:DV        E(Hdonor_N3)-E(H_M)        DFT +0.794  MACE@DFT +0.234  MACE relaxed -0.167 eV
+A Co-N3C:DV        E(Hdonor_N4)-E(H_M)        DFT +0.786  MACE@DFT +0.258  MACE relaxed -0.042 eV
+A Co-N3C:DV        dG(H_M), 1 H               DFT +0.055  MACE@DFT +0.172  MACE relaxed +0.164 eV
+A Co-N3C:DV        dG(CH_HM), 2 H             DFT +0.089  MACE@DFT +0.736  MACE relaxed +0.535 eV
+B Co-N3C:DV: eps_H anchored -15.732741676365519, MACE H2/2 -15.841541290283203
+B Co-N3C:DV: 18 H sites: M+ M- C41+ C41- N31+ N31- N50+ N50- N40+ N40- C29+ C30+ C32+ C39+ C42+ C49+ C51+ C52+
+B Co-N3C:DV n=1: 18 starts
+B Co-N3C:DV n=2: 153 starts
+B Co-N3C:DV n=3: 254 starts
+B Co-N3C:DV n=4: 254 starts
+B Co-N3C:DV: 679 relaxations in 1600 s, 52 flagged (H2/gone/unconverged), 514 distinct states
+B Co-N3C:DV anchored U=+0.0 V: <n_H> = 0.85; top: C41- (n=1, dG -0.03, p 0.43); C41+ (n=1, dG -0.02, p 0.38); bare (n=0, dG +0.00, p 0.15); Co70+ (n=1, dG +0.06, p 0.02); Co70- (n=1, dG +0.06, p 0.02)
+B Co-N3C:DV anchored U=-0.1 V: <n_H> = 1.45; top: C41- (n=1, dG -0.13, p 0.40); C41+ (n=1, dG -0.12, p 0.35); C41+ C51+ (n=2, dG -0.08, p 0.06); C32- C41- C49+ Co70- (n=4, dG -0.07, p 0.04); C32+ C41+ C49- Co70+ (n=4, dG -0.07, p 0.04)
+B Co-N3C:DV anchored U=-0.2 V: <n_H> = 3.99; top: C32- C41- C49+ Co70- (n=4, dG -0.47, p 0.38); C32+ C41+ C49- Co70+ (n=4, dG -0.47, p 0.38); C32- C39- C41- Co70- (n=4, dG -0.43, p 0.09); C39- C41+ C49- Co70+ (n=4, dG -0.41, p 0.04); C39+ C41- C49+ Co70- (n=4, dG -0.41, p 0.04)
+B Co-N3C:DV anchored U=-0.3 V: <n_H> = 4.00; top: C32+ C41+ C49- Co70+ (n=4, dG -0.87, p 0.38); C32- C41- C49+ Co70- (n=4, dG -0.87, p 0.38); C32- C39- C41- Co70- (n=4, dG -0.83, p 0.09); C39- C41+ C49- Co70+ (n=4, dG -0.81, p 0.04); C39+ C41- C49+ Co70- (n=4, dG -0.81, p 0.04)
+B Co-N3C:DV anchored U=-0.4 V: <n_H> = 4.00; top: C32- C41- C49+ Co70- (n=4, dG -1.27, p 0.38); C32+ C41+ C49- Co70+ (n=4, dG -1.27, p 0.38); C32- C39- C41- Co70- (n=4, dG -1.23, p 0.09); C39- C41+ C49- Co70+ (n=4, dG -1.21, p 0.04); C39+ C41- C49+ Co70- (n=4, dG -1.21, p 0.04)
+B Co-N3C:DV mace_h2  U=+0.0 V: <n_H> = 0.08; top: bare (n=0, dG +0.00, p 0.92); C41- (n=1, dG +0.08, p 0.04); C41+ (n=1, dG +0.09, p 0.03); Co70- (n=1, dG +0.16, p 0.00); Co70+ (n=1, dG +0.16, p 0.00)
+B Co-N3C:DV mace_h2  U=-0.1 V: <n_H> = 0.80; top: C41- (n=1, dG -0.02, p 0.40); C41+ (n=1, dG -0.01, p 0.36); bare (n=0, dG +0.00, p 0.20); Co70+ (n=1, dG +0.06, p 0.02); Co70- (n=1, dG +0.06, p 0.02)
+B Co-N3C:DV mace_h2  U=-0.2 V: <n_H> = 1.22; top: C41- (n=1, dG -0.12, p 0.44); C41+ (n=1, dG -0.11, p 0.39); C41+ C51+ (n=2, dG -0.06, p 0.04); Co70+ (n=1, dG -0.04, p 0.02); Co70- (n=1, dG -0.04, p 0.02)
+B Co-N3C:DV mace_h2  U=-0.3 V: <n_H> = 3.99; top: C32- C41- C49+ Co70- (n=4, dG -0.43, p 0.38); C32+ C41+ C49- Co70+ (n=4, dG -0.43, p 0.38); C32- C39- C41- Co70- (n=4, dG -0.40, p 0.09); C39- C41+ C49- Co70+ (n=4, dG -0.37, p 0.04); C39+ C41- C49+ Co70- (n=4, dG -0.37, p 0.04)
+B Co-N3C:DV mace_h2  U=-0.4 V: <n_H> = 4.00; top: C32- C41- C49+ Co70- (n=4, dG -0.83, p 0.38); C32+ C41+ C49- Co70+ (n=4, dG -0.83, p 0.38); C32- C39- C41- Co70- (n=4, dG -0.80, p 0.09); C39- C41+ C49- Co70+ (n=4, dG -0.77, p 0.04); C39+ C41- C49+ Co70- (n=4, dG -0.77, p 0.04)
+B Co-N2OC:DV:NONC: eps_H anchored -15.897975711448423, MACE H2/2 -15.841541290283203
+B Co-N2OC:DV:NONC: 18 H sites: M+ M- N41+ N41- O31+ O31- N50+ N50- C40+ C40- C29+ C30+ C32+ C39+ C42+ C49+ C51+ C52+
+B Co-N2OC:DV:NONC n=1: 18 starts
+B Co-N2OC:DV:NONC n=2: 153 starts
+B Co-N2OC:DV:NONC n=3: 253 starts
+B Co-N2OC:DV:NONC n=4: 259 starts
+B Co-N2OC:DV:NONC: 683 relaxations in 1797 s, 74 flagged (H2/gone/unconverged), 557 distinct states
+B Co-N2OC:DV:NONC anchored U=+0.0 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.22, p 1.00); bare (n=0, dG +0.00, p 0.00); C40+ (n=1, dG +0.10, p 0.00); C40- (n=1, dG +0.10, p 0.00); Co70+ (n=1, dG +0.12, p 0.00)
+B Co-N2OC:DV:NONC anchored U=-0.1 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.52, p 1.00); C40+ (n=1, dG -0.00, p 0.00); C40- (n=1, dG -0.00, p 0.00); bare (n=0, dG +0.00, p 0.00); Co70- (n=1, dG +0.02, p 0.00)
+B Co-N2OC:DV:NONC anchored U=-0.2 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.82, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -0.23, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -0.17, p 0.00); C40+ Co70+ (n=2, dG -0.15, p 0.00); C40- Co70- (n=2, dG -0.15, p 0.00)
+B Co-N2OC:DV:NONC anchored U=-0.3 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -1.12, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -0.63, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -0.57, p 0.00); C40+ C42+ C42+ Co70+ (n=4, dG -0.43, p 0.00); C40+ C49+ Co70+ (n=3, dG -0.41, p 0.00)
+B Co-N2OC:DV:NONC anchored U=-0.4 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -1.42, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -1.03, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -0.97, p 0.00); C40+ C42+ C42+ Co70+ (n=4, dG -0.83, p 0.00); C49+ C49+ Co70+ Co70- (n=4, dG -0.75, p 0.00)
+B Co-N2OC:DV:NONC mace_h2  U=+0.0 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.39, p 1.00); bare (n=0, dG +0.00, p 0.00); C40+ (n=1, dG +0.04, p 0.00); C40- (n=1, dG +0.04, p 0.00); Co70+ (n=1, dG +0.07, p 0.00)
+B Co-N2OC:DV:NONC mace_h2  U=-0.1 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.69, p 1.00); C40+ Co70+ (n=2, dG -0.07, p 0.00); C40- Co70- (n=2, dG -0.06, p 0.00); C40+ (n=1, dG -0.06, p 0.00); C32+ C49+ Co70- N50- (n=4, dG -0.06, p 0.00)
+B Co-N2OC:DV:NONC mace_h2  U=-0.2 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -0.99, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -0.46, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -0.39, p 0.00); C40+ C49+ Co70+ (n=3, dG -0.28, p 0.00); C40- C49- Co70- (n=3, dG -0.28, p 0.00)
+B Co-N2OC:DV:NONC mace_h2  U=-0.3 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -1.29, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -0.86, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -0.79, p 0.00); C40+ C42+ C42+ Co70+ (n=4, dG -0.65, p 0.00); C40+ C49+ Co70+ (n=3, dG -0.58, p 0.00)
+B Co-N2OC:DV:NONC mace_h2  U=-0.4 V: <n_H> = 3.00; top: C49+ Co70- N50- (n=3, dG -1.59, p 1.00); C32+ C49+ Co70- N50- (n=4, dG -1.26, p 0.00); C40+ C49+ C49+ Co70- (n=4, dG -1.19, p 0.00); C40+ C42+ C42+ Co70+ (n=4, dG -1.05, p 0.00); C49+ C49+ Co70+ Co70- (n=4, dG -0.97, p 0.00)

@@ -1,0 +1,179 @@
+calibrated xTB sites by metal and group:
+group  absent  foreign  native
+metal                         
+Co         53       25      18
+Cu         51       21      18
+Fe         52        5      36
+Mo         47       25       6
+Ni         53       17      26
+Pt         49       33       0
+Ru         53       41       0
+W          52       32       7
+Zn         34        5      16
+
+Q1 per metal (share with |dG_H| <= w; mean |dG_H|, eV):
+      near_0.3                mean_abs_dG                 sites               
+group   absent foreign native      absent foreign native absent foreign native
+metal                                                                         
+Co        0.53    0.32   0.11        0.40    0.51   0.52   53.0    25.0   18.0
+Cu        0.12    0.24   0.50        1.49    1.50   0.61   51.0    21.0   18.0
+Fe        0.63    0.40   0.78        0.32    0.33   0.30   52.0     5.0   36.0
+Mo        0.45    0.20   0.00        0.85    1.28   2.50   47.0    25.0    6.0
+Ni        0.17    0.29   0.42        0.81    0.69   0.59   53.0    17.0   26.0
+Pt        0.08    0.33    NaN        1.19    0.89    NaN   49.0    33.0    NaN
+Ru        0.04    0.02    NaN        1.09    1.05    NaN   53.0    41.0    NaN
+W         0.06    0.16   0.00        1.31    1.21   1.50   52.0    32.0    7.0
+Zn        0.18    0.20   0.62        0.50    1.21   0.37   34.0     5.0   16.0
+
+Q1 stratified differences (a - b):
+subset    value       a       b  metals  n_a  n_b   diff     lo    hi  p_perm
+   all near_0.2  native  absent       7  127  342  0.124  0.039 0.208   0.005
+   all near_0.2  native foreign       7  127  130  0.080 -0.019 0.184   0.229
+   all near_0.2 foreign  absent       9  204  444  0.021 -0.036 0.078   0.508
+   all near_0.3  native  absent       7  127  342  0.104  0.014 0.188   0.029
+   all near_0.3  native foreign       7  127  130  0.063 -0.051 0.173   0.346
+   all near_0.3 foreign  absent       9  204  444  0.011 -0.057 0.075   0.817
+   all near_0.5  native  absent       7  127  342  0.130  0.039 0.217   0.008
+   all near_0.5  native foreign       7  127  130  0.202  0.069 0.334   0.005
+   all near_0.5 foreign  absent       9  204  444  0.002 -0.070 0.071   1.000
+   all        a  native  absent       7  127  342 -0.066 -0.232 0.112   0.371
+   all        a  native foreign       7  127  130 -0.109 -0.398 0.202   0.423
+   all        a foreign  absent       9  204  444  0.015 -0.127 0.162   0.836
+n_C<=1 near_0.2  native  absent       7  118  216  0.122  0.033 0.210   0.013
+n_C<=1 near_0.2  native foreign       7  118   93  0.090 -0.015 0.192   0.147
+n_C<=1 near_0.2 foreign  absent       9  153  281  0.021 -0.040 0.082   0.612
+n_C<=1 near_0.3  native  absent       7  118  216  0.116  0.024 0.207   0.035
+n_C<=1 near_0.3  native foreign       7  118   93  0.104 -0.004 0.214   0.114
+n_C<=1 near_0.3 foreign  absent       9  153  281 -0.009 -0.083 0.064   0.889
+n_C<=1 near_0.5  native  absent       7  118  216  0.162  0.067 0.257   0.002
+n_C<=1 near_0.5  native foreign       7  118   93  0.267  0.128 0.408   0.000
+n_C<=1 near_0.5 foreign  absent       9  153  281 -0.027 -0.106 0.053   0.605
+n_C<=1        a  native  absent       7  118  216 -0.049 -0.228 0.151   0.588
+n_C<=1        a  native foreign       7  118   93 -0.131 -0.486 0.224   0.423
+n_C<=1        a foreign  absent       9  153  281  0.086 -0.088 0.278   0.349
+
+Q1 native threshold:
+ native_min    value      a      b  metals  n_a  n_b   diff     lo    hi  p_perm
+          1 near_0.3 native absent       7  183  220  0.057 -0.026 0.142   0.242
+          1        a native absent       7  183  220 -0.056 -0.216 0.116   0.461
+          2 near_0.3 native absent       7  160  263  0.078 -0.010 0.159   0.102
+          2        a native absent       7  160  263 -0.084 -0.238 0.086   0.270
+          5 near_0.3 native absent       7  127  342  0.104  0.017 0.187   0.032
+          5        a native absent       7  127  342 -0.066 -0.230 0.118   0.372
+         20 near_0.3 native absent       7   89  395  0.082 -0.017 0.184   0.146
+         20        a native absent       7   89  395 -0.072 -0.267 0.125   0.430
+
+Q2 calibration Monte Carlo, native - absent in share within 0.3 eV: {'draws': 2000, 'median': np.float64(-0.002), 'lo': np.float64(-0.087), 'hi': np.float64(0.084), 'share_positive': np.float64(0.484)}
+
+Q3 stability per metal:
+      holds_800                E_escape                 sites               
+group    absent foreign native   absent foreign native absent foreign native
+metal                                                                       
+Co         0.72    0.32   0.44     4.27    2.63   3.18   53.0    25.0   18.0
+Cu         0.52    0.23   0.17     3.71    2.60   2.35   52.0    22.0   18.0
+Fe         0.51    0.20   0.31     3.63    2.95   2.66   53.0     5.0   35.0
+Mn         0.77    0.46   0.41     4.62    3.16   3.41   53.0    26.0   17.0
+Mo         0.02    0.00   0.17    -0.44   -0.21   0.50   47.0    25.0    6.0
+Ni         0.62    0.41   0.15     3.98    3.13   1.99   53.0    17.0   26.0
+V          0.79    0.53   0.14     4.54    3.55   2.12   53.0    36.0    7.0
+W          0.71    0.44   0.00     4.33    3.31   1.06   52.0    32.0    7.0
+Zn         0.24    0.00   0.06     2.73    1.79   2.11   34.0     5.0   16.0
+subset            value      a      b  metals  n_a  n_b   diff     lo     hi  p_perm
+   all        holds_800 native absent       9  150  450 -0.326 -0.407 -0.245   0.000
+   all       holds_1000 native absent       9  150  450 -0.259 -0.327 -0.189   0.000
+   all         E_escape native absent       9  150  450 -1.317 -1.610 -1.019   0.000
+   all active_and_holds native absent       7  126  342 -0.085 -0.142 -0.028   0.014
+n_C<=1        holds_800 native absent       9  142  284 -0.238 -0.322 -0.149   0.000
+n_C<=1       holds_1000 native absent       9  142  284 -0.138 -0.210 -0.064   0.001
+n_C<=1         E_escape native absent       9  142  284 -0.931 -1.253 -0.625   0.000
+n_C<=1 active_and_holds native absent       7  118  216 -0.049 -0.105  0.008   0.137
+both near the optimum and holding the metal at 800 C:
+group  absent  foreign  native
+metal                         
+Co       0.51     0.20    0.11
+Cu       0.00     0.00    0.00
+Fe       0.31     0.00    0.26
+Mo       0.00     0.00    0.00
+Ni       0.06     0.12    0.00
+W        0.00     0.09    0.00
+Zn       0.00     0.00    0.00
+
+Q3b composition by group (escape-energy residual after metal, site and donors):
+         sites  share_SV   n_N   n_S   n_O   n_C  E_escape  residual
+group                                                               
+absent     450      0.08  0.96  0.78  0.92  1.26      3.79      0.09
+foreign    193      0.33  0.90  1.14  0.70  0.93      2.66     -0.18
+native     150      0.45  1.21  0.77  1.35  0.22      2.27     -0.03
+escape energy terms (eV): {'SV': np.float64(-1.68), 'n_S': np.float64(-1.26), 'n_O': np.float64(-0.9), 'n_C': np.float64(0.15)}
+DFT stability by group:
+         sites   E_f  U_diss  holds  holds_in_water
+group                                              
+absent      11  1.05   -0.54      4               3
+foreign      5  2.12   -1.03      0               0
+native      55  1.66   -1.02      8               4
+xTB escape energy against DFT: {'pairs': 64, 'rho_E_f': np.float64(-0.69), 'rho_U_diss': np.float64(0.64)}
+
+Q4 calibration residuals by group (eV):
+         size   mean  median
+group                       
+absent     13  0.516   0.510
+foreign     7  0.953   0.442
+native     64  0.606   0.438
+
+Q5 pool (|dG_H| <= 0.8 eV, no DFT yet):
+group  absent  native
+metal                
+Co         44      15
+Cu          8       5
+Fe         49      15
+Ni         27       9
+Zn         27      10
+DFT sample: 50 sites, about 1750 core-hours (35 per site)
+group  absent  native
+metal                
+Co          5       5
+Cu          5       5
+Fe          5       5
+Ni          5       5
+Zn          5       5
+
+Q5 results: 50 of 50 sites with DFT; H left the metal at 3, a donor lost at 13 (already in the xTB H structure at 6), intact 34
+       h_moved  detached  open_in_xtb
+metal                                
+Cu           0         8            6
+Ni           3         2            0
+Zn           0         3            0
+subset metal  group  sites  mae  mean_error  within_0.3_of_prediction  loo_mae_calibration  hit_0.2  hit_0.3  hit_0.5  intact_hit_0.2  intact_hit_0.3  intact_hit_0.5
+   all   all    all     50 0.32        0.10                      0.62                  NaN     0.38     0.44     0.66            0.30            0.36            0.48
+   all    Co    all     10 0.13        0.01                      1.00                 0.07     0.40     0.40     0.60            0.40            0.40            0.60
+   all    Cu    all     10 0.48       -0.04                      0.50                 0.37     0.10     0.10     0.50            0.00            0.00            0.20
+   all    Fe    all     10 0.33        0.29                      0.60                 0.33     0.80     0.90     1.00            0.80            0.90            1.00
+   all    Ni    all     10 0.32       -0.09                      0.50                 0.44     0.20     0.40     0.70            0.00            0.20            0.30
+   all    Zn    all     10 0.35        0.30                      0.50                 0.53     0.40     0.40     0.50            0.30            0.30            0.30
+   all   all absent     25 0.31        0.15                      0.60                  NaN     0.40     0.40     0.72            0.32            0.32            0.52
+   all   all native     25 0.34        0.04                      0.64                  NaN     0.36     0.48     0.60            0.28            0.40            0.44
+intact   all    all     34 0.26        0.16                      0.74                  NaN     0.44     0.53     0.71            0.44            0.53            0.71
+intact    Co    all     10 0.13        0.01                      1.00                 0.07     0.40     0.40     0.60            0.40            0.40            0.60
+intact    Cu    all      2 0.13        0.02                      1.00                 0.37     0.00     0.00     1.00            0.00            0.00            1.00
+intact    Fe    all     10 0.33        0.29                      0.60                 0.33     0.80     0.90     1.00            0.80            0.90            1.00
+intact    Ni    all      5 0.23        0.02                      0.80                 0.44     0.00     0.40     0.60            0.00            0.40            0.60
+intact    Zn    all      7 0.39        0.32                      0.43                 0.53     0.43     0.43     0.43            0.43            0.43            0.43
+intact   all absent     17 0.28        0.23                      0.65                  NaN     0.47     0.47     0.76            0.47            0.47            0.76
+intact   all native     17 0.23        0.09                      0.82                  NaN     0.41     0.59     0.65            0.41            0.59            0.65
+native - absent in the sample:
+         value      a      b  metals  n_a  n_b  diff     lo    hi  p_perm
+       hit_0.2 native absent       5   25   25 -0.04 -0.240 0.160   1.000
+       hit_0.3 native absent       5   25   25  0.08 -0.120 0.281   0.747
+       hit_0.5 native absent       5   25   25 -0.12 -0.360 0.120   0.534
+intact_hit_0.2 native absent       5   25   25 -0.04 -0.240 0.160   1.000
+intact_hit_0.3 native absent       5   25   25  0.08 -0.120 0.280   0.713
+intact_hit_0.5 native absent       5   25   25 -0.08 -0.280 0.120   0.739
+     abs_error native absent       5   25   25  0.03 -0.087 0.142   0.667
+native - absent in the population (window share x sample hit rate):
+         value  metals  window_native  window_absent  rate_native  rate_absent   diff     lo    hi
+       hit_0.2       5          0.833          0.663        0.363        0.347 -0.035 -0.224 0.145
+       hit_0.3       5          0.833          0.663        0.486        0.347  0.081 -0.087 0.253
+       hit_0.5       5          0.833          0.663        0.568        0.516 -0.005 -0.149 0.143
+intact_hit_0.2       5          0.833          0.663        0.316        0.302 -0.039 -0.205 0.139
+intact_hit_0.3       5          0.833          0.663        0.439        0.302  0.077 -0.075 0.242
+intact_hit_0.5       5          0.833          0.663        0.467        0.418 -0.011 -0.147 0.129

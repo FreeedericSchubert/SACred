@@ -1,0 +1,16 @@
+{
+ "motif": "Cu-N4:DV",
+ "enzyme": "B1 reference site (known fate in pyrolysis, paper/stability_plan.md)",
+ "imetal": 70,
+ "idonors": [
+  41,
+  31,
+  50,
+  40
+ ],
+ "fixed": [
+  14
+ ],
+ "state": "tight_bare",
+ "start": "scf.in of Cu-N4_DV/bare (Gamma-relaxed geometry), relaxed again at 3x3x1 k with tight thresholds (S0 protocol, B1 of paper/stability_plan.md)"
+}

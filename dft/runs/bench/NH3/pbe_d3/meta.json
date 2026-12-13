@@ -1,0 +1,6 @@
+{
+ "system": "NH3",
+ "rung": "pbe_d3",
+ "start": "ASE g2 geometry (experimental)",
+ "stage": "R0 stage 1"
+}
