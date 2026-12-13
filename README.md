@@ -12,6 +12,24 @@ GFN2-xTB and refined with DFT, for activity and for survival in synthesis.
 
 > Hackathon release, October 2026; updated December 2026 with the pyrolysis-stability work and benchmarks. All results are preliminary drafts that need expert checking.
 
+## Latest updates
+
+- **2026-12-13** The results notebook has two new tabs: a **3D viewer** of all DFT structures (relaxation steps,
+  magnetic moments, PDOS, metal-escape paths, vibrational modes) and **Benchmarks** (DFT against experiment and the
+  survival test, read live from `data/`).
+- **2026-12-13** Survival benchmark on four N₄ reference sites with known fate in pyrolysis (Co, Fe, Zn, Cu): all are
+  stable against bulk metal by more than 1.1 eV, and N loss opens no exit either (`data/stability_b1.csv`,
+  `data/stability_b1_s2.csv`), so these two tests alone do not separate sites that survive from those that fail.
+  No carbide or nitride is a sink for Co (margin ≥ 1.21 eV, `data/stability_b4_sinks.csv`).
+- **2026-12-12** DFT ΔG_H re-analysed with re-relaxed structures and the lowest bare reference: 122 sites, 35 within
+  0.2 eV of the optimum with the metal still in its site (`data/paper/approach_dft_summary.csv`).
+- **2026-12-12** The metal d-band (ε_d, d filling, moment; 66 sites with PDOS) does not predict ΔG_H across metals:
+  leave-one-out RMSE 0.53–0.56 eV against 0.54 eV for the plain mean (`data/dband_test.csv`).
+- **2026-12-10** Harmonic corrections for ΔG_H per H state: mean +0.21 eV instead of the usual +0.24 eV
+  (`data/dgh_corr.csv`).
+- **2026-12-08** The two Co sites studied for pyrolysis (Co–N₃C, Co–N₂OC) do not lose their metal by escape: barrier
+  6.91 and 5.82 eV against a 5.03 eV gate for 5 h at 1050 °C (`data/stability_s3_gate.csv`).
+
 ## Why
 
 Single-atom catalysts use every metal atom, but almost all of them are built from the same few sites (mostly a metal
