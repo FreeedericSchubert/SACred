@@ -38,7 +38,7 @@ DB = os.path.join(OUT, "sac_motifs.sqlite")
 sys.path.insert(0, os.path.join(ROOT, "dft"))
 from batches import GRAPHENE_BATCH1, GRAPHENE_BATCH2   # noqa: E402
 
-VERSION = "0.4"
+VERSION = "0.5"
 SETS = {"enzyme": ("enzyme_sites.csv", "hits_enzymes.csv", "motifs_enzyme.csv",
                    "HER/ORR/CO2RR/N2-fixation enzymes by EC class, <= 2.5 A, 95 % sequence-identity representatives"),
         "pdb30": ("pdb_sites_all.csv", "hits_all.csv", "motifs_pdb.csv",
@@ -609,7 +609,7 @@ def main():
                                   "xtb_supports": file_time("xtb_supports.csv")}),
         "provenance_complete_set": json.dumps(prov),
         "technical_validation": validation_summary(tables["validation_metalc"]),
-        "status": "hackathon release: DFT for %d of %d H positions finished, metal formation energies for %d "
+        "status": "release %s (December 2026 update): DFT for" % VERSION + " %d of %d H positions finished, metal formation energies for %d "
                   "sites; values are drafts that need expert checking" % (
                       int(tables["dft_results"].dG_H.notna().sum()), len(tables["dft_results"]),
                       int(tables["dft_stability"].E_f.notna().sum()) if "dft_stability" in tables else 0),

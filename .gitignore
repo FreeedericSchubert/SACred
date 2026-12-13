@@ -80,5 +80,8 @@ ml/al/md/
 # data copied next to the marimo notebook for the WebAssembly page (tools/public/pages.yml)
 notebooks/public/
 
+# own hackathon certificate: local only (user, 2026-12-13)
+certificate/
+
 # data copied next to the notebook by the Pages workflow
 notebooks/public/

@@ -76,9 +76,16 @@ def frames(path):
     return []
 
 
+def is_al(run):
+    """Active-learning label runs (al1r_07, site_N3C_DV_al2r_03, ...): private until their own paper (user, 2026-12-13)."""
+    return re.search(r"(^|_)al\d", os.path.basename(run)) is not None
+
+
 def dft_set(pattern, dataset, out):
     images, runs, skipped = [], 0, []
     for run in sorted(glob.glob(pattern)):
+        if is_al(run):
+            continue
         meta = json.load(open(os.path.join(run, "meta.json"))) if os.path.exists(os.path.join(run, "meta.json")) else {}
         if not meta and os.path.basename(run) in MOS2_LABELS:
             meta = dict(zip(("motif", "state"), MOS2_LABELS[os.path.basename(run)]))
@@ -104,6 +111,8 @@ def dft_set(pattern, dataset, out):
 def scf_set(out):
     images = []
     for path in sorted(glob.glob(os.path.join(RUNS, "graphene", "*", "*", "scf.out"))):
+        if is_al(os.path.dirname(path)):
+            continue
         text = open(path).read()
         if "convergence has been achieved" not in text or "JOB DONE" not in text:
             continue

@@ -44,7 +44,14 @@ RESULTS = ["dgh_graphene.csv", "dgh_mos2.csv", "stability_graphene.csv", "novelt
            "xtb_stability.csv", "xtb_stability_descriptors.csv", "xtb_stability_descriptors.md",
            "geometry_mismatch.csv", "geometry_mismatch.md", "geometry_three_way.csv", "geometry_three_way.md",
            "literature_stability_lean.json", "literature_stability_deep.json", "literature_check_final.json", "dft_conditions.csv", "dft_conditions.md",
-           "dft_points.csv", "dft_points.md", "dft_points_dgh.csv"]
+           "dft_points.csv", "dft_points.md", "dft_points_dgh.csv",
+           # 0.5: pyrolysis stability (S0-S3, B1, B4), harmonic dG_H corrections, PDOS/d-band (no active learning, S4)
+           "dgh_corr.csv", "dgh_fvib.csv", "dband_descriptors.csv", "dband_test.csv", "pdos_dband.txt", "pdos_co_d.csv",
+           "pdos_lowdin.csv", "stability_free_energy.csv", "stability_hse_sites.csv", "stability_hse_ddef.csv",
+           "stability_s1_modes.csv", "stability_s1_conf.csv", "stability_s1_checks.csv", "stability_s1_shell2.csv",
+           "stability_s2_nloss.csv", "stability_s2_dg.csv", "stability_s2_mu_n.csv", "stability_s2b.csv",
+           "stability_s3.csv", "stability_s3_path.csv", "stability_s3_img.csv", "stability_s3_gate.csv",
+           "stability_b1.csv", "stability_b1_s2.csv", "stability_b1_s2_dg.csv", "stability_b4_sinks.csv"]
 SCRUB = [("~", "~"), ("<user>", "<user>"), ("~", "~"), ("<user>", "<user>"),
          ("<earlier_mos2_project>", "<earlier_mos2_project>")]
 KEYWORDS = ["single-atom catalysts", "metalloenzymes", "Protein Data Bank", "coordination chemistry", "graphene",
@@ -64,28 +71,17 @@ def zip_dir(src, dst):
 
 
 def code_snapshot(dst):
-    """git archive of HEAD with identifiers scrubbed from every text file."""
+    """The public repository snapshot (tools/public_snapshot.py: identifiers scrubbed; drafts, working notes and the
+    active-learning work left out, user 2026-12-13) as one tar.gz."""
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import public_snapshot
     commit = subprocess.run(["git", "-C", ROOT, "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     with tempfile.TemporaryDirectory() as tmp:
-        tar = os.path.join(tmp, "head.tar")
-        subprocess.run(["git", "-C", ROOT, "archive", "--format=tar", "-o", tar, "HEAD"], check=True)
         src = os.path.join(tmp, "src")
-        with tarfile.open(tar) as t:
-            t.extractall(src, filter="data")
-        changed = 0
-        for dirpath, _, files in os.walk(src):
-            for f in files:
-                p = os.path.join(dirpath, f)
-                try:
-                    text = open(p, encoding="utf-8").read()
-                except (UnicodeDecodeError, OSError):
-                    continue                                       # binary (figures)
-                new = text
-                for a, b in SCRUB:
-                    new = new.replace(a, b)
-                if new != text:
-                    open(p, "w", encoding="utf-8").write(new)
-                    changed += 1
+        os.makedirs(os.path.join(src, ".git"))                 # public_snapshot only fills a directory with .git
+        public_snapshot.main(src)
+        shutil.rmtree(os.path.join(src, ".git"))
+        changed = sum(len(fs) for _, _, fs in os.walk(src))
         name = "sac-pipeline-%s" % commit
         out = os.path.join(dst, name + ".tar.gz")
         with tarfile.open(out, "w:gz") as t:
@@ -177,7 +173,7 @@ def readme(target, counts, info, files, struct_counts, commit):
         "Database, tables and results: CC BY 4.0. Structure files (`structures/`): CC0 1.0. Source structures: wwPDB "
         "archive, CC0 1.0. Code snapshot: MIT. See `LICENSE.md`; citation metadata in `CITATION.cff`. Calculations on the "
         "Curta HPC cluster of Freie Universität Berlin.", "",
-        "All values are drafts from a two-day hackathon and need expert checking. Code snapshot: commit %s." % commit]
+        "All values are drafts from a hackathon (October 2026) and its follow-up, and need expert checking. Code snapshot: commit %s." % commit]
     open(os.path.join(target, "README.md"), "w").write("\n".join(lines) + "\n")
 
 
@@ -194,7 +190,7 @@ def metadata(target, info):
         "title": "%s (v%s)" % (TITLE, build.VERSION), "upload_type": "dataset", "description": desc,
         "creators": creators, "keywords": KEYWORDS, "license": "cc-by-4.0", "version": build.VERSION,
         "access_right": "open", "language": "eng", "publication_date": "<YYYY-MM-DD>",
-        "notes": "Pre-release from a two-day hackathon; values are drafts. Fill in the <...> fields before upload.",
+        "notes": "Hackathon dataset (October 2026) with the December 2026 update; values are drafts. Fill in the <...> fields before upload.",
         "related_identifiers": [{"identifier": "<code repository URL, once public>", "relation": "isSupplementedBy",
                                  "scheme": "url"}]}}, open(os.path.join(target, "zenodo_metadata.json"), "w"), indent=1)
     open(os.path.join(target, "CITATION.cff"), "w").write("\n".join([
@@ -216,10 +212,20 @@ def metadata(target, info):
         "- Source structures from the wwPDB archive: CC0 1.0 (https://www.wwpdb.org/about/usage-policies).\n")
     open(os.path.join(target, "CHANGELOG.md"), "w").write(
         "# Changelog\n\n"
-        "## %s (%s, hackathon release)\n\n"
+        "## %s (%s, December update)\n\n"
+        "- %s.\n"
+        "- Pyrolysis stability of Co\u2013N\u2083C and Co\u2013N\u2082OC at 800\u20131050 \u00b0C (PBE-D3): formation free "
+        "energies with harmonic vibrations, N loss, metal escape against a 5.03 eV gate, carbide/nitride sinks; "
+        "survival benchmark on Co/Fe/Zn/Cu\u2013N\u2084 (`results/stability_*`). The new relaxations, single points and "
+        "escape-path images are in the structure files.\n"
+        "- \u0394G_H re-analysed with re-relaxed structures and harmonic corrections per H state "
+        "(`results/dgh_corr.csv`, `results/dgh_fvib.csv`); PDOS and d-band descriptors, which do not predict "
+        "\u0394G_H across metals (`results/dband_*`, `results/pdos_*`).\n"
+        "- Code snapshot = the public repository (github.com/FreeedericSchubert/SACred).\n\n"
+        "## 0.4 (23 Oct 2026, hackathon release)\n\n"
         "- DFT: H adsorption on graphene sites from the xTB scan and library, metal formation energies and "
         "dissolution potentials against the metal-free vacancies (`dft_results`, `dft_stability`), O₂ reduction "
-        "intermediates on Co–N₄ and Co–N₂OC checked against Cho et al. 2022 (`results/dft_orr.csv`); %s.\n"
+        "intermediates on Co–N₄ and Co–N₂OC checked against Cho et al. 2022 (`results/dft_orr.csv`).\n"
         "- GFN2-xTB library: every N/S/O/C arrangement in graphene (20 single-vacancy, 76 double-vacancy) for the nine "
         "enzyme metals plus Cr, Ru and Pt; per-metal calibration with leave-one-out errors (`xtb_offsets`).\n"
         "- O₂, CO₂ and N₂ intermediates with GFN2-xTB (`xtb_reactions`), with the O₂ check against published DFT.\n"
@@ -274,7 +280,7 @@ def main():
     files = []
 
     with open(build.DB, "rb") as fi, open(os.path.join(target, "database", "sac_motifs.sqlite.xz"), "wb") as fo:
-        subprocess.run(["xz", "-T0", "-6", "-c"], stdin=fi, stdout=fo, check=True)
+        subprocess.run(["xz", "-T4", "-6", "-c"], stdin=fi, stdout=fo, check=True)
     zip_dir(os.path.join(REL, "parquet"), os.path.join(target, "database", "parquet.zip"))
     zip_dir(os.path.join(REL, "csv"), os.path.join(target, "database", "csv.zip"))
     files += [("database/sac_motifs.sqlite.xz", "SQLite database, every table, with views (xz)"),
